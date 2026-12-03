@@ -1,0 +1,1848 @@
+Order_ID,Order_Date,Day_Num,Order_Hour,Warehouse_Zone,Shift,Category,Order_Status,Cancel_Return_Reason,Return_Status,Items_Count,Order_Value_INR,Pick_Hrs,Pack_Hrs,Dispatch_Hrs,Fulfilment_Cost_INR
+WH-10001,2026-06-01,1,15,Zone-B,Afternoon, grocery & staples ,Fulfilled,None,No Return,6,1511,3.4,1.4,1.1,254
+WH-10002,2026-06-01,1,11,Zone-B,Morning,Home & Kitchen,Cancelled,Picking Delay,No Return,6,1686,0.0,0.0,0.0,53
+WH-10003,2026-06-01,1,15,Zone-C,Afternoon,Home & Kitchen,Fulfilled,None,No Return,1,2932,0.9,2.1,1.3,203
+WH-10004,2026-06-01,1,9,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,4,1905,3.5,1.7,1.3,219
+WH-10005,2026-06-01,1,12,Zone-C,Morning,Electronics,Cancelled,Stockout / OOS,No Return,6,6763,0.0,0.0,0.0,44
+WH-10006,2026-06-01,1,13,Zone-B,morning,Apparel,Fulfilled,None,No Return,4,1380,4.0,1.5,1.6,215
+WH-10007,2026-06-01,1,16,Zone-C,afternoon,Personal Care,Fulfilled,None,No Return,7,1936,1.5,1.6,1.4,231
+WH-10008,2026-06-01,1,12,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,1,3204,3.5,2.0,1.4,205
+WH-10009,2026-06-01,1,19,Zone-A,Afternoon, personal care ,Cancelled,Stockout / OOS,No Return,6,1104,0.0,0.0,0.0,50
+WH-10010,2026-06-01,1,16,Zone-A,Afternoon,Grocery & Staples,fulfilled ,None,No Return,1,583,1.8,0.9,1.5,163
+WH-10011,2026-06-01,1,19,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,7,2936,2.5,1.8,1.4,245
+WH-10012,2026-06-01,1,13,Zone-A,Morning,Home & Kitchen,Fulfilled,None,No Return,3,2401,2.4,0.7,1.4,162
+WH-10013,2026-06-01,1,17,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,6,1233,1.9,0.8,1.6,195
+WH-10014,2026-06-01,1,19,Zone-A,afternoon, personal care ,Fulfilled,None,No Return,4,1432,2.2,0.8,1.5,169
+WH-10015,2026-06-01,1,15,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,7,1842,3.4,1.7,1.3,225
+WH-10016,2026-06-01,1,16,Zone-A,Afternoon,Electronics,Fulfilled,None,No Return,3,6024,2.0,0.7,1.0,148
+WH-10017,2026-06-01,1,15,Zone-B,Afternoon,Grocery & Staples,Fulfilled,None,No Return,4,1677,2.8,1.8,1.3,232
+WH-10018,2026-06-01,1,22,Zone-B,Night,Apparel,Fulfilled,None,No Return,6,2901,3.8,1.4,2.0,228
+WH-10019,2026-06-01,1,9,Zone-B,Morning, grocery & staples ,Fulfilled,None,No Return,1,1413,2.4,1.6,1.8,188
+WH-10020,2026-06-01,1,12,Zone-C,Morning,Apparel,Fulfilled,None,No Return,3,2672,1.1,2.3,1.5,195
+WH-10021,2026-06-01,1,15,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,4,1260,3.6,2.3,1.2,225
+WH-10022,2026-06-01,1,15,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,6,2200,2.0,1.0,1.0,197
+WH-10023,2026-06-01,1,11,Zone-A,Morning, grocery & staples ,Fulfilled,None,No Return,3,1533,1.6,1.0,1.4,146
+WH-10024,2026-06-01,1,19,Zone-C,Afternoon,Personal Care,Fulfilled,None,No Return,4,821,1.5,2.3,1.2,191
+WH-10025,2026-06-01,1,15,Zone-B,Afternoon,Grocery & Staples,Fulfilled,None,No Return,4,996,2.4,2.2,1.4,217
+WH-10026,2026-06-01,1,9,Zone-A,Morning,Apparel,Fulfilled,None,No Return,5,2127,1.8,1.0,1.2,174
+WH-10027,2026-06-01,1,6,Zone-B,Morning,Electronics,Fulfilled,None,No Return,5,4017,3.7,1.5,1.5,230
+WH-10028,2026-06-01,1,17,Zone-A,Afternoon, grocery & staples ,Cancelled,Stockout / OOS,No Return,5,1721,0.0,0.0,0.0,32
+WH-10029,2026-06-01,1,7,Zone-B,Morning,Apparel,Fulfilled,None,No Return,3,2690,3.9,2.2,1.0,210
+WH-10030,2026-06-01,1,14,Zone-C,Afternoon,Grocery & Staples,Cancelled,Picking Delay,No Return,1,1628,0.0,0.0,0.0,33
+WH-10031,2026-06-01,1,15,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,5,2376,2.2,1.8,1.7,229
+WH-10032,2026-06-01,1,7,Zone-A,Morning,Home & Kitchen,Cancelled,Stockout / OOS,No Return,3,3206,0.0,0.0,0.0,53
+WH-10033,2026-06-01,1,13,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,4,1919,1.9,0.9,1.8,153
+WH-10034,2026-06-01,1,9,Zone-B,Morning,Grocery & Staples,Cancelled,Picking Delay,No Return,2,699,0.0,0.0,0.0,46
+WH-10035,2026-06-01,1,15,Zone-A,Afternoon,Apparel,Cancelled,Stockout / OOS,No Return,4,1730,0.0,0.0,0.0,52
+WH-10036,2026-06-01,1,17,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,4,2086,1.9,0.7,1.4,179
+WH-10037,2026-06-01,1,10,Zone-B,Morning, home & kitchen ,Fulfilled,None,No Return,1,3701,3.4,1.7,1.2,202
+WH-10038,2026-06-01,1,7,Zone-A,Morning,Home & Kitchen,Fulfilled,None,No Return,6,3683,1.7,0.8,1.3,193
+WH-10039,2026-06-01,1,12,Zone-A,Morning,Electronics,Fulfilled,None,No Return,7,5217,1.6,1.0,1.1,197
+WH-10040,2026-06-01,1,13,Zone-A,Morning, apparel ,Fulfilled,None,No Return,2,2355,1.4,0.8,1.7,150
+WH-10041,2026-06-01,1,17,Zone-C,Afternoon,Electronics,Fulfilled,None,No Return,2,3083,1.3,2.2,1.4,187
+WH-10042,2026-06-01,1,18,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,6,2430,2.6,2.0,1.3,234
+WH-10043,2026-06-01,1,23,Zone-B,Night,Electronics,Fulfilled,None,No Return,4,4834,4.6,1.8,1.7,195
+WH-10044,2026-06-01,1,14,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,4,1756,1.8,0.8,1.6,144
+WH-10045,2026-06-01,1,12,Zone-A,Morning,Apparel,Fulfilled,None,No Return,2,2398,2.2,1.1,1.5,143
+WH-10046,2026-06-01,1,15,Zone-C,Afternoon,Home & Kitchen,Fulfilled,None,No Return,1,3009,1.5,2.0,1.3,188
+WH-10047,2026-06-01,1,16,Zone-A,Afternoon, grocery & staples ,Fulfilled,None,No Return,6,1746,2.0,1.1,1.5,191
+WH-10048,2026-06-01,1,10,Zone-B,Morning,Grocery & Staples,Fulfilled,None,No Return,4,1241,3.4,2.1,1.2,212
+WH-10049,2026-06-01,1,14,Zone-C,Afternoon,Electronics,Fulfilled,None,No Return,1,2141,1.4,1.9,1.6,197
+WH-10050,2026-06-01,1,10,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,5,1591,2.2,0.9,1.2,176
+WH-10051,2026-06-01,1,14,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,2,1069,3.4,1.5,1.1,197
+WH-10052,2026-06-01,1,15,Zone-A,afternoon,Home & Kitchen,Fulfilled,None,No Return,1,2560,2.4,0.8,1.1,136
+WH-10053,2026-06-01,1,16,Zone-A,Afternoon,Apparel,Fulfilled,None,No Return,2,1470,1.8,0.8,1.5,146
+WH-10054,2026-06-02,2,16,Zone-C,Afternoon,Electronics,Fulfilled,None,No Return,4,6101,1.2,2.0,1.4,193
+WH-10055,2026-06-02,2,9,Zone-C,Morning,Personal Care,Fulfilled,None,No Return,1,1513,1.2,1.9,1.4,173
+WH-10056,2026-06-02,2,10,Zone-B,Morning,Electronics,Fulfilled,Damaged in Handling,Return Processed,5,3841,3.7,1.8,1.5,213
+WH-10057,2026-06-02,2,18,Zone-A,Afternoon,Electronics,Fulfilled,None,No Return,3,6290,1.9,1.0,1.3,161
+WH-10058,2026-06-02,2,18,Zone-B,Afternoon,Home & Kitchen,Cancelled,Wrong SKU Packed,No Return,1,1858,0.0,0.0,0.0,49
+WH-10059,2026-06-02,2,12,Zone-C,Morning,Grocery & Staples,Fulfilled,None,No Return,4,1070,1.3,1.5,1.4,194
+WH-10060,2026-06-02,2,11,Zone-B,Morning,Apparel,fulfilled ,None,No Return,4,1503,3.6,1.5,1.6,225
+WH-10061,2026-06-02,2,12,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,3,1060,1.6,0.9,1.4,169
+WH-10062,2026-06-02,2,13,Zone-C,Morning,Grocery & Staples,Fulfilled,None,No Return,1,1844,0.9,1.4,1.4,173
+WH-10063,2026-06-02,2,14,Zone-C,Afternoon,Personal Care,Fulfilled,None,No Return,7,1176,0.8,2.2,1.6,226
+WH-10064,2026-06-02,2,7,Zone-A,Morning, electronics ,Fulfilled,None,No Return,2,2818,1.7,0.9,1.4,152
+WH-10065,2026-06-02,2,13,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,1,1356,1.9,0.7,1.6,140
+WH-10066,2026-06-02,2,19,Zone-C,Afternoon,Electronics,Fulfilled,None,No Return,3,4051,1.2,2.4,1.1,181
+WH-10067,2026-06-02,2,16,Zone-C,Afternoon,Electronics,Cancelled,Stockout / OOS,No Return,6,3096,0.0,0.0,0.0,46
+WH-10068,2026-06-02,2,10,Zone-B,Morning,Grocery & Staples,Fulfilled,None,No Return,4,1970,3.6,2.0,1.2,200
+WH-10069,2026-06-02,2,12,Zone-A,Morning,Grocery & Staples,fulfilled ,None,No Return,3,935,2.1,1.0,1.1,180
+WH-10070,2026-06-02,2,15,Zone-C,Afternoon,Personal Care,Fulfilled,None,No Return,6,1100,1.3,2.3,1.5,226
+WH-10071,2026-06-02,2,18,Zone-A,Afternoon,Grocery & Staples,Fulfilled,Damaged in Handling,Return Processed,7,1804,2.0,0.8,1.3,177
+WH-10072,2026-06-02,2,10,Zone-A,Morning,Grocery & Staples,fulfilled ,Wrong SKU Packed,Return Processed,3,1470,1.8,1.0,1.4,150
+WH-10073,2026-06-02,2,13,Zone-B,Morning,Electronics,Cancelled,Stockout / OOS,No Return,3,4636,0.0,0.0,0.0,55
+WH-10074,2026-06-02,2,8,Zone-C,Morning,Electronics,Fulfilled,None,No Return,2,5358,1.0,2.3,1.0,198
+WH-10075,2026-06-02,2,15,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,2,1042,3.8,1.4,1.2,211
+WH-10076,2026-06-02,2,13,Zone-A,Morning,Home & Kitchen,Fulfilled,None,No Return,3,1349,2.3,0.9,1.6,139
+WH-10077,2026-06-02,2,9,Zone-B,Morning, grocery & staples ,Fulfilled,None,No Return,5,1961,3.8,1.4,1.4,246
+WH-10078,2026-06-02,2,13,Zone-B,Morning,Apparel,Fulfilled,None,No Return,4,2809,2.6,1.9,1.5,230
+WH-10079,2026-06-02,2,19,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,3,1350,3.4,1.9,1.7,199
+WH-10080,2026-06-02,2,13,Zone-C,Morning,Grocery & Staples,Fulfilled,None,No Return,1,589,1.4,1.6,1.8,185
+WH-10081,2026-06-02,2,17,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,7,1687,2.1,0.7,1.2,198
+WH-10082,2026-06-02,2,13,Zone-A,morning,Grocery & Staples,Fulfilled,None,No Return,6,1124,1.4,0.7,1.3,174
+WH-10083,2026-06-02,2,11,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,5,1018,2.0,0.8,1.5,173
+WH-10084,2026-06-02,2,14,Zone-B,Afternoon,Home & Kitchen,fulfilled ,None,No Return,5,1507,3.2,1.4,1.3,227
+WH-10085,2026-06-02,2,12,Zone-C,Morning,Electronics,Cancelled,Stockout / OOS,No Return,1,4004,0.0,0.0,0.0,31
+WH-10086,2026-06-02,2,12,Zone-A,Morning,Home & Kitchen,Fulfilled,None,No Return,2,3700,1.9,1.0,1.4,132
+WH-10087,2026-06-02,2,11,Zone-A,Morning, apparel ,Fulfilled,None,No Return,7,2229,1.9,1.1,1.3,206
+WH-10088,2026-06-02,2,14,Zone-B,afternoon,Home & Kitchen,Fulfilled,None,No Return,2,3619,2.6,2.0,1.6,211
+WH-10089,2026-06-02,2,14,Zone-A,Afternoon,Home & Kitchen,Fulfilled,None,No Return,1,2361,1.9,0.8,1.6,149
+WH-10090,2026-06-02,2,9,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,2,1809,1.9,0.9,1.6,137
+WH-10091,2026-06-02,2,9,Zone-A,Morning,Personal Care,fulfilled ,None,No Return,1,601,1.8,1.1,1.6,155
+WH-10092,2026-06-02,2,17,Zone-A,afternoon,Home & Kitchen,Fulfilled,None,No Return,3,3190,2.6,0.9,1.3,171
+WH-10093,2026-06-02,2,14,Zone-C,Afternoon,Electronics,Fulfilled,None,No Return,7,5612,1.2,2.0,1.7,222
+WH-10094,2026-06-02,2,20,Zone-A,Afternoon,Apparel,Fulfilled,None,No Return,6,1438,1.3,0.8,1.0,188
+WH-10095,2026-06-02,2,6,Zone-B,Morning, personal care ,Fulfilled,None,No Return,3,1880,3.4,2.0,1.2,191
+WH-10096,2026-06-02,2,14,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,7,1408,1.9,1.0,1.2,198
+WH-10097,2026-06-02,2,5,Zone-B,Night,Home & Kitchen,Cancelled,Stockout / OOS,No Return,3,2867,0.0,0.0,0.0,35
+WH-10098,2026-06-02,2,17,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,6,3629,2.7,1.6,1.6,227
+WH-10099,2026-06-02,2,14,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,2,1183,1.9,0.8,1.4,157
+WH-10100,2026-06-02,2,16,Zone-C,Afternoon,Grocery & Staples,Fulfilled,None,No Return,1,914,1.1,2.5,1.3,163
+WH-10101,2026-06-02,2,6,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,3,1110,3.8,1.9,1.2,215
+WH-10102,2026-06-02,2,16,Zone-B,Afternoon,Electronics,Fulfilled,None,No Return,4,3314,3.5,1.7,1.3,214
+WH-10103,2026-06-02,2,14,Zone-B,Afternoon,Electronics,cancelled ,Stockout / OOS,No Return,7,6460,0.0,0.0,0.0,44
+WH-10104,2026-06-02,2,15,Zone-B,afternoon,Home & Kitchen,Fulfilled,None,No Return,2,1985,2.9,1.6,1.1,201
+WH-10105,2026-06-03,3,12,Zone-A,Morning,Home & Kitchen,Fulfilled,None,No Return,5,1919,1.8,0.9,1.4,151
+WH-10106,2026-06-03,3,12,Zone-B,Morning, electronics ,Fulfilled,None,No Return,1,3941,3.7,1.7,1.7,205
+WH-10107,2026-06-03,3,11,Zone-A,Morning, grocery & staples ,fulfilled ,None,No Return,3,1557,1.5,0.9,1.4,153
+WH-10108,2026-06-03,3,10,Zone-C,Morning,Grocery & Staples,Fulfilled,None,No Return,5,1324,1.0,1.8,1.6,217
+WH-10109,2026-06-03,3,15,Zone-A,Afternoon, personal care ,Cancelled,Stockout / OOS,No Return,6,1152,0.0,0.0,0.0,44
+WH-10110,2026-06-03,3,13,Zone-B,Morning,Home & Kitchen,Cancelled,Wrong SKU Packed,No Return,3,2289,0.0,0.0,0.0,40
+WH-10111,2026-06-03,3,15,Zone-A,afternoon,Grocery & Staples,fulfilled ,None,No Return,6,1718,2.0,0.6,0.9,204
+WH-10112,2026-06-03,3,12,Zone-B,Morning,Electronics,Cancelled,Picking Delay,No Return,4,5718,0.0,0.0,0.0,39
+WH-10113,2026-06-03,3,16,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,4,1897,1.4,1.1,1.6,181
+WH-10114,2026-06-03,3,14,Zone-B,Afternoon,Electronics,Fulfilled,None,No Return,1,2422,2.6,2.0,1.3,201
+WH-10115,2026-06-03,3,15,Zone-A,Afternoon, home & kitchen ,Fulfilled,None,No Return,1,3727,1.6,1.0,1.1,151
+WH-10116,2026-06-03,3,14,Zone-C,Afternoon,Grocery & Staples,Fulfilled,None,No Return,3,1028,1.1,2.5,1.5,184
+WH-10117,2026-06-03,3,6,Zone-C,Morning,Grocery & Staples,Fulfilled,None,No Return,7,1885,1.4,2.6,1.7,215
+WH-10118,2026-06-03,3,6,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,2,1074,2.0,0.8,1.4,147
+WH-10119,2026-06-03,3,11,Zone-B,morning,Personal Care,Fulfilled,None,No Return,6,1908,3.4,1.7,1.5,240
+WH-10120,2026-06-03,3,9,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,7,1774,2.0,1.0,1.6,193
+WH-10121,2026-06-03,3,14,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,7,999,2.4,0.8,1.1,170
+WH-10122,2026-06-03,3,11,Zone-C,Morning, electronics ,Fulfilled,None,No Return,5,4154,1.1,2.3,1.3,225
+WH-10123,2026-06-03,3,12,Zone-B,Morning,Apparel,Fulfilled,None,No Return,2,1699,3.1,2.0,1.4,204
+WH-10124,2026-06-03,3,13,Zone-A,Morning,Apparel,Cancelled,Wrong SKU Packed,No Return,7,1571,0.0,0.0,0.0,51
+WH-10125,2026-06-03,3,14,Zone-A,Afternoon,Grocery & Staples,Cancelled,Picking Delay,No Return,4,803,0.0,0.0,0.0,49
+WH-10126,2026-06-03,3,14,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,4,992,1.5,0.6,1.0,163
+WH-10127,2026-06-03,3,10,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,6,1263,2.1,1.0,1.1,173
+WH-10128,2026-06-03,3,14,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,7,2303,1.7,0.8,1.3,182
+WH-10129,2026-06-03,3,13,Zone-B,Morning,Grocery & Staples,Fulfilled,None,No Return,3,1483,3.4,2.3,1.3,213
+WH-10130,2026-06-03,3,12,Zone-A,Morning,Apparel,Fulfilled,None,No Return,1,1360,1.9,1.0,1.2,163
+WH-10131,2026-06-03,3,9,Zone-B,Morning,Apparel,Fulfilled,None,No Return,3,1445,3.3,1.8,1.6,210
+WH-10132,2026-06-03,3,7,Zone-C,Morning,Electronics,Fulfilled,None,No Return,6,6241,1.1,2.6,1.2,219
+WH-10133,2026-06-03,3,8,Zone-B,Morning, apparel ,Fulfilled,None,No Return,6,2718,3.7,2.0,1.4,237
+WH-10134,2026-06-03,3,16,Zone-C,Afternoon, personal care ,Fulfilled,None,No Return,2,1327,1.5,1.6,1.4,181
+WH-10135,2026-06-03,3,18,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,6,1333,3.4,1.9,1.4,235
+WH-10136,2026-06-03,3,15,Zone-A,Afternoon,Grocery & Staples,cancelled ,Stockout / OOS,No Return,6,2258,0.0,0.0,0.0,45
+WH-10137,2026-06-03,3,15,Zone-B,Afternoon,Personal Care,Cancelled,Wrong SKU Packed,No Return,3,1511,0.0,0.0,0.0,33
+WH-10138,2026-06-03,3,5,Zone-A,Night,Grocery & Staples,Fulfilled,None,No Return,3,773,3.4,1.0,1.4,155
+WH-10139,2026-06-03,3,9,Zone-B,Morning,Electronics,Fulfilled,None,No Return,1,3758,3.5,2.0,1.6,187
+WH-10140,2026-06-03,3,16,Zone-A,afternoon,Grocery & Staples,Fulfilled,None,No Return,1,969,1.4,1.0,1.2,118
+WH-10141,2026-06-03,3,12,Zone-C,Morning,Electronics,Fulfilled,None,No Return,6,5275,1.1,2.3,1.2,234
+WH-10142,2026-06-03,3,15,Zone-B,afternoon,Grocery & Staples,fulfilled ,None,No Return,3,1888,3.5,1.8,1.1,213
+WH-10143,2026-06-03,3,9,Zone-C,Morning,Personal Care,Cancelled,Picking Delay,No Return,7,2307,0.0,0.0,0.0,34
+WH-10144,2026-06-03,3,12,Zone-C,Morning,Electronics,Fulfilled,Wrong SKU Packed,Return Processed,6,5837,1.4,2.5,1.6,243
+WH-10145,2026-06-03,3,11,Zone-B,Morning, home & kitchen ,Fulfilled,None,No Return,3,1871,2.9,1.8,1.0,192
+WH-10146,2026-06-03,3,14,Zone-A,Afternoon,Personal Care,fulfilled ,None,No Return,1,1860,2.3,0.8,1.2,160
+WH-10147,2026-06-03,3,5,Zone-B,Night,Home & Kitchen,Fulfilled,None,No Return,4,1450,4.2,1.4,2.1,209
+WH-10148,2026-06-03,3,5,Zone-A,Night,Personal Care,Fulfilled,None,No Return,4,1808,2.2,1.0,2.0,173
+WH-10149,2026-06-03,3,8,Zone-A,Morning, personal care ,Fulfilled,None,No Return,1,1516,1.4,0.7,1.6,167
+WH-10150,2026-06-03,3,18,Zone-B,Afternoon,Grocery & Staples,fulfilled ,None,No Return,4,1139,3.2,2.0,1.3,208
+WH-10151,2026-06-03,3,9,Zone-A,Morning,Home & Kitchen,Fulfilled,None,No Return,2,3485,1.9,0.9,1.6,152
+WH-10152,2026-06-03,3,11,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,4,1034,2.2,0.8,1.2,153
+WH-10153,2026-06-03,3,11,Zone-B,Morning, grocery & staples ,Fulfilled,None,No Return,2,686,2.8,1.8,1.6,204
+WH-10154,2026-06-03,3,7,Zone-B,Morning,Electronics,Fulfilled,None,No Return,7,6652,3.6,2.0,1.6,235
+WH-10155,2026-06-03,3,15,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,1,3696,2.2,1.4,1.6,190
+WH-10156,2026-06-03,3,12,Zone-C,Morning,Home & Kitchen,Fulfilled,None,No Return,1,2953,1.0,2.0,1.2,178
+WH-10157,2026-06-03,3,12,Zone-C,Morning,Home & Kitchen,Fulfilled,None,No Return,4,2876,1.5,1.9,1.6,184
+WH-10158,2026-06-03,3,6,Zone-C,Morning,Electronics,Cancelled,Stockout / OOS,No Return,7,5288,0.0,0.0,0.0,29
+WH-10159,2026-06-03,3,13,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,3,1958,1.5,1.0,1.4,170
+WH-10160,2026-06-04,4,21,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,5,1309,2.2,1.0,1.7,180
+WH-10161,2026-06-04,4,17,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,5,1763,1.6,0.9,1.5,156
+WH-10162,2026-06-04,4,11,Zone-C,Morning,Home & Kitchen,Fulfilled,None,No Return,3,2871,1.0,1.8,1.1,202
+WH-10163,2026-06-04,4,7,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,7,1971,2.3,0.9,1.3,193
+WH-10164,2026-06-04,4,11,Zone-A,Morning,Home & Kitchen,Fulfilled,None,No Return,3,3798,2.3,0.9,1.8,165
+WH-10165,2026-06-04,4,11,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,7,1228,1.6,0.9,1.5,185
+WH-10166,2026-06-04,4,5,Zone-B,Night,Electronics,Cancelled,Picking Delay,No Return,4,3044,0.0,0.0,0.0,36
+WH-10167,2026-06-04,4,5,Zone-C,Night,Personal Care,Fulfilled,None,No Return,4,1304,1.9,1.6,1.4,201
+WH-10168,2026-06-04,4,1,Zone-C,Night,Apparel,Fulfilled,None,No Return,4,2415,2.3,2.2,1.4,208
+WH-10169,2026-06-04,4,9,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,2,620,2.0,0.7,1.5,171
+WH-10170,2026-06-04,4,2,Zone-C,Night,Home & Kitchen,Fulfilled,None,No Return,6,2427,2.1,2.2,1.7,222
+WH-10171,2026-06-04,4,3,Zone-A,Night,Home & Kitchen,Fulfilled,None,No Return,5,1604,2.7,1.0,1.7,172
+WH-10172,2026-06-04,4,20,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,3,1633,1.8,0.8,1.5,183
+WH-10173,2026-06-04,4,9,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,3,999,1.6,0.9,1.6,175
+WH-10174,2026-06-04,4,17,Zone-B,Afternoon,Home & Kitchen,Cancelled,Stockout / OOS,No Return,5,2138,0.0,0.0,0.0,50
+WH-10175,2026-06-04,4,8,Zone-A,Morning,Electronics,Fulfilled,None,No Return,2,4706,2.3,0.7,1.2,135
+WH-10176,2026-06-04,4,9,Zone-C,Morning,Electronics,Fulfilled,None,No Return,4,4999,0.9,1.4,1.2,203
+WH-10177,2026-06-04,4,13,Zone-C,Morning,Grocery & Staples,fulfilled ,None,No Return,1,1149,1.1,2.0,1.4,181
+WH-10178,2026-06-04,4,13,Zone-C,Morning,Grocery & Staples,Fulfilled,None,No Return,6,944,1.5,2.2,1.7,207
+WH-10179,2026-06-04,4,16,Zone-C,Afternoon, personal care ,Fulfilled,None,No Return,5,1651,1.5,1.6,1.7,211
+WH-10180,2026-06-04,4,14,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,2,1876,2.2,0.8,1.8,148
+WH-10181,2026-06-04,4,13,Zone-A,Morning,Apparel,Fulfilled,None,No Return,5,1391,1.2,0.6,1.7,183
+WH-10182,2026-06-04,4,12,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,4,1800,2.2,0.7,1.5,188
+WH-10183,2026-06-04,4,6,Zone-C,Morning,Electronics,Fulfilled,None,No Return,4,4267,1.4,2.1,1.4,184
+WH-10184,2026-06-04,4,9,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,4,1264,1.7,1.1,1.5,155
+WH-10185,2026-06-04,4,11,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,1,1541,2.5,0.9,1.3,131
+WH-10186,2026-06-04,4,12,Zone-C,Morning,Home & Kitchen,Fulfilled,None,No Return,7,3031,1.0,2.2,1.0,223
+WH-10187,2026-06-04,4,15,Zone-A,Afternoon,Personal Care,fulfilled ,None,No Return,6,999,1.4,0.9,1.2,161
+WH-10188,2026-06-04,4,10,Zone-C,Morning,Personal Care,Fulfilled,None,No Return,5,1390,1.4,2.0,1.2,231
+WH-10189,2026-06-04,4,3,Zone-A,Night,Grocery & Staples,Fulfilled,None,No Return,7,1976,3.3,0.9,1.9,190
+WH-10190,2026-06-04,4,7,Zone-A,Morning,Grocery & Staples,Cancelled,Picking Delay,No Return,5,1317,0.0,0.0,0.0,47
+WH-10191,2026-06-04,4,10,Zone-A,Morning,Electronics,Fulfilled,None,No Return,6,3952,2.0,0.7,1.2,176
+WH-10192,2026-06-04,4,11,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,7,977,2.0,1.0,1.6,188
+WH-10193,2026-06-04,4,8,Zone-B,Morning,Grocery & Staples,Fulfilled,None,No Return,1,1487,2.2,2.1,1.7,183
+WH-10194,2026-06-04,4,10,Zone-C,Morning,Grocery & Staples,Fulfilled,None,No Return,1,598,1.4,2.2,1.8,164
+WH-10195,2026-06-04,4,15,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,7,1125,1.9,0.7,1.1,202
+WH-10196,2026-06-04,4,17,Zone-A,Afternoon,Grocery & Staples,fulfilled ,None,No Return,2,1908,1.9,1.0,1.7,154
+WH-10197,2026-06-04,4,15,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,5,988,1.4,1.1,1.3,161
+WH-10198,2026-06-04,4,15,Zone-C,Afternoon,Grocery & Staples,Fulfilled,None,No Return,5,2027,1.0,1.9,1.4,186
+WH-10199,2026-06-04,4,21,Zone-C,Afternoon,Personal Care,Fulfilled,None,No Return,6,2110,0.9,2.0,1.8,223
+WH-10200,2026-06-04,4,7,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,4,1250,3.1,1.8,1.8,213
+WH-10201,2026-06-04,4,13,Zone-B,Morning,Electronics,Fulfilled,None,No Return,2,5356,3.3,1.8,1.5,195
+WH-10202,2026-06-04,4,16,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,6,1766,2.1,0.8,1.2,184
+WH-10203,2026-06-04,4,16,Zone-A,Afternoon,Apparel,Fulfilled,None,No Return,5,1812,2.1,0.8,1.2,183
+WH-10204,2026-06-04,4,10,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,1,842,2.1,0.9,1.5,138
+WH-10205,2026-06-04,4,13,Zone-B,Morning,Grocery & Staples,Fulfilled,None,No Return,7,1420,3.3,1.7,1.0,239
+WH-10206,2026-06-04,4,9,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,7,1896,1.6,0.7,1.3,179
+WH-10207,2026-06-04,4,11,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,2,1556,1.6,1.0,1.5,178
+WH-10208,2026-06-04,4,11,Zone-A,Morning,Apparel,Fulfilled,None,No Return,1,794,1.4,1.1,1.7,148
+WH-10209,2026-06-04,4,17,Zone-C,Afternoon,Personal Care,Fulfilled,None,No Return,3,1197,1.3,2.4,1.3,196
+WH-10210,2026-06-04,4,6,Zone-B,Morning,Electronics,Fulfilled,None,No Return,3,5313,3.5,1.7,1.7,216
+WH-10211,2026-06-04,4,17,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,5,3367,3.8,1.6,1.3,224
+WH-10212,2026-06-04,4,9,Zone-C,morning,Apparel,Fulfilled,None,No Return,4,2467,0.9,2.2,1.2,201
+WH-10213,2026-06-04,4,11,Zone-C,Morning,Electronics,Fulfilled,Wrong SKU Packed,Return Processed,3,3782,1.4,2.0,1.2,210
+WH-10214,2026-06-04,4,7,Zone-B,morning,Personal Care,Fulfilled,None,No Return,6,1625,2.6,1.5,1.3,249
+WH-10215,2026-06-04,4,10,Zone-B,Morning,Apparel,Fulfilled,None,No Return,3,2218,3.4,2.0,1.5,207
+WH-10216,2026-06-04,4,15,Zone-A,Afternoon,Apparel,Cancelled,Damaged in Handling,No Return,4,1459,0.0,0.0,0.0,51
+WH-10217,2026-06-05,5,10,Zone-B,Morning, home & kitchen ,Fulfilled,None,No Return,2,3715,3.6,1.9,1.6,199
+WH-10218,2026-06-05,5,11,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,3,725,1.2,0.8,1.4,158
+WH-10219,2026-06-05,5,11,Zone-A,Morning,Grocery & Staples,Fulfilled,Stockout / OOS,Return Processed,4,1870,2.3,0.9,1.4,174
+WH-10220,2026-06-05,5,16,Zone-C,Afternoon,Electronics,Fulfilled,None,No Return,3,5163,0.8,2.2,1.2,199
+WH-10221,2026-06-05,5,16,Zone-A,Afternoon,Home & Kitchen,fulfilled ,None,No Return,2,3840,1.8,1.0,1.4,145
+WH-10222,2026-06-05,5,16,Zone-B,Afternoon, apparel ,Fulfilled,None,No Return,2,1072,3.7,1.5,1.4,207
+WH-10223,2026-06-05,5,9,Zone-A,Morning,Home & Kitchen,Fulfilled,None,No Return,6,2375,1.7,0.8,1.5,197
+WH-10224,2026-06-05,5,18,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,7,1050,1.5,1.0,1.2,203
+WH-10225,2026-06-05,5,8,Zone-B,Morning,Electronics,Fulfilled,None,No Return,4,2505,2.6,1.9,1.1,237
+WH-10226,2026-06-05,5,15,Zone-A,Afternoon, grocery & staples ,Fulfilled,None,No Return,5,2029,1.7,1.1,1.1,195
+WH-10227,2026-06-05,5,12,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,5,1819,2.6,1.6,1.3,216
+WH-10228,2026-06-05,5,21,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,3,3281,3.5,2.0,1.6,226
+WH-10229,2026-06-05,5,13,Zone-B,Morning,Personal Care,Fulfilled,None,No Return,3,1190,3.5,2.0,1.5,228
+WH-10230,2026-06-05,5,15,Zone-B,Afternoon,Home & Kitchen,Fulfilled,Damaged in Handling,Return Processed,3,2161,2.7,1.6,1.7,224
+WH-10231,2026-06-05,5,14,Zone-A,Afternoon,Grocery & Staples,Cancelled,Picking Delay,No Return,1,775,0.0,0.0,0.0,54
+WH-10232,2026-06-05,5,8,Zone-B,Morning,Grocery & Staples,Fulfilled,None,No Return,5,1733,3.5,1.6,1.7,236
+WH-10233,2026-06-05,5,10,Zone-C,Morning,Electronics,Fulfilled,None,No Return,4,4958,0.8,2.2,1.4,183
+WH-10234,2026-06-05,5,13,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,2,1758,1.6,0.6,1.4,147
+WH-10235,2026-06-05,5,14,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,2,1694,2.0,0.6,1.2,159
+WH-10236,2026-06-05,5,19,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,4,2505,3.5,1.8,1.2,217
+WH-10237,2026-06-05,5,10,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,5,1815,2.3,0.8,1.6,170
+WH-10238,2026-06-05,5,7,Zone-B,Morning,Electronics,Fulfilled,None,No Return,2,5521,3.3,1.5,1.3,211
+WH-10239,2026-06-05,5,16,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,3,719,2.0,0.7,1.5,159
+WH-10240,2026-06-05,5,7,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,4,1309,1.7,0.9,1.6,142
+WH-10241,2026-06-05,5,9,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,1,1272,2.3,1.0,1.3,163
+WH-10242,2026-06-05,5,15,Zone-A,Afternoon,Home & Kitchen,Fulfilled,None,No Return,1,1541,2.0,1.0,1.6,125
+WH-10243,2026-06-05,5,13,Zone-B,Morning, apparel ,Fulfilled,None,No Return,3,2133,3.5,1.9,1.6,201
+WH-10244,2026-06-05,5,20,Zone-C,Afternoon,Grocery & Staples,Fulfilled,None,No Return,7,882,1.0,2.6,1.3,214
+WH-10245,2026-06-05,5,11,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,5,1367,1.2,1.0,1.4,181
+WH-10246,2026-06-05,5,15,Zone-B,Afternoon,Home & Kitchen,Cancelled,Picking Delay,No Return,6,2895,0.0,0.0,0.0,34
+WH-10247,2026-06-05,5,8,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,3,1012,2.0,0.9,1.5,170
+WH-10248,2026-06-05,5,14,Zone-B,Afternoon,Grocery & Staples,Fulfilled,None,No Return,5,1208,3.0,2.2,1.1,244
+WH-10249,2026-06-05,5,3,Zone-A,Night, grocery & staples ,Fulfilled,None,No Return,7,1489,2.6,0.9,1.8,187
+WH-10250,2026-06-05,5,15,Zone-A,Afternoon,Electronics,Cancelled,Stockout / OOS,No Return,5,2214,0.0,0.0,0.0,29
+WH-10251,2026-06-05,5,9,Zone-B,Morning, home & kitchen ,Fulfilled,None,No Return,7,3658,2.9,1.8,1.5,234
+WH-10252,2026-06-05,5,4,Zone-A,Night,Home & Kitchen,Cancelled,Picking Delay,No Return,3,3143,0.0,0.0,0.0,53
+WH-10253,2026-06-05,5,7,Zone-C,Morning,Home & Kitchen,Fulfilled,None,No Return,5,2544,0.8,1.4,1.2,210
+WH-10254,2026-06-05,5,15,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,4,2305,2.8,1.8,1.6,208
+WH-10255,2026-06-05,5,20,Zone-A,Afternoon,Home & Kitchen,Fulfilled,None,No Return,4,2223,1.8,1.1,1.4,171
+WH-10256,2026-06-05,5,6,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,4,1173,2.3,0.6,1.5,161
+WH-10257,2026-06-05,5,11,Zone-B,Morning, apparel ,Fulfilled,None,No Return,6,2163,2.5,1.3,1.3,228
+WH-10258,2026-06-05,5,13,Zone-A,Morning,Grocery & Staples,fulfilled ,None,No Return,3,1137,1.8,0.9,1.6,182
+WH-10259,2026-06-05,5,12,Zone-B,Morning,Apparel,Fulfilled,None,No Return,5,2469,2.7,1.9,1.7,211
+WH-10260,2026-06-05,5,12,Zone-A,Morning,Electronics,Cancelled,Stockout / OOS,No Return,1,5831,0.0,0.0,0.0,30
+WH-10261,2026-06-05,5,14,Zone-A,Afternoon,Electronics,Cancelled,Stockout / OOS,No Return,6,6317,0.0,0.0,0.0,55
+WH-10262,2026-06-05,5,17,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,4,3524,3.5,1.7,1.4,205
+WH-10263,2026-06-05,5,14,Zone-C,Afternoon, personal care ,Fulfilled,None,No Return,4,2153,1.4,2.3,1.3,210
+WH-10264,2026-06-05,5,11,Zone-B,Morning,Electronics,Fulfilled,Wrong SKU Packed,Return Processed,3,5631,3.2,1.7,1.6,202
+WH-10265,2026-06-05,5,13,Zone-B,Morning,Electronics,Fulfilled,None,No Return,5,3606,3.1,1.8,1.7,229
+WH-10266,2026-06-05,5,11,Zone-C,Morning,Electronics,Fulfilled,None,No Return,4,5523,1.3,1.6,1.5,223
+WH-10267,2026-06-05,5,6,Zone-A,Morning, apparel ,fulfilled ,None,No Return,3,1842,1.7,1.0,1.4,165
+WH-10268,2026-06-05,5,10,Zone-B,Morning,Home & Kitchen,Cancelled,Stockout / OOS,No Return,3,1442,0.0,0.0,0.0,37
+WH-10269,2026-06-05,5,9,Zone-C,morning, home & kitchen ,Fulfilled,None,No Return,6,2243,1.0,1.7,1.3,215
+WH-10270,2026-06-06,6,15,Zone-B,Afternoon,Grocery & Staples,Fulfilled,None,No Return,1,904,3.6,2.3,1.0,216
+WH-10271,2026-06-06,6,17,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,2,2346,4.0,1.7,1.5,202
+WH-10272,2026-06-06,6,16,Zone-A,Afternoon,Apparel,Fulfilled,None,No Return,7,2607,2.1,0.6,1.2,187
+WH-10273,2026-06-06,6,8,Zone-A,Morning,Electronics,Fulfilled,Wrong SKU Packed,Return Processed,2,4870,1.8,0.8,1.5,154
+WH-10274,2026-06-06,6,13,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,2,2425,3.2,1.9,1.6,182
+WH-10275,2026-06-06,6,15,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,4,1645,3.1,1.5,1.3,242
+WH-10276,2026-06-06,6,14,Zone-A,Afternoon,Electronics,Fulfilled,None,No Return,5,3212,1.7,0.7,1.1,161
+WH-10277,2026-06-06,6,15,Zone-C,Afternoon,Electronics,Fulfilled,None,No Return,2,4380,1.2,2.2,1.4,193
+WH-10278,2026-06-06,6,16,Zone-B,Afternoon,Personal Care,Fulfilled,None,No Return,6,1073,2.6,2.1,1.4,214
+WH-10279,2026-06-06,6,15,Zone-A,afternoon,Grocery & Staples,Fulfilled,None,No Return,5,1205,1.8,0.9,1.4,178
+WH-10280,2026-06-06,6,16,Zone-A,Afternoon, electronics ,Fulfilled,None,No Return,2,4237,2.2,1.1,1.4,163
+WH-10281,2026-06-06,6,10,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,2,640,1.6,0.8,1.4,172
+WH-10282,2026-06-06,6,7,Zone-A,Morning,Home & Kitchen,Fulfilled,None,No Return,1,1651,2.3,0.8,1.2,158
+WH-10283,2026-06-06,6,21,Zone-A,Afternoon,Electronics,Cancelled,Stockout / OOS,No Return,2,5195,0.0,0.0,0.0,41
+WH-10284,2026-06-06,6,14,Zone-A,afternoon,Grocery & Staples,Fulfilled,None,No Return,2,1563,1.4,1.0,1.1,139
+WH-10285,2026-06-06,6,9,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,2,1560,1.5,0.8,1.4,165
+WH-10286,2026-06-06,6,15,Zone-B,Afternoon, home & kitchen ,Fulfilled,None,No Return,4,2769,3.0,1.8,1.3,203
+WH-10287,2026-06-06,6,11,Zone-C,Morning,Electronics,Fulfilled,None,No Return,2,6249,1.2,2.3,1.2,190
+WH-10288,2026-06-06,6,14,Zone-A,Afternoon,Personal Care,Cancelled,Stockout / OOS,No Return,3,1517,0.0,0.0,0.0,53
+WH-10289,2026-06-06,6,9,Zone-B,Morning,Personal Care,Fulfilled,Picking Delay,Return Processed,6,1431,2.1,2.2,1.4,229
+WH-10290,2026-06-06,6,13,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,6,2171,1.4,0.6,1.5,190
+WH-10291,2026-06-06,6,16,Zone-C,Afternoon,Personal Care,Fulfilled,None,No Return,3,720,1.4,1.8,1.6,184
+WH-10292,2026-06-06,6,14,Zone-B,Afternoon,Grocery & Staples,Fulfilled,None,No Return,6,1201,3.1,2.1,1.6,219
+WH-10293,2026-06-06,6,13,Zone-C,Morning,Personal Care,Fulfilled,None,No Return,7,1517,0.9,2.2,1.3,228
+WH-10294,2026-06-06,6,7,Zone-C,Morning,Grocery & Staples,Fulfilled,None,No Return,3,768,0.8,1.7,1.2,198
+WH-10295,2026-06-06,6,7,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,1,700,1.7,0.7,1.4,166
+WH-10296,2026-06-06,6,16,Zone-C,Afternoon,Home & Kitchen,Fulfilled,None,No Return,7,3152,1.2,2.2,1.4,231
+WH-10297,2026-06-06,6,13,Zone-A,Morning, grocery & staples ,Fulfilled,None,No Return,2,862,2.1,0.7,1.6,152
+WH-10298,2026-06-06,6,22,Zone-C,Night,Grocery & Staples,Fulfilled,None,No Return,6,2170,2.2,2.4,1.7,203
+WH-10299,2026-06-06,6,7,Zone-A,Morning,Grocery & Staples,fulfilled ,None,No Return,1,1425,2.1,1.0,1.2,132
+WH-10300,2026-06-06,6,13,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,6,1690,1.3,0.6,1.0,185
+WH-10301,2026-06-06,6,15,Zone-A,Afternoon, grocery & staples ,Fulfilled,None,No Return,3,793,1.9,0.6,1.3,164
+WH-10302,2026-06-06,6,10,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,7,1846,1.7,0.8,1.5,201
+WH-10303,2026-06-06,6,13,Zone-B,Morning,Grocery & Staples,Fulfilled,None,No Return,2,1574,3.5,1.8,1.5,219
+WH-10304,2026-06-06,6,6,Zone-B,Morning,Grocery & Staples,Fulfilled,None,No Return,1,1385,3.7,1.4,1.4,188
+WH-10305,2026-06-06,6,17,Zone-A,Afternoon,Grocery & Staples,cancelled ,Picking Delay,No Return,2,1499,0.0,0.0,0.0,48
+WH-10306,2026-06-06,6,6,Zone-B,Morning,Apparel,Fulfilled,None,No Return,3,2725,2.9,1.8,1.6,193
+WH-10307,2026-06-06,6,8,Zone-A,Morning,Home & Kitchen,Fulfilled,None,No Return,7,3015,1.7,1.1,1.5,190
+WH-10308,2026-06-06,6,12,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,5,2256,2.0,0.7,0.9,155
+WH-10309,2026-06-06,6,20,Zone-C,Afternoon,Electronics,Fulfilled,None,No Return,5,3077,1.2,2.4,1.6,209
+WH-10310,2026-06-06,6,15,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,5,1440,3.1,2.0,1.1,215
+WH-10311,2026-06-06,6,8,Zone-B,Morning,Apparel,Fulfilled,None,No Return,2,1246,2.8,1.9,1.5,202
+WH-10312,2026-06-06,6,11,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,6,922,1.8,0.9,1.5,181
+WH-10313,2026-06-06,6,3,Zone-B,Night, home & kitchen ,Fulfilled,None,No Return,7,4142,3.8,1.3,1.7,220
+WH-10314,2026-06-06,6,7,Zone-C,Morning,Grocery & Staples,Fulfilled,None,No Return,7,2308,1.2,1.5,1.4,227
+WH-10315,2026-06-06,6,21,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,2,1680,1.8,1.0,1.8,173
+WH-10316,2026-06-06,6,11,Zone-A,Morning, electronics ,cancelled ,Stockout / OOS,No Return,3,5808,0.0,0.0,0.0,46
+WH-10317,2026-06-06,6,17,Zone-B,afternoon,Home & Kitchen,Fulfilled,None,No Return,3,3046,2.7,2.1,1.5,225
+WH-10318,2026-06-06,6,22,Zone-C,Night,Personal Care,Fulfilled,None,No Return,2,1413,2.3,2.1,1.7,178
+WH-10319,2026-06-06,6,7,Zone-C,Morning,Grocery & Staples,Fulfilled,None,No Return,2,1404,1.0,2.1,1.4,175
+WH-10320,2026-06-06,6,6,Zone-B,Morning, apparel ,Fulfilled,None,No Return,4,1383,3.5,1.8,1.4,224
+WH-10321,2026-06-06,6,11,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,2,2836,3.9,1.7,1.4,193
+WH-10322,2026-06-06,6,13,Zone-B,Morning,Grocery & Staples,Fulfilled,None,No Return,5,1486,3.9,2.0,1.1,252
+WH-10323,2026-06-06,6,3,Zone-C,Night,Electronics,Fulfilled,None,No Return,5,2593,1.6,2.2,1.5,221
+WH-10324,2026-06-06,6,18,Zone-A,Afternoon,Apparel,Cancelled,Stockout / OOS,No Return,3,2381,0.0,0.0,0.0,43
+WH-10325,2026-06-06,6,17,Zone-C,Afternoon,Personal Care,Fulfilled,None,No Return,6,2205,1.4,2.1,1.4,217
+WH-10326,2026-06-06,6,19,Zone-A,afternoon,Grocery & Staples,Fulfilled,None,No Return,1,908,2.2,0.8,1.3,133
+WH-10327,2026-06-07,7,15,Zone-A,Afternoon,Home & Kitchen,Fulfilled,None,No Return,4,3582,1.4,0.7,1.6,178
+WH-10328,2026-06-07,7,12,Zone-C,morning, apparel ,Fulfilled,None,No Return,1,1955,1.2,2.2,1.2,188
+WH-10329,2026-06-07,7,15,Zone-B,Afternoon,Apparel,fulfilled ,None,No Return,7,2857,2.4,1.5,1.4,237
+WH-10330,2026-06-07,7,2,Zone-A,Night,Grocery & Staples,Fulfilled,None,No Return,6,1646,2.9,0.7,2.1,175
+WH-10331,2026-06-07,7,8,Zone-B,Morning,Electronics,Fulfilled,None,No Return,7,3696,3.3,1.3,1.2,243
+WH-10332,2026-06-07,7,13,Zone-B,Morning,Apparel,Fulfilled,None,No Return,7,2323,3.6,1.8,1.1,265
+WH-10333,2026-06-07,7,18,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,1,629,1.9,0.7,1.3,133
+WH-10334,2026-06-07,7,6,Zone-A,Morning,Apparel,Fulfilled,None,No Return,6,1597,1.7,0.9,1.4,196
+WH-10335,2026-06-07,7,16,Zone-A,Afternoon,Home & Kitchen,Fulfilled,None,No Return,4,3823,2.1,0.9,1.8,164
+WH-10336,2026-06-07,7,15,Zone-B,Afternoon,Home & Kitchen,Cancelled,Stockout / OOS,No Return,2,3390,0.0,0.0,0.0,30
+WH-10337,2026-06-07,7,11,Zone-C,Morning,Personal Care,Fulfilled,None,No Return,4,1222,1.3,2.4,1.8,210
+WH-10338,2026-06-07,7,13,Zone-A,Morning,Grocery & Staples,Cancelled,Stockout / OOS,No Return,2,1104,0.0,0.0,0.0,46
+WH-10339,2026-06-07,7,10,Zone-C,Morning,Personal Care,Fulfilled,None,No Return,4,1215,1.0,1.7,1.4,208
+WH-10340,2026-06-07,7,15,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,3,931,3.0,1.6,1.5,196
+WH-10341,2026-06-07,7,15,Zone-B,Afternoon,Home & Kitchen,fulfilled ,None,No Return,6,3623,2.9,1.8,1.7,239
+WH-10342,2026-06-07,7,14,Zone-A,Afternoon,Home & Kitchen,Fulfilled,None,No Return,6,2756,1.4,0.9,1.4,185
+WH-10343,2026-06-07,7,17,Zone-B,Afternoon, grocery & staples ,Fulfilled,None,No Return,6,1765,2.7,1.9,1.6,212
+WH-10344,2026-06-07,7,15,Zone-C,Afternoon,Electronics,Fulfilled,None,No Return,5,2707,1.0,2.2,1.6,194
+WH-10345,2026-06-07,7,7,Zone-A,morning,Home & Kitchen,Fulfilled,None,No Return,3,3334,2.3,0.7,1.7,178
+WH-10346,2026-06-07,7,14,Zone-A,Afternoon,Home & Kitchen,Fulfilled,None,No Return,2,1064,2.1,1.0,1.5,145
+WH-10347,2026-06-07,7,19,Zone-A,Afternoon, grocery & staples ,Fulfilled,None,No Return,3,1592,1.9,0.7,1.4,142
+WH-10348,2026-06-07,7,10,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,6,1474,1.9,1.0,1.4,178
+WH-10349,2026-06-07,7,12,Zone-B,Morning,Grocery & Staples,Fulfilled,None,No Return,5,1640,3.1,1.8,1.6,226
+WH-10350,2026-06-07,7,16,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,4,1308,1.5,0.7,1.7,161
+WH-10351,2026-06-07,7,7,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,4,1046,1.4,1.0,1.4,172
+WH-10352,2026-06-07,7,10,Zone-B,Morning,Electronics,Fulfilled,None,No Return,1,4288,2.8,2.0,1.2,188
+WH-10353,2026-06-07,7,6,Zone-C,Morning,Apparel,fulfilled ,None,No Return,2,2325,1.2,2.6,1.4,192
+WH-10354,2026-06-07,7,8,Zone-A,Morning, grocery & staples ,Fulfilled,None,No Return,7,1833,1.6,0.8,1.6,189
+WH-10355,2026-06-07,7,19,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,7,1158,2.2,1.0,1.2,209
+WH-10356,2026-06-07,7,11,Zone-B,Morning, home & kitchen ,Fulfilled,None,No Return,2,2098,2.7,2.0,1.1,180
+WH-10357,2026-06-07,7,2,Zone-A,Night,Grocery & Staples,Fulfilled,None,No Return,3,1071,3.0,1.0,1.5,155
+WH-10358,2026-06-07,7,19,Zone-A,Afternoon,Home & Kitchen,Fulfilled,None,No Return,1,2299,1.7,0.8,1.5,157
+WH-10359,2026-06-07,7,6,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,7,1780,1.8,1.0,1.3,172
+WH-10360,2026-06-07,7,16,Zone-A,afternoon,Grocery & Staples,Fulfilled,None,No Return,5,1594,1.9,1.0,1.1,183
+WH-10361,2026-06-07,7,13,Zone-C,Morning,Electronics,Fulfilled,None,No Return,2,2749,0.9,2.2,1.6,183
+WH-10362,2026-06-07,7,14,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,1,1141,1.3,0.9,1.1,145
+WH-10363,2026-06-07,7,6,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,2,1604,2.1,0.9,1.4,146
+WH-10364,2026-06-07,7,6,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,7,3897,2.4,1.8,1.3,233
+WH-10365,2026-06-07,7,15,Zone-C,Afternoon,Home & Kitchen,Fulfilled,None,No Return,1,1262,1.0,2.1,1.2,159
+WH-10366,2026-06-07,7,3,Zone-B,Night,Electronics,Fulfilled,None,No Return,7,3633,3.5,2.1,1.7,236
+WH-10367,2026-06-07,7,10,Zone-A,morning,Grocery & Staples,Fulfilled,None,No Return,4,1935,1.7,1.1,1.5,174
+WH-10368,2026-06-07,7,10,Zone-B,Morning,Grocery & Staples,Fulfilled,None,No Return,4,1257,2.9,1.7,1.8,193
+WH-10369,2026-06-07,7,10,Zone-A,Morning, home & kitchen ,Fulfilled,None,No Return,2,3605,2.3,0.9,1.3,159
+WH-10370,2026-06-07,7,13,Zone-B,Morning,Electronics,Fulfilled,None,No Return,1,4848,2.9,1.9,1.3,186
+WH-10371,2026-06-07,7,8,Zone-B,Morning, home & kitchen ,Fulfilled,None,No Return,6,2308,2.9,1.4,1.6,249
+WH-10372,2026-06-07,7,12,Zone-A,Morning,Home & Kitchen,Cancelled,Stockout / OOS,No Return,2,2726,0.0,0.0,0.0,36
+WH-10373,2026-06-07,7,15,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,3,1518,2.2,0.9,1.4,159
+WH-10374,2026-06-07,7,20,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,7,1911,2.9,1.9,1.4,221
+WH-10375,2026-06-07,7,9,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,4,1251,2.3,0.6,1.5,168
+WH-10376,2026-06-07,7,12,Zone-A,Morning,Electronics,Fulfilled,None,No Return,2,3020,2.1,0.7,1.5,149
+WH-10377,2026-06-07,7,13,Zone-B,Morning,Personal Care,Fulfilled,None,No Return,4,1428,3.9,2.0,1.3,215
+WH-10378,2026-06-07,7,7,Zone-A,Morning,Apparel,Fulfilled,None,No Return,5,1285,2.2,0.6,1.1,158
+WH-10379,2026-06-07,7,7,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,3,1361,1.8,0.7,1.2,158
+WH-10380,2026-06-07,7,15,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,3,1537,1.1,0.8,1.6,165
+WH-10381,2026-06-08,8,19,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,1,1275,2.7,1.5,1.2,198
+WH-10382,2026-06-08,8,11,Zone-A,morning,Personal Care,fulfilled ,None,No Return,3,1930,1.7,0.9,1.2,161
+WH-10383,2026-06-08,8,10,Zone-C,Morning,Apparel,Fulfilled,None,No Return,1,813,1.5,1.7,1.3,175
+WH-10384,2026-06-08,8,5,Zone-C,Night, electronics ,Fulfilled,None,No Return,4,3156,1.6,1.7,1.9,198
+WH-10385,2026-06-08,8,14,Zone-B,Afternoon,Grocery & Staples,Fulfilled,None,No Return,4,872,3.1,1.7,1.6,232
+WH-10386,2026-06-08,8,14,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,2,635,2.0,0.7,1.3,143
+WH-10387,2026-06-08,8,17,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,6,1292,1.7,0.9,1.8,176
+WH-10388,2026-06-08,8,10,Zone-A,morning,Apparel,fulfilled ,None,No Return,2,1175,1.5,0.8,1.2,170
+WH-10389,2026-06-08,8,8,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,3,1618,2.2,0.7,1.5,140
+WH-10390,2026-06-08,8,7,Zone-C,Morning,Electronics,Fulfilled,None,No Return,2,2977,1.2,1.8,1.5,179
+WH-10391,2026-06-08,8,7,Zone-C,Morning, electronics ,Fulfilled,None,No Return,7,4044,0.9,2.0,1.5,228
+WH-10392,2026-06-08,8,6,Zone-A,morning,Electronics,Fulfilled,None,No Return,7,2832,2.3,0.8,1.6,186
+WH-10393,2026-06-08,8,13,Zone-C,Morning,Grocery & Staples,fulfilled ,None,No Return,5,1343,1.5,2.2,1.1,237
+WH-10394,2026-06-08,8,14,Zone-B,Afternoon,Home & Kitchen,Cancelled,Stockout / OOS,No Return,2,3475,0.0,0.0,0.0,30
+WH-10395,2026-06-08,8,16,Zone-A,Afternoon,Electronics,Fulfilled,None,No Return,7,5223,2.4,0.8,1.4,188
+WH-10396,2026-06-08,8,3,Zone-B,Night,Home & Kitchen,Fulfilled,None,No Return,1,3705,4.2,1.3,1.5,196
+WH-10397,2026-06-08,8,12,Zone-C,morning,Electronics,Fulfilled,None,No Return,6,4527,1.5,1.9,1.3,204
+WH-10398,2026-06-08,8,12,Zone-A,Morning,Home & Kitchen,Fulfilled,None,No Return,3,1159,2.0,0.7,1.4,176
+WH-10399,2026-06-08,8,9,Zone-B,Morning, home & kitchen ,Fulfilled,None,No Return,1,3673,2.8,1.6,1.3,213
+WH-10400,2026-06-08,8,12,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,3,1452,1.8,0.6,1.1,145
+WH-10401,2026-06-08,8,13,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,2,769,2.0,0.9,1.1,179
+WH-10402,2026-06-08,8,14,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,6,1177,4.2,1.4,1.4,253
+WH-10403,2026-06-08,8,7,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,6,1581,2.1,1.0,1.4,201
+WH-10404,2026-06-08,8,5,Zone-C,Night, home & kitchen ,Fulfilled,None,No Return,4,1880,2.0,1.7,1.9,195
+WH-10405,2026-06-08,8,10,Zone-B,Morning,Electronics,Fulfilled,None,No Return,1,3253,3.2,1.4,1.6,216
+WH-10406,2026-06-08,8,14,Zone-B,Afternoon,Home & Kitchen,Fulfilled,Damaged in Handling,Return Processed,1,3245,2.7,1.3,1.4,193
+WH-10407,2026-06-08,8,15,Zone-C,Afternoon,Electronics,Fulfilled,None,No Return,1,6315,1.3,2.1,1.5,165
+WH-10408,2026-06-08,8,15,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,3,3548,3.8,1.6,1.9,214
+WH-10409,2026-06-08,8,18,Zone-C,Afternoon,Grocery & Staples,Fulfilled,None,No Return,4,1132,1.0,2.6,1.6,214
+WH-10410,2026-06-08,8,13,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,7,3489,3.2,1.7,1.3,248
+WH-10411,2026-06-08,8,7,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,3,2652,3.7,2.0,1.6,189
+WH-10412,2026-06-08,8,17,Zone-B,Afternoon,Home & Kitchen,Cancelled,Damaged in Handling,No Return,1,2545,0.0,0.0,0.0,55
+WH-10413,2026-06-08,8,16,Zone-B,Afternoon,Electronics,Fulfilled,None,No Return,1,3313,3.9,2.0,1.3,201
+WH-10414,2026-06-08,8,14,Zone-C,Afternoon,Personal Care,Fulfilled,None,No Return,2,1425,1.1,2.5,1.8,174
+WH-10415,2026-06-08,8,8,Zone-A,Morning,Grocery & Staples,Fulfilled,Damaged in Handling,Return Processed,7,1607,2.2,0.6,1.3,184
+WH-10416,2026-06-08,8,10,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,6,1345,2.0,0.6,1.4,201
+WH-10417,2026-06-08,8,16,Zone-C,Afternoon,Home & Kitchen,Fulfilled,Damaged in Handling,Return Processed,3,2848,1.0,1.7,1.1,199
+WH-10418,2026-06-08,8,4,Zone-A,Night,Home & Kitchen,Fulfilled,Picking Delay,Return Processed,7,2002,2.7,1.0,1.7,195
+WH-10419,2026-06-08,8,12,Zone-C,Morning,Home & Kitchen,Fulfilled,None,No Return,2,1259,1.0,2.3,1.6,174
+WH-10420,2026-06-08,8,9,Zone-B,Morning,Apparel,Fulfilled,None,No Return,2,1060,2.4,1.6,1.3,212
+WH-10421,2026-06-08,8,15,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,2,1386,2.9,1.9,1.6,195
+WH-10422,2026-06-08,8,16,Zone-C,Afternoon,Personal Care,Fulfilled,None,No Return,3,1703,1.2,2.0,1.3,208
+WH-10423,2026-06-08,8,18,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,6,2737,4.1,1.9,1.4,218
+WH-10424,2026-06-08,8,5,Zone-B,Night, apparel ,Fulfilled,None,No Return,3,1013,3.6,1.9,1.4,202
+WH-10425,2026-06-08,8,14,Zone-A,afternoon,Electronics,Fulfilled,None,No Return,7,4028,2.6,0.9,1.5,185
+WH-10426,2026-06-08,8,11,Zone-C,Morning,Home & Kitchen,Fulfilled,None,No Return,1,3119,1.3,1.8,1.3,170
+WH-10427,2026-06-08,8,12,Zone-A,Morning,Grocery & Staples,Cancelled,Stockout / OOS,No Return,6,1883,0.0,0.0,0.0,52
+WH-10428,2026-06-08,8,17,Zone-A,Afternoon, grocery & staples ,Fulfilled,None,No Return,4,1320,2.2,0.8,1.6,173
+WH-10429,2026-06-08,8,13,Zone-A,Morning,Electronics,fulfilled ,None,No Return,5,3885,1.5,0.9,1.8,173
+WH-10430,2026-06-08,8,7,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,6,2979,4.2,1.4,1.3,230
+WH-10431,2026-06-08,8,15,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,5,2343,3.7,1.7,1.5,231
+WH-10432,2026-06-08,8,10,Zone-B,Morning,Apparel,Fulfilled,Wrong SKU Packed,Return Processed,6,2304,3.4,2.2,1.0,249
+WH-10433,2026-06-08,8,15,Zone-B,Afternoon, home & kitchen ,Fulfilled,None,No Return,4,2349,3.7,2.0,1.6,246
+WH-10434,2026-06-08,8,16,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,3,1488,2.1,0.9,1.4,163
+WH-10435,2026-06-08,8,2,Zone-A,Night,Personal Care,Fulfilled,None,No Return,6,2267,2.9,0.7,2.0,181
+WH-10436,2026-06-08,8,15,Zone-A,Afternoon, electronics ,Fulfilled,None,No Return,6,5773,2.1,0.9,1.5,204
+WH-10437,2026-06-08,8,15,Zone-B,Afternoon, home & kitchen ,Fulfilled,Stockout / OOS,Return Processed,1,3533,3.2,1.7,1.4,200
+WH-10438,2026-06-08,8,10,Zone-C,morning,Electronics,Cancelled,Wrong SKU Packed,No Return,5,5354,0.0,0.0,0.0,46
+WH-10439,2026-06-09,9,10,Zone-A,Morning,Apparel,Fulfilled,None,No Return,6,1251,2.4,0.9,1.6,168
+WH-10440,2026-06-09,9,12,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,1,2597,3.6,1.5,1.2,203
+WH-10441,2026-06-09,9,10,Zone-B,Morning,Home & Kitchen,Fulfilled,Wrong SKU Packed,Return Processed,1,1635,3.4,1.6,1.4,214
+WH-10442,2026-06-09,9,16,Zone-A,Afternoon,Electronics,Fulfilled,None,No Return,7,5548,1.4,0.6,1.4,201
+WH-10443,2026-06-09,9,10,Zone-A,Morning, personal care ,Cancelled,Wrong SKU Packed,No Return,1,720,0.0,0.0,0.0,40
+WH-10444,2026-06-09,9,11,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,3,834,2.1,0.7,1.2,149
+WH-10445,2026-06-09,9,8,Zone-B,Morning,Grocery & Staples,Fulfilled,None,No Return,2,1330,2.8,1.6,1.3,189
+WH-10446,2026-06-09,9,14,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,3,2016,2.1,0.7,1.5,165
+WH-10447,2026-06-09,9,12,Zone-B,Morning,Electronics,Fulfilled,None,No Return,1,5682,3.3,1.5,1.4,199
+WH-10448,2026-06-09,9,13,Zone-A,Morning, grocery & staples ,Fulfilled,None,No Return,3,1420,2.0,1.0,1.5,161
+WH-10449,2026-06-09,9,18,Zone-A,Afternoon,Electronics,Cancelled,Damaged in Handling,No Return,1,2701,0.0,0.0,0.0,40
+WH-10450,2026-06-09,9,18,Zone-B,Afternoon,Apparel,fulfilled ,None,No Return,3,1006,3.4,2.0,1.6,214
+WH-10451,2026-06-09,9,16,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,2,2604,2.8,2.0,1.5,192
+WH-10452,2026-06-09,9,6,Zone-B,Morning,Apparel,Fulfilled,Picking Delay,Return Processed,1,1890,3.3,1.9,1.4,199
+WH-10453,2026-06-09,9,16,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,1,1327,2.5,1.9,1.6,195
+WH-10454,2026-06-09,9,3,Zone-B,Night,Apparel,Fulfilled,None,No Return,6,2730,4.6,1.9,1.8,232
+WH-10455,2026-06-09,9,9,Zone-B,Morning, apparel ,Fulfilled,None,No Return,1,1269,2.8,1.9,1.6,200
+WH-10456,2026-06-09,9,17,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,1,992,1.6,0.6,1.4,149
+WH-10457,2026-06-09,9,6,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,5,2589,2.6,2.1,1.4,224
+WH-10458,2026-06-09,9,10,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,4,1445,1.9,0.6,1.6,191
+WH-10459,2026-06-09,9,20,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,1,967,1.9,0.7,1.5,126
+WH-10460,2026-06-09,9,13,Zone-C,Morning,Electronics,Cancelled,Stockout / OOS,No Return,3,2878,0.0,0.0,0.0,45
+WH-10461,2026-06-09,9,16,Zone-C,Afternoon, apparel ,Cancelled,Picking Delay,No Return,1,996,0.0,0.0,0.0,30
+WH-10462,2026-06-09,9,22,Zone-A,Night,Electronics,Fulfilled,None,No Return,3,6305,2.3,0.9,1.8,155
+WH-10463,2026-06-09,9,12,Zone-C,Morning,Personal Care,Fulfilled,None,No Return,4,1484,1.0,1.8,1.3,206
+WH-10464,2026-06-09,9,1,Zone-C,Night,Electronics,Fulfilled,None,No Return,4,3751,2.5,1.9,1.6,193
+WH-10465,2026-06-09,9,8,Zone-A,Morning,Home & Kitchen,Cancelled,Stockout / OOS,No Return,2,3151,0.0,0.0,0.0,50
+WH-10466,2026-06-09,9,12,Zone-A,Morning, home & kitchen ,Fulfilled,None,No Return,5,1421,2.1,1.0,1.4,174
+WH-10467,2026-06-09,9,13,Zone-B,morning,Home & Kitchen,Fulfilled,None,No Return,5,3481,2.6,1.7,1.1,211
+WH-10468,2026-06-09,9,12,Zone-C,Morning,Personal Care,Fulfilled,None,No Return,5,1133,1.3,2.3,1.1,223
+WH-10469,2026-06-09,9,19,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,5,3930,2.9,2.0,1.4,228
+WH-10470,2026-06-09,9,12,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,5,695,2.1,0.6,1.5,185
+WH-10471,2026-06-09,9,11,Zone-A,morning, personal care ,Fulfilled,None,No Return,4,727,1.8,1.1,1.1,180
+WH-10472,2026-06-09,9,12,Zone-B,Morning,Apparel,Fulfilled,None,No Return,6,2308,3.0,1.4,1.4,236
+WH-10473,2026-06-09,9,13,Zone-B,Morning,Apparel,Fulfilled,None,No Return,2,2127,3.4,1.9,1.1,208
+WH-10474,2026-06-09,9,11,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,1,3795,2.5,2.0,1.3,178
+WH-10475,2026-06-09,9,13,Zone-C,Morning, apparel ,Fulfilled,None,No Return,7,1992,1.2,1.6,1.5,231
+WH-10476,2026-06-09,9,13,Zone-A,Morning,Apparel,Fulfilled,None,No Return,2,2525,1.8,0.6,1.5,159
+WH-10477,2026-06-09,9,10,Zone-C,Morning, grocery & staples ,Fulfilled,None,No Return,4,1749,1.3,1.8,1.2,214
+WH-10478,2026-06-09,9,13,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,4,2082,1.8,0.8,1.2,173
+WH-10479,2026-06-09,9,11,Zone-C,Morning,Grocery & Staples,Fulfilled,None,No Return,7,2136,1.0,2.0,1.7,238
+WH-10480,2026-06-09,9,12,Zone-A,morning,Grocery & Staples,Fulfilled,None,No Return,1,1727,1.9,1.1,1.7,136
+WH-10481,2026-06-09,9,7,Zone-A,Morning, home & kitchen ,Fulfilled,None,No Return,2,2633,2.0,1.0,1.5,177
+WH-10482,2026-06-09,9,14,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,1,757,1.6,0.8,1.6,149
+WH-10483,2026-06-09,9,14,Zone-C,Afternoon,Electronics,Fulfilled,None,No Return,4,3007,1.4,2.3,1.4,221
+WH-10484,2026-06-09,9,7,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,6,2088,3.8,1.4,1.4,232
+WH-10485,2026-06-09,9,7,Zone-C,Morning, personal care ,Fulfilled,None,No Return,2,752,1.2,2.0,1.6,204
+WH-10486,2026-06-09,9,17,Zone-A,afternoon, grocery & staples ,Fulfilled,None,No Return,4,1855,1.6,0.7,1.3,181
+WH-10487,2026-06-09,9,1,Zone-A,Night,Grocery & Staples,Fulfilled,None,No Return,2,1208,3.3,1.0,1.6,154
+WH-10488,2026-06-09,9,10,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,4,1258,1.3,0.9,1.4,155
+WH-10489,2026-06-09,9,15,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,3,1125,1.9,0.8,1.6,149
+WH-10490,2026-06-10,10,15,Zone-A,Afternoon,Personal Care,Fulfilled,Wrong SKU Packed,Return Processed,7,1701,1.5,0.8,0.9,192
+WH-10491,2026-06-10,10,4,Zone-A,Night,Grocery & Staples,fulfilled ,None,No Return,4,2090,2.4,0.9,1.5,161
+WH-10492,2026-06-10,10,9,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,6,1126,1.4,0.8,1.4,183
+WH-10493,2026-06-10,10,18,Zone-A,Afternoon,Home & Kitchen,Fulfilled,None,No Return,5,3706,1.9,0.8,1.5,179
+WH-10494,2026-06-10,10,18,Zone-B,Afternoon,Grocery & Staples,fulfilled ,None,No Return,1,1063,3.6,1.9,1.1,215
+WH-10495,2026-06-10,10,3,Zone-A,Night,Apparel,Fulfilled,None,No Return,4,1156,2.8,0.7,1.6,169
+WH-10496,2026-06-10,10,4,Zone-B,Night,Electronics,Fulfilled,None,No Return,1,5086,5.1,1.2,1.9,197
+WH-10497,2026-06-10,10,7,Zone-A,Morning,Grocery & Staples,Cancelled,Picking Delay,No Return,1,1778,0.0,0.0,0.0,54
+WH-10498,2026-06-10,10,15,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,4,1731,1.9,1.0,1.4,171
+WH-10499,2026-06-10,10,17,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,5,1969,1.2,0.7,1.4,199
+WH-10500,2026-06-10,10,2,Zone-A,Night,Grocery & Staples,Fulfilled,None,No Return,1,965,2.7,0.9,1.6,151
+WH-10501,2026-06-10,10,3,Zone-C,night,Grocery & Staples,Fulfilled,None,No Return,4,1939,2.1,2.2,1.6,219
+WH-10502,2026-06-10,10,7,Zone-A,morning,Grocery & Staples,Fulfilled,None,No Return,2,606,2.2,0.7,1.3,166
+WH-10503,2026-06-10,10,15,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,5,1908,1.6,0.7,1.1,169
+WH-10504,2026-06-10,10,11,Zone-C,Morning, personal care ,Fulfilled,None,No Return,4,1088,0.9,2.4,1.3,194
+WH-10505,2026-06-10,10,17,Zone-C,Afternoon,Apparel,Fulfilled,Damaged in Handling,Return Processed,2,2417,1.0,2.1,1.6,185
+WH-10506,2026-06-10,10,17,Zone-B,Afternoon,Home & Kitchen,fulfilled ,None,No Return,7,2700,2.8,1.4,1.2,242
+WH-10507,2026-06-10,10,15,Zone-A,Afternoon,Electronics,Fulfilled,None,No Return,2,2737,1.4,0.8,1.3,145
+WH-10508,2026-06-10,10,20,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,1,2251,2.7,1.4,1.7,192
+WH-10509,2026-06-10,10,20,Zone-C,afternoon,Home & Kitchen,Fulfilled,None,No Return,2,1541,0.8,2.1,1.3,165
+WH-10510,2026-06-10,10,17,Zone-C,Afternoon,Electronics,Fulfilled,Wrong SKU Packed,Return Processed,3,6112,1.1,1.8,1.7,207
+WH-10511,2026-06-10,10,15,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,2,700,1.9,1.0,1.6,154
+WH-10512,2026-06-10,10,12,Zone-B,Morning,Apparel,Fulfilled,None,No Return,4,2438,2.8,1.9,1.5,212
+WH-10513,2026-06-10,10,6,Zone-A,morning,Apparel,Fulfilled,None,No Return,3,1762,1.7,1.0,1.3,156
+WH-10514,2026-06-10,10,7,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,5,1100,1.6,0.7,1.6,186
+WH-10515,2026-06-10,10,14,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,3,1207,1.8,1.0,1.1,174
+WH-10516,2026-06-10,10,10,Zone-A,Morning,Electronics,Fulfilled,None,No Return,2,2814,1.8,0.7,1.4,147
+WH-10517,2026-06-10,10,3,Zone-A,Night,Personal Care,Fulfilled,None,No Return,2,1927,2.7,0.7,1.9,149
+WH-10518,2026-06-10,10,17,Zone-C,Afternoon,Apparel,Fulfilled,None,No Return,6,2679,1.2,2.4,1.8,215
+WH-10519,2026-06-10,10,17,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,4,2248,3.3,1.7,1.1,219
+WH-10520,2026-06-10,10,15,Zone-A,Afternoon, grocery & staples ,Fulfilled,None,No Return,6,1320,1.9,1.1,1.2,193
+WH-10521,2026-06-10,10,22,Zone-B,Night,Apparel,Fulfilled,None,No Return,2,2168,5.3,1.9,1.4,214
+WH-10522,2026-06-10,10,12,Zone-B,Morning, home & kitchen ,Fulfilled,None,No Return,7,1599,3.5,1.8,1.4,222
+WH-10523,2026-06-10,10,12,Zone-C,Morning,Electronics,Fulfilled,None,No Return,2,5821,0.9,1.6,1.6,165
+WH-10524,2026-06-10,10,15,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,2,2496,2.8,1.6,1.0,200
+WH-10525,2026-06-10,10,18,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,5,2146,2.8,1.7,1.2,251
+WH-10526,2026-06-10,10,11,Zone-A,Morning,Apparel,fulfilled ,None,No Return,2,870,2.2,0.9,1.4,153
+WH-10527,2026-06-10,10,12,Zone-C,Morning, electronics ,fulfilled ,None,No Return,2,4421,1.1,2.3,1.7,185
+WH-10528,2026-06-10,10,21,Zone-B,afternoon,Home & Kitchen,Fulfilled,Wrong SKU Packed,Return Processed,3,3021,2.5,1.7,1.3,214
+WH-10529,2026-06-10,10,14,Zone-A,Afternoon,Apparel,Fulfilled,None,No Return,6,2786,1.8,1.0,1.5,162
+WH-10530,2026-06-10,10,15,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,4,1522,1.4,1.0,1.5,174
+WH-10531,2026-06-10,10,16,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,5,1395,1.8,1.0,1.5,185
+WH-10532,2026-06-10,10,6,Zone-B,Morning,Apparel,Fulfilled,None,No Return,3,1593,2.5,1.9,1.7,227
+WH-10533,2026-06-10,10,11,Zone-A,Morning, grocery & staples ,Fulfilled,None,No Return,7,1468,1.6,0.7,1.5,194
+WH-10534,2026-06-10,10,16,Zone-C,Afternoon,Electronics,Fulfilled,None,No Return,4,5463,1.0,2.3,1.2,192
+WH-10535,2026-06-10,10,4,Zone-A,Night,Personal Care,Fulfilled,None,No Return,4,1161,3.0,0.9,1.7,169
+WH-10536,2026-06-10,10,10,Zone-A,Morning,Home & Kitchen,Fulfilled,None,No Return,5,4061,2.1,0.8,1.4,181
+WH-10537,2026-06-10,10,14,Zone-A,Afternoon,Personal Care,Fulfilled,Damaged in Handling,Return Processed,2,814,2.0,1.0,1.5,136
+WH-10538,2026-06-10,10,10,Zone-A,Morning,Electronics,Fulfilled,None,No Return,6,2471,1.5,0.8,1.1,198
+WH-10539,2026-06-10,10,18,Zone-B,Afternoon,Personal Care,Fulfilled,None,No Return,4,1020,2.7,1.4,1.2,224
+WH-10540,2026-06-10,10,9,Zone-B,Morning,Electronics,Fulfilled,Wrong SKU Packed,Return Processed,2,2319,3.0,1.9,1.4,199
+WH-10541,2026-06-10,10,16,Zone-C,Afternoon,Electronics,Fulfilled,None,No Return,7,2803,1.2,1.9,1.6,214
+WH-10542,2026-06-10,10,11,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,5,3319,2.6,1.5,1.5,215
+WH-10543,2026-06-10,10,9,Zone-B,morning,Home & Kitchen,Fulfilled,None,No Return,7,2452,2.7,1.6,1.3,253
+WH-10544,2026-06-10,10,8,Zone-A,Morning, electronics ,Fulfilled,None,No Return,3,2651,2.3,0.8,1.2,172
+WH-10545,2026-06-10,10,10,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,6,3486,2.5,1.5,1.3,242
+WH-10546,2026-06-10,10,2,Zone-C,Night,Personal Care,Fulfilled,None,No Return,7,2055,2.1,2.1,1.8,208
+WH-10547,2026-06-10,10,16,Zone-B,Afternoon,Apparel,fulfilled ,None,No Return,4,1179,3.2,1.3,1.4,216
+WH-10548,2026-06-11,11,7,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,2,1235,2.0,1.0,1.3,180
+WH-10549,2026-06-11,11,15,Zone-C,Afternoon,Home & Kitchen,Fulfilled,None,No Return,6,3495,1.5,2.2,1.1,237
+WH-10550,2026-06-11,11,11,Zone-A,Morning,Home & Kitchen,Fulfilled,None,No Return,4,1265,2.2,1.0,1.3,174
+WH-10551,2026-06-11,11,17,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,4,1059,1.9,0.8,1.6,169
+WH-10552,2026-06-11,11,4,Zone-A,Night,Grocery & Staples,Fulfilled,None,No Return,3,1870,2.7,0.8,2.3,143
+WH-10553,2026-06-11,11,6,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,1,537,1.3,0.9,1.4,138
+WH-10554,2026-06-11,11,20,Zone-C,Afternoon, electronics ,Fulfilled,None,No Return,3,5862,1.5,2.2,1.2,209
+WH-10555,2026-06-11,11,8,Zone-C,Morning,Grocery & Staples,Fulfilled,None,No Return,7,1740,1.0,1.5,1.3,243
+WH-10556,2026-06-11,11,12,Zone-A,Morning, grocery & staples ,Fulfilled,None,No Return,4,1793,1.4,1.0,1.7,187
+WH-10557,2026-06-11,11,10,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,1,992,3.7,1.5,1.5,196
+WH-10558,2026-06-11,11,22,Zone-A,Night,Apparel,fulfilled ,None,No Return,4,1601,2.8,0.8,1.9,163
+WH-10559,2026-06-11,11,15,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,4,1625,1.7,1.0,1.8,168
+WH-10560,2026-06-11,11,18,Zone-C,Afternoon,Home & Kitchen,Fulfilled,None,No Return,5,3374,1.4,2.4,1.2,227
+WH-10561,2026-06-11,11,7,Zone-B,Morning,Home & Kitchen,Cancelled,Damaged in Handling,No Return,3,3118,0.0,0.0,0.0,54
+WH-10562,2026-06-11,11,12,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,2,779,1.7,1.0,1.4,162
+WH-10563,2026-06-11,11,11,Zone-A,Morning,Apparel,Fulfilled,None,No Return,3,2226,1.4,1.1,1.3,155
+WH-10564,2026-06-11,11,7,Zone-A,Morning,Personal Care,Cancelled,Stockout / OOS,No Return,3,1962,0.0,0.0,0.0,34
+WH-10565,2026-06-11,11,15,Zone-C,Afternoon,Apparel,Fulfilled,None,No Return,6,1905,0.9,1.6,1.2,224
+WH-10566,2026-06-11,11,13,Zone-C,Morning, personal care ,Fulfilled,None,No Return,5,1353,1.3,1.9,1.5,230
+WH-10567,2026-06-11,11,15,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,7,1293,1.7,0.7,1.5,184
+WH-10568,2026-06-11,11,11,Zone-C,Morning,Home & Kitchen,Fulfilled,None,No Return,2,2801,1.5,2.0,1.5,188
+WH-10569,2026-06-11,11,8,Zone-C,Morning,Grocery & Staples,Fulfilled,None,No Return,2,1041,1.4,1.7,1.3,197
+WH-10570,2026-06-11,11,15,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,7,2704,3.2,2.0,1.5,240
+WH-10571,2026-06-11,11,3,Zone-B,Night,Home & Kitchen,Fulfilled,None,No Return,3,2346,5.0,2.2,2.1,212
+WH-10572,2026-06-11,11,13,Zone-B,Morning,Electronics,Cancelled,Picking Delay,No Return,5,4403,0.0,0.0,0.0,32
+WH-10573,2026-06-11,11,17,Zone-C,afternoon,Apparel,Cancelled,Damaged in Handling,No Return,3,2185,0.0,0.0,0.0,33
+WH-10574,2026-06-11,11,12,Zone-A,Morning,Personal Care,Fulfilled,Picking Delay,Return Processed,4,1615,2.0,1.0,1.5,179
+WH-10575,2026-06-11,11,16,Zone-A,afternoon,Personal Care,Fulfilled,None,No Return,4,1124,2.2,0.8,1.7,182
+WH-10576,2026-06-11,11,13,Zone-A,Morning,Home & Kitchen,Fulfilled,None,No Return,7,2337,1.5,1.0,1.3,184
+WH-10577,2026-06-11,11,14,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,7,1948,2.6,1.6,1.4,233
+WH-10578,2026-06-11,11,12,Zone-A,Morning,Apparel,Fulfilled,None,No Return,7,1753,2.0,0.6,1.4,220
+WH-10579,2026-06-11,11,5,Zone-A,Night, home & kitchen ,Fulfilled,None,No Return,2,1419,3.0,1.0,1.8,141
+WH-10580,2026-06-11,11,17,Zone-A,Afternoon,Grocery & Staples,Fulfilled,Wrong SKU Packed,Return Processed,7,2099,2.0,0.9,1.3,202
+WH-10581,2026-06-11,11,15,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,7,3579,3.2,1.7,1.3,236
+WH-10582,2026-06-11,11,6,Zone-A,Morning,Electronics,Fulfilled,None,No Return,2,4963,1.8,0.7,1.4,151
+WH-10583,2026-06-11,11,16,Zone-A,Afternoon,Home & Kitchen,Fulfilled,None,No Return,5,3773,1.7,0.9,1.8,160
+WH-10584,2026-06-11,11,11,Zone-C,Morning,Apparel,Fulfilled,None,No Return,1,782,1.4,2.1,1.1,178
+WH-10585,2026-06-11,11,13,Zone-C,Morning,Personal Care,Fulfilled,None,No Return,5,1422,1.1,1.6,1.2,200
+WH-10586,2026-06-11,11,7,Zone-B,Morning,Apparel,Fulfilled,None,No Return,3,1589,3.5,1.8,1.4,223
+WH-10587,2026-06-11,11,6,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,5,1030,1.7,0.9,1.4,195
+WH-10588,2026-06-11,11,14,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,1,1663,2.1,0.7,1.8,160
+WH-10589,2026-06-11,11,23,Zone-B,Night, apparel ,Fulfilled,None,No Return,7,2129,4.2,1.4,1.7,238
+WH-10590,2026-06-11,11,10,Zone-C,Morning,Electronics,Fulfilled,None,No Return,4,5891,1.3,1.8,1.1,203
+WH-10591,2026-06-11,11,14,Zone-A,Afternoon,Grocery & Staples,fulfilled ,None,No Return,7,1565,2.2,1.0,0.9,190
+WH-10592,2026-06-11,11,21,Zone-A,afternoon,Grocery & Staples,Fulfilled,None,No Return,1,609,1.7,0.8,1.4,155
+WH-10593,2026-06-11,11,13,Zone-C,Morning,Home & Kitchen,Fulfilled,None,No Return,6,2269,0.9,1.8,1.2,233
+WH-10594,2026-06-11,11,13,Zone-A,Morning,Grocery & Staples,fulfilled ,None,No Return,1,1765,1.6,0.7,1.3,161
+WH-10595,2026-06-11,11,7,Zone-A,Morning,Home & Kitchen,Fulfilled,None,No Return,7,1603,2.2,0.8,1.4,191
+WH-10596,2026-06-11,11,15,Zone-C,Afternoon,Grocery & Staples,Fulfilled,None,No Return,7,1201,1.4,2.1,1.1,219
+WH-10597,2026-06-11,11,12,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,3,1421,1.7,1.0,1.6,161
+WH-10598,2026-06-11,11,9,Zone-B,Morning, apparel ,Fulfilled,None,No Return,4,1652,2.7,1.7,1.0,221
+WH-10599,2026-06-11,11,16,Zone-C,afternoon,Personal Care,cancelled ,Damaged in Handling,No Return,2,972,0.0,0.0,0.0,39
+WH-10600,2026-06-11,11,16,Zone-A,afternoon,Electronics,Fulfilled,Wrong SKU Packed,Return Processed,6,2828,1.9,1.0,1.5,199
+WH-10601,2026-06-11,11,8,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,1,1759,2.1,1.0,1.1,171
+WH-10602,2026-06-11,11,14,Zone-C,Afternoon,Electronics,Fulfilled,None,No Return,5,4391,1.2,2.5,1.5,222
+WH-10603,2026-06-11,11,6,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,6,1637,1.8,0.8,1.3,192
+WH-10604,2026-06-11,11,8,Zone-B,Morning,Grocery & Staples,Fulfilled,None,No Return,7,1521,2.5,2.1,1.2,256
+WH-10605,2026-06-12,12,17,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,6,2618,3.4,1.4,1.5,233
+WH-10606,2026-06-12,12,15,Zone-A,Afternoon,Personal Care,Cancelled,Wrong SKU Packed,No Return,5,840,0.0,0.0,0.0,43
+WH-10607,2026-06-12,12,10,Zone-B,Morning,Electronics,Fulfilled,None,No Return,1,2686,3.2,1.8,1.3,197
+WH-10608,2026-06-12,12,11,Zone-A,Morning,Personal Care,fulfilled ,None,No Return,7,1191,2.1,0.8,1.4,169
+WH-10609,2026-06-12,12,10,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,3,1615,1.8,0.8,1.1,176
+WH-10610,2026-06-12,12,14,Zone-C,Afternoon, home & kitchen ,Fulfilled,None,No Return,2,3633,1.2,2.3,1.1,190
+WH-10611,2026-06-12,12,17,Zone-A,Afternoon,Home & Kitchen,Cancelled,Picking Delay,No Return,7,2439,0.0,0.0,0.0,43
+WH-10612,2026-06-12,12,13,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,7,1495,2.1,0.8,1.5,176
+WH-10613,2026-06-12,12,17,Zone-A,Afternoon,Home & Kitchen,Fulfilled,None,No Return,7,3124,2.2,1.0,1.4,210
+WH-10614,2026-06-12,12,0,Zone-B,Night,Home & Kitchen,Cancelled,Picking Delay,No Return,3,1270,0.0,0.0,0.0,33
+WH-10615,2026-06-12,12,13,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,5,1450,2.0,1.1,1.7,169
+WH-10616,2026-06-12,12,10,Zone-B,morning,Apparel,Fulfilled,None,No Return,5,1424,3.3,1.8,1.6,240
+WH-10617,2026-06-12,12,7,Zone-B,Morning,Electronics,Cancelled,Stockout / OOS,No Return,4,5504,0.0,0.0,0.0,40
+WH-10618,2026-06-12,12,13,Zone-B,Morning, grocery & staples ,Fulfilled,None,No Return,7,1069,4.1,1.4,1.3,244
+WH-10619,2026-06-12,12,7,Zone-C,Morning,Electronics,Fulfilled,None,No Return,6,3365,0.9,1.7,1.7,205
+WH-10620,2026-06-12,12,20,Zone-C,Afternoon,Apparel,Cancelled,Stockout / OOS,No Return,3,2773,0.0,0.0,0.0,42
+WH-10621,2026-06-12,12,8,Zone-B,Morning, apparel ,Fulfilled,Wrong SKU Packed,Return Processed,6,1243,2.8,1.5,1.7,235
+WH-10622,2026-06-12,12,13,Zone-A,morning,Electronics,Fulfilled,None,No Return,7,4830,2.2,1.0,1.4,199
+WH-10623,2026-06-12,12,11,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,3,3484,3.2,1.8,1.2,206
+WH-10624,2026-06-12,12,16,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,6,2153,2.2,1.6,1.6,244
+WH-10625,2026-06-12,12,16,Zone-A,afternoon,Grocery & Staples,Fulfilled,None,No Return,1,1440,2.5,0.9,1.2,160
+WH-10626,2026-06-12,12,6,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,2,896,1.7,0.6,1.4,158
+WH-10627,2026-06-12,12,13,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,5,1352,1.9,1.0,1.1,181
+WH-10628,2026-06-12,12,14,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,1,2229,2.9,1.5,1.3,177
+WH-10629,2026-06-12,12,11,Zone-C,Morning,Electronics,Fulfilled,None,No Return,7,2693,1.2,2.1,1.3,216
+WH-10630,2026-06-12,12,16,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,7,1794,1.6,0.7,1.7,181
+WH-10631,2026-06-12,12,15,Zone-B,Afternoon, apparel ,Fulfilled,Wrong SKU Packed,Return Processed,6,2960,2.9,1.3,1.3,249
+WH-10632,2026-06-12,12,15,Zone-A,Afternoon,Apparel,Fulfilled,None,No Return,6,1527,2.2,0.8,1.2,183
+WH-10633,2026-06-12,12,15,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,4,1979,1.6,0.7,1.3,160
+WH-10634,2026-06-12,12,18,Zone-A,afternoon, grocery & staples ,Fulfilled,None,No Return,1,1013,1.9,0.9,1.5,142
+WH-10635,2026-06-12,12,10,Zone-A,Morning,Electronics,Fulfilled,None,No Return,2,1969,1.7,1.1,1.3,156
+WH-10636,2026-06-12,12,16,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,7,1287,1.9,0.8,1.7,219
+WH-10637,2026-06-12,12,12,Zone-B,Morning,Electronics,Fulfilled,None,No Return,2,4050,3.6,1.9,1.3,212
+WH-10638,2026-06-12,12,12,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,3,3795,3.6,2.1,1.4,221
+WH-10639,2026-06-12,12,8,Zone-B,Morning, home & kitchen ,Fulfilled,Picking Delay,Return Processed,3,1454,3.5,1.8,1.5,226
+WH-10640,2026-06-12,12,12,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,3,1334,2.1,0.8,1.1,187
+WH-10641,2026-06-12,12,11,Zone-B,Morning,Apparel,Fulfilled,None,No Return,6,2825,3.5,2.1,1.1,242
+WH-10642,2026-06-12,12,8,Zone-C,Morning,Grocery & Staples,Fulfilled,None,No Return,2,1465,1.2,1.7,1.5,185
+WH-10643,2026-06-12,12,10,Zone-C,Morning,Home & Kitchen,Fulfilled,None,No Return,4,2758,0.9,2.1,1.7,219
+WH-10644,2026-06-12,12,8,Zone-C,morning,Home & Kitchen,Cancelled,Stockout / OOS,No Return,1,1158,0.0,0.0,0.0,34
+WH-10645,2026-06-12,12,1,Zone-A,Night,Grocery & Staples,Fulfilled,None,No Return,2,633,2.4,0.9,1.7,173
+WH-10646,2026-06-12,12,0,Zone-B,Night,Personal Care,Fulfilled,None,No Return,4,1570,4.6,1.7,1.9,211
+WH-10647,2026-06-12,12,6,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,4,818,2.2,0.8,1.5,164
+WH-10648,2026-06-12,12,9,Zone-B,Morning,Home & Kitchen,fulfilled ,None,No Return,7,1596,2.8,1.4,1.3,228
+WH-10649,2026-06-12,12,6,Zone-B,Morning,Apparel,Fulfilled,None,No Return,1,1246,3.4,2.0,1.4,196
+WH-10650,2026-06-12,12,14,Zone-C,Afternoon,Electronics,Fulfilled,None,No Return,1,2346,1.4,2.0,1.3,190
+WH-10651,2026-06-12,12,8,Zone-C,Morning,Grocery & Staples,Fulfilled,None,No Return,1,561,1.5,1.7,1.7,195
+WH-10652,2026-06-12,12,12,Zone-B,Morning,Apparel,Fulfilled,None,No Return,2,1695,3.6,1.3,1.7,180
+WH-10653,2026-06-12,12,16,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,1,1381,1.6,0.7,1.5,156
+WH-10654,2026-06-12,12,13,Zone-C,Morning,Home & Kitchen,Fulfilled,None,No Return,5,1728,0.9,2.2,1.3,220
+WH-10655,2026-06-12,12,3,Zone-B,Night,Apparel,Fulfilled,None,No Return,6,1590,4.2,2.0,2.2,227
+WH-10656,2026-06-12,12,9,Zone-A,Morning, grocery & staples ,Fulfilled,Wrong SKU Packed,Return Processed,1,912,1.8,0.8,1.7,130
+WH-10657,2026-06-12,12,3,Zone-B,Night,Home & Kitchen,Fulfilled,Wrong SKU Packed,Return Processed,3,3872,4.8,1.3,1.8,211
+WH-10658,2026-06-12,12,17,Zone-A,Afternoon,Home & Kitchen,Fulfilled,None,No Return,1,1694,1.7,1.0,1.5,159
+WH-10659,2026-06-12,12,8,Zone-B,Morning,Electronics,Cancelled,Wrong SKU Packed,No Return,5,3481,0.0,0.0,0.0,45
+WH-10660,2026-06-12,12,7,Zone-B,Morning,Electronics,Fulfilled,Picking Delay,Return Processed,2,4682,2.1,1.9,1.4,186
+WH-10661,2026-06-12,12,21,Zone-B,Afternoon,Personal Care,fulfilled ,None,No Return,5,1411,3.0,1.8,1.4,237
+WH-10662,2026-06-12,12,13,Zone-C,Morning,Personal Care,Fulfilled,None,No Return,5,1083,0.8,1.8,1.5,205
+WH-10663,2026-06-13,13,9,Zone-A,morning,Grocery & Staples,Fulfilled,None,No Return,7,2291,1.7,0.9,1.6,199
+WH-10664,2026-06-13,13,15,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,2,724,1.8,0.8,1.2,162
+WH-10665,2026-06-13,13,11,Zone-C,Morning, personal care ,Cancelled,Stockout / OOS,No Return,1,1247,0.0,0.0,0.0,45
+WH-10666,2026-06-13,13,20,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,3,1034,1.7,1.0,1.0,165
+WH-10667,2026-06-13,13,11,Zone-B,Morning,Electronics,Fulfilled,None,No Return,3,3570,3.6,2.1,1.5,233
+WH-10668,2026-06-13,13,7,Zone-B,Morning,Apparel,Fulfilled,None,No Return,4,2556,2.2,2.0,1.0,206
+WH-10669,2026-06-13,13,11,Zone-A,Morning,Grocery & Staples,Fulfilled,Wrong SKU Packed,Return Processed,6,2022,2.2,1.0,1.4,195
+WH-10670,2026-06-13,13,16,Zone-C,Afternoon,Grocery & Staples,Fulfilled,None,No Return,4,843,1.1,1.8,1.0,189
+WH-10671,2026-06-13,13,14,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,3,2040,2.3,1.9,0.9,210
+WH-10672,2026-06-13,13,16,Zone-B,Afternoon,Grocery & Staples,Fulfilled,None,No Return,1,749,3.5,1.8,1.4,188
+WH-10673,2026-06-13,13,8,Zone-B,Morning,Apparel,Fulfilled,None,No Return,4,1954,3.5,2.0,1.6,198
+WH-10674,2026-06-13,13,11,Zone-B,Morning,Home & Kitchen,Cancelled,Damaged in Handling,No Return,1,2777,0.0,0.0,0.0,49
+WH-10675,2026-06-13,13,17,Zone-A,Afternoon,Home & Kitchen,Fulfilled,None,No Return,5,1389,2.1,0.8,1.7,164
+WH-10676,2026-06-13,13,14,Zone-C,Afternoon,Electronics,Fulfilled,None,No Return,1,5320,0.8,1.7,1.7,167
+WH-10677,2026-06-13,13,11,Zone-B,Morning,Apparel,Fulfilled,None,No Return,3,2205,2.9,1.6,1.6,199
+WH-10678,2026-06-13,13,15,Zone-A,Afternoon, grocery & staples ,Fulfilled,None,No Return,4,1552,1.7,0.9,1.6,169
+WH-10679,2026-06-13,13,12,Zone-C,Morning,Grocery & Staples,Fulfilled,None,No Return,2,1141,1.3,2.1,1.3,198
+WH-10680,2026-06-13,13,10,Zone-C,Morning,Personal Care,Fulfilled,None,No Return,1,1243,1.3,2.2,1.2,160
+WH-10681,2026-06-13,13,12,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,4,1200,1.7,0.8,1.3,183
+WH-10682,2026-06-13,13,15,Zone-C,Afternoon,Electronics,Cancelled,Damaged in Handling,No Return,7,3031,0.0,0.0,0.0,34
+WH-10683,2026-06-13,13,8,Zone-C,Morning,Apparel,Fulfilled,None,No Return,7,1676,1.5,2.1,1.8,251
+WH-10684,2026-06-13,13,4,Zone-C,Night,Grocery & Staples,cancelled ,Stockout / OOS,No Return,1,681,0.0,0.0,0.0,47
+WH-10685,2026-06-13,13,23,Zone-A,Night, electronics ,Fulfilled,None,No Return,2,3906,3.4,0.6,2.0,175
+WH-10686,2026-06-13,13,18,Zone-C,afternoon,Electronics,Fulfilled,None,No Return,5,6515,1.3,1.7,1.3,235
+WH-10687,2026-06-13,13,22,Zone-B,Night,Home & Kitchen,Fulfilled,None,No Return,2,3450,4.5,1.9,1.8,193
+WH-10688,2026-06-13,13,10,Zone-C,morning,Grocery & Staples,Fulfilled,None,No Return,1,1307,1.2,2.1,1.7,174
+WH-10689,2026-06-13,13,17,Zone-C,Afternoon,Electronics,Cancelled,Picking Delay,No Return,5,4813,0.0,0.0,0.0,36
+WH-10690,2026-06-13,13,10,Zone-C,Morning,Apparel,Fulfilled,None,No Return,3,1605,1.2,2.4,1.4,193
+WH-10691,2026-06-13,13,19,Zone-C,Afternoon, grocery & staples ,Fulfilled,None,No Return,7,1287,1.0,2.1,1.7,225
+WH-10692,2026-06-13,13,9,Zone-A,Morning, grocery & staples ,Fulfilled,None,No Return,3,993,2.4,1.0,1.3,144
+WH-10693,2026-06-13,13,15,Zone-C,Afternoon,Grocery & Staples,Fulfilled,None,No Return,7,2334,1.5,1.7,1.3,223
+WH-10694,2026-06-13,13,4,Zone-C,Night,Grocery & Staples,Fulfilled,None,No Return,4,1469,2.3,2.3,1.5,204
+WH-10695,2026-06-13,13,11,Zone-B,Morning,Electronics,fulfilled ,None,No Return,6,4722,3.1,1.9,1.6,217
+WH-10696,2026-06-13,13,12,Zone-C,Morning,Personal Care,fulfilled ,None,No Return,1,1422,1.4,2.0,1.5,173
+WH-10697,2026-06-13,13,3,Zone-B,Night, apparel ,Cancelled,Stockout / OOS,No Return,7,1728,0.0,0.0,0.0,55
+WH-10698,2026-06-13,13,6,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,1,1013,1.8,0.9,1.3,152
+WH-10699,2026-06-13,13,15,Zone-A,Afternoon,Home & Kitchen,Fulfilled,Wrong SKU Packed,Return Processed,3,1513,1.4,1.0,1.6,148
+WH-10700,2026-06-13,13,19,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,1,918,2.3,0.8,1.5,155
+WH-10701,2026-06-13,13,14,Zone-C,Afternoon, apparel ,Fulfilled,None,No Return,4,2264,1.0,2.1,1.0,200
+WH-10702,2026-06-13,13,12,Zone-C,morning,Electronics,Fulfilled,None,No Return,7,4201,1.2,1.5,1.2,210
+WH-10703,2026-06-13,13,15,Zone-A,Afternoon, apparel ,Fulfilled,Wrong SKU Packed,Return Processed,7,2500,2.0,0.7,1.2,175
+WH-10704,2026-06-13,13,10,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,7,1255,1.6,0.8,1.8,211
+WH-10705,2026-06-13,13,14,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,5,3607,3.9,2.0,1.6,228
+WH-10706,2026-06-13,13,3,Zone-A,Night, grocery & staples ,Fulfilled,Wrong SKU Packed,Return Processed,6,806,3.0,0.7,1.3,175
+WH-10707,2026-06-13,13,16,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,5,886,2.3,1.0,1.2,195
+WH-10708,2026-06-13,13,16,Zone-A,Afternoon,Personal Care,fulfilled ,None,No Return,3,1465,1.7,0.8,1.3,136
+WH-10709,2026-06-13,13,15,Zone-C,Afternoon,Electronics,fulfilled ,None,No Return,3,4871,1.2,1.6,1.4,188
+WH-10710,2026-06-13,13,4,Zone-A,night,Home & Kitchen,Cancelled,Wrong SKU Packed,No Return,2,2578,0.0,0.0,0.0,34
+WH-10711,2026-06-13,13,12,Zone-B,morning,Home & Kitchen,Fulfilled,None,No Return,3,2944,3.1,2.1,1.5,200
+WH-10712,2026-06-13,13,15,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,5,963,1.4,1.1,1.5,155
+WH-10713,2026-06-13,13,10,Zone-C,Morning,Grocery & Staples,Fulfilled,None,No Return,4,2078,1.4,2.1,1.6,183
+WH-10714,2026-06-14,14,6,Zone-A,Morning, personal care ,Fulfilled,None,No Return,3,1585,1.9,0.9,1.7,167
+WH-10715,2026-06-14,14,8,Zone-B,Morning,Apparel,Fulfilled,None,No Return,6,2887,3.2,2.2,1.7,245
+WH-10716,2026-06-14,14,11,Zone-C,Morning,Electronics,Fulfilled,None,No Return,5,5243,1.2,1.9,1.2,229
+WH-10717,2026-06-14,14,13,Zone-C,Morning,Personal Care,Fulfilled,None,No Return,2,1784,1.1,2.5,1.8,181
+WH-10718,2026-06-14,14,12,Zone-A,Morning,Apparel,Fulfilled,None,No Return,7,1821,1.5,0.7,1.3,192
+WH-10719,2026-06-14,14,16,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,6,979,1.8,0.7,1.5,187
+WH-10720,2026-06-14,14,14,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,6,1559,2.1,1.0,1.4,196
+WH-10721,2026-06-14,14,15,Zone-B,Afternoon,Electronics,Fulfilled,None,No Return,3,3441,2.7,2.2,1.5,211
+WH-10722,2026-06-14,14,9,Zone-A,Morning, grocery & staples ,Fulfilled,None,No Return,1,847,1.7,0.9,1.6,139
+WH-10723,2026-06-14,14,16,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,7,1402,2.4,1.8,0.9,237
+WH-10724,2026-06-14,14,7,Zone-A,Morning,Electronics,Cancelled,Stockout / OOS,No Return,6,5343,0.0,0.0,0.0,49
+WH-10725,2026-06-14,14,6,Zone-C,Morning,Electronics,Fulfilled,None,No Return,7,4215,1.2,1.9,1.5,216
+WH-10726,2026-06-14,14,12,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,1,604,2.0,0.8,1.4,141
+WH-10727,2026-06-14,14,2,Zone-B,Night, apparel ,Fulfilled,None,No Return,7,3020,4.3,2.1,1.8,266
+WH-10728,2026-06-14,14,4,Zone-B,night,Electronics,Fulfilled,None,No Return,4,5839,4.9,2.2,1.8,211
+WH-10729,2026-06-14,14,12,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,4,1547,2.6,2.0,1.1,228
+WH-10730,2026-06-14,14,8,Zone-A,Morning,Apparel,Fulfilled,None,No Return,3,2658,1.8,1.0,1.2,179
+WH-10731,2026-06-14,14,5,Zone-C,Night, apparel ,Fulfilled,None,No Return,5,1739,2.7,1.6,1.9,208
+WH-10732,2026-06-14,14,14,Zone-C,Afternoon,Apparel,Fulfilled,None,No Return,6,2075,1.5,2.0,1.4,214
+WH-10733,2026-06-14,14,18,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,3,1677,1.6,1.0,1.5,160
+WH-10734,2026-06-14,14,17,Zone-B,Afternoon, apparel ,Fulfilled,None,No Return,1,2442,3.7,1.6,1.4,194
+WH-10735,2026-06-14,14,16,Zone-A,Afternoon, grocery & staples ,Fulfilled,None,No Return,3,1724,1.5,1.0,1.5,172
+WH-10736,2026-06-14,14,13,Zone-B,Morning,Personal Care,Cancelled,Stockout / OOS,No Return,6,1168,0.0,0.0,0.0,39
+WH-10737,2026-06-14,14,15,Zone-B,Afternoon,Grocery & Staples,Fulfilled,None,No Return,4,1930,3.1,1.7,1.5,197
+WH-10738,2026-06-14,14,12,Zone-B,Morning,Apparel,Fulfilled,None,No Return,6,2751,3.1,2.3,1.4,249
+WH-10739,2026-06-14,14,11,Zone-C,Morning,Electronics,cancelled ,Stockout / OOS,No Return,5,2604,0.0,0.0,0.0,32
+WH-10740,2026-06-14,14,13,Zone-C,Morning,Apparel,Fulfilled,Damaged in Handling,Return Processed,5,1251,1.5,2.0,1.4,211
+WH-10741,2026-06-14,14,12,Zone-A,Morning, grocery & staples ,Fulfilled,None,No Return,6,874,2.0,0.6,1.3,198
+WH-10742,2026-06-14,14,11,Zone-A,morning,Grocery & Staples,Fulfilled,None,No Return,4,877,1.6,0.7,1.3,172
+WH-10743,2026-06-14,14,10,Zone-A,Morning,Electronics,Fulfilled,None,No Return,5,3018,2.3,1.1,1.2,172
+WH-10744,2026-06-14,14,12,Zone-A,Morning, grocery & staples ,Fulfilled,None,No Return,4,748,2.3,0.9,1.6,182
+WH-10745,2026-06-14,14,6,Zone-B,Morning,Apparel,Fulfilled,None,No Return,5,1336,2.3,1.4,1.2,220
+WH-10746,2026-06-14,14,9,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,3,1738,2.0,0.8,1.5,182
+WH-10747,2026-06-14,14,16,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,1,935,1.9,0.6,1.4,156
+WH-10748,2026-06-14,14,7,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,4,669,2.3,0.8,1.4,166
+WH-10749,2026-06-14,14,3,Zone-A,Night,Grocery & Staples,Fulfilled,None,No Return,4,819,2.9,0.9,1.4,157
+WH-10750,2026-06-14,14,16,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,3,1823,3.7,1.6,1.7,214
+WH-10751,2026-06-14,14,9,Zone-B,Morning,Grocery & Staples,Cancelled,Stockout / OOS,No Return,4,1342,0.0,0.0,0.0,51
+WH-10752,2026-06-14,14,10,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,6,1599,3.0,1.6,1.1,217
+WH-10753,2026-06-14,14,9,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,6,2229,1.5,0.7,1.2,177
+WH-10754,2026-06-14,14,6,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,7,1279,1.8,0.7,1.4,179
+WH-10755,2026-06-14,14,6,Zone-A,Morning, personal care ,Fulfilled,None,No Return,6,1173,2.2,0.8,1.6,203
+WH-10756,2026-06-14,14,9,Zone-A,Morning,Electronics,fulfilled ,None,No Return,3,6161,1.4,0.9,1.0,184
+WH-10757,2026-06-14,14,10,Zone-A,Morning,Apparel,Fulfilled,None,No Return,7,2624,1.6,1.1,1.4,180
+WH-10758,2026-06-14,14,15,Zone-C,Afternoon,Grocery & Staples,Fulfilled,None,No Return,7,1618,1.0,2.3,1.4,214
+WH-10759,2026-06-14,14,11,Zone-B,morning,Home & Kitchen,Fulfilled,None,No Return,4,1983,3.4,1.5,1.7,212
+WH-10760,2026-06-14,14,17,Zone-B,Afternoon,Grocery & Staples,Fulfilled,None,No Return,7,1775,3.9,2.1,1.0,246
+WH-10761,2026-06-14,14,7,Zone-C,Morning,Personal Care,Fulfilled,None,No Return,7,1126,1.3,2.6,1.4,240
+WH-10762,2026-06-14,14,14,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,5,1523,1.7,1.0,1.3,194
+WH-10763,2026-06-14,14,10,Zone-A,Morning,Home & Kitchen,Fulfilled,None,No Return,2,3609,2.0,0.7,1.4,138
+WH-10764,2026-06-14,14,9,Zone-C,Morning,Home & Kitchen,Fulfilled,None,No Return,1,1544,0.8,2.2,1.2,176
+WH-10765,2026-06-14,14,3,Zone-B,Night,Grocery & Staples,Fulfilled,None,No Return,7,1812,5.1,1.9,1.9,243
+WH-10766,2026-06-14,14,4,Zone-B,Night,Personal Care,Fulfilled,None,No Return,6,1615,3.7,1.8,2.0,253
+WH-10767,2026-06-14,14,16,Zone-B,Afternoon,Personal Care,Fulfilled,None,No Return,5,2313,3.5,2.2,1.4,235
+WH-10768,2026-06-14,14,10,Zone-B,Morning,Apparel,Fulfilled,None,No Return,6,1500,2.5,1.8,1.5,225
+WH-10769,2026-06-15,15,11,Zone-A,Morning, home & kitchen ,Fulfilled,None,No Return,7,3021,1.3,0.7,1.5,188
+WH-10770,2026-06-15,15,18,Zone-A,Afternoon,Apparel,Fulfilled,None,No Return,3,1155,2.3,1.0,1.2,156
+WH-10771,2026-06-15,15,14,Zone-A,Afternoon, electronics ,Fulfilled,None,No Return,1,5546,2.0,1.0,1.2,148
+WH-10772,2026-06-15,15,11,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,3,861,1.7,1.1,1.2,142
+WH-10773,2026-06-15,15,14,Zone-C,Afternoon,Personal Care,Fulfilled,None,No Return,2,1689,1.1,2.4,1.3,194
+WH-10774,2026-06-15,15,15,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,5,3157,4.0,2.1,1.1,223
+WH-10775,2026-06-15,15,7,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,7,2554,3.7,1.6,1.5,235
+WH-10776,2026-06-15,15,16,Zone-A,Afternoon,Grocery & Staples,fulfilled ,None,No Return,2,1233,1.8,0.9,1.0,148
+WH-10777,2026-06-15,15,11,Zone-C,Morning,Personal Care,Fulfilled,Damaged in Handling,Return Processed,4,802,1.0,2.1,1.6,202
+WH-10778,2026-06-15,15,22,Zone-C,Night,Home & Kitchen,Fulfilled,None,No Return,6,1589,2.0,2.1,1.3,229
+WH-10779,2026-06-15,15,11,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,7,1161,1.6,0.7,1.5,198
+WH-10780,2026-06-15,15,13,Zone-B,Morning, apparel ,Fulfilled,None,No Return,1,878,3.1,1.7,1.3,213
+WH-10781,2026-06-15,15,8,Zone-B,Morning,Apparel,Fulfilled,None,No Return,6,1534,3.0,1.6,1.6,258
+WH-10782,2026-06-15,15,12,Zone-C,Morning,Personal Care,Fulfilled,None,No Return,2,639,1.4,1.6,1.4,191
+WH-10783,2026-06-15,15,7,Zone-A,Morning,Personal Care,Cancelled,Picking Delay,No Return,1,1522,0.0,0.0,0.0,44
+WH-10784,2026-06-15,15,11,Zone-B,Morning, home & kitchen ,Fulfilled,None,No Return,6,3086,3.6,2.1,1.4,247
+WH-10785,2026-06-15,15,22,Zone-B,Night,Electronics,Cancelled,Stockout / OOS,No Return,2,4623,0.0,0.0,0.0,49
+WH-10786,2026-06-15,15,13,Zone-C,morning,Electronics,Fulfilled,None,No Return,4,3554,1.2,2.3,1.4,187
+WH-10787,2026-06-15,15,10,Zone-B,Morning, apparel ,Fulfilled,None,No Return,1,1155,3.6,1.6,1.5,197
+WH-10788,2026-06-15,15,12,Zone-C,Morning,Grocery & Staples,Fulfilled,None,No Return,7,1368,1.2,2.4,1.3,211
+WH-10789,2026-06-15,15,14,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,6,4000,3.4,1.7,1.3,243
+WH-10790,2026-06-15,15,10,Zone-A,Morning,Electronics,Fulfilled,None,No Return,7,4467,1.8,1.0,1.6,198
+WH-10791,2026-06-15,15,14,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,2,1493,2.2,0.7,1.3,163
+WH-10792,2026-06-15,15,17,Zone-B,Afternoon,Electronics,Fulfilled,None,No Return,3,5838,3.7,2.0,1.6,198
+WH-10793,2026-06-15,15,14,Zone-B,Afternoon,Home & Kitchen,cancelled ,Stockout / OOS,No Return,4,2410,0.0,0.0,0.0,54
+WH-10794,2026-06-15,15,10,Zone-A,Morning,Electronics,Fulfilled,None,No Return,7,4532,1.6,1.1,1.5,209
+WH-10795,2026-06-15,15,18,Zone-C,Afternoon,Electronics,Fulfilled,None,No Return,7,4835,1.4,2.5,1.2,247
+WH-10796,2026-06-15,15,18,Zone-C,afternoon,Electronics,Fulfilled,None,No Return,1,3128,1.0,2.0,1.0,161
+WH-10797,2026-06-15,15,10,Zone-B,Morning,Electronics,Fulfilled,None,No Return,4,4265,3.6,1.6,1.0,214
+WH-10798,2026-06-15,15,9,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,3,1593,1.3,1.0,1.0,167
+WH-10799,2026-06-15,15,7,Zone-A,morning,Personal Care,Fulfilled,None,No Return,7,2378,1.1,0.9,1.0,175
+WH-10800,2026-06-15,15,7,Zone-C,Morning,Grocery & Staples,Fulfilled,None,No Return,2,1729,0.8,1.5,1.1,194
+WH-10801,2026-06-15,15,5,Zone-A,Night,Electronics,Fulfilled,None,No Return,5,3767,3.6,0.9,2.2,181
+WH-10802,2026-06-15,15,12,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,4,1940,2.2,0.8,1.6,175
+WH-10803,2026-06-15,15,15,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,7,1995,1.8,1.1,1.2,205
+WH-10804,2026-06-15,15,12,Zone-B,Morning,Grocery & Staples,Fulfilled,None,No Return,1,1434,2.8,1.6,1.5,181
+WH-10805,2026-06-15,15,20,Zone-C,Afternoon,Grocery & Staples,Cancelled,Stockout / OOS,No Return,6,1767,0.0,0.0,0.0,55
+WH-10806,2026-06-15,15,15,Zone-C,Afternoon,Apparel,Fulfilled,None,No Return,1,2207,0.9,2.6,1.4,191
+WH-10807,2026-06-15,15,11,Zone-B,Morning,Electronics,Fulfilled,None,No Return,2,3002,3.3,1.8,1.4,203
+WH-10808,2026-06-15,15,11,Zone-A,Morning, grocery & staples ,Fulfilled,None,No Return,6,960,2.0,1.0,1.6,177
+WH-10809,2026-06-15,15,13,Zone-A,Morning,Grocery & Staples,fulfilled ,None,No Return,6,992,1.8,1.0,1.2,178
+WH-10810,2026-06-15,15,15,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,5,2126,2.7,1.8,1.4,230
+WH-10811,2026-06-15,15,14,Zone-C,Afternoon, electronics ,Fulfilled,None,No Return,2,3323,1.0,1.8,1.3,188
+WH-10812,2026-06-15,15,7,Zone-C,Morning,Electronics,Fulfilled,None,No Return,7,2587,0.8,1.7,1.4,248
+WH-10813,2026-06-15,15,12,Zone-A,Morning,Home & Kitchen,Fulfilled,Damaged in Handling,Return Processed,2,3452,1.9,0.9,1.0,143
+WH-10814,2026-06-15,15,7,Zone-A,Morning,Electronics,Fulfilled,None,No Return,3,6213,1.8,0.8,1.2,188
+WH-10815,2026-06-15,15,12,Zone-A,Morning,Apparel,Fulfilled,None,No Return,5,1812,1.6,0.7,1.5,169
+WH-10816,2026-06-15,15,21,Zone-C,Afternoon,Electronics,Fulfilled,None,No Return,3,3343,1.3,2.2,1.2,200
+WH-10817,2026-06-15,15,11,Zone-C,Morning,Electronics,Fulfilled,None,No Return,3,3134,1.4,2.1,1.3,207
+WH-10818,2026-06-15,15,3,Zone-A,Night, grocery & staples ,Fulfilled,None,No Return,1,1119,2.5,0.6,1.7,137
+WH-10819,2026-06-15,15,16,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,3,1993,3.1,1.6,1.5,213
+WH-10820,2026-06-15,15,17,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,3,2239,4.0,1.7,1.1,191
+WH-10821,2026-06-16,16,12,Zone-A,Morning,Home & Kitchen,Fulfilled,None,No Return,1,1722,1.0,0.8,1.1,111
+WH-10822,2026-06-16,16,16,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,1,2436,2.8,2.0,1.1,160
+WH-10823,2026-06-16,16,11,Zone-B,Morning,Grocery & Staples,Fulfilled,None,No Return,6,1288,3.1,1.5,1.3,195
+WH-10824,2026-06-16,16,13,Zone-A,Morning, personal care ,Fulfilled,None,No Return,3,1568,1.4,0.8,1.1,111
+WH-10825,2026-06-16,16,16,Zone-A,afternoon,Grocery & Staples,Fulfilled,None,No Return,2,1541,1.3,1.1,1.3,114
+WH-10826,2026-06-16,16,6,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,2,1879,1.4,0.8,1.1,121
+WH-10827,2026-06-16,16,12,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,1,724,1.7,0.8,1.5,97
+WH-10828,2026-06-16,16,11,Zone-A,Morning,Personal Care,Fulfilled,Wrong SKU Packed,Return Processed,5,1633,1.3,1.0,1.5,142
+WH-10829,2026-06-16,16,8,Zone-C,Morning,Home & Kitchen,Fulfilled,None,No Return,3,1174,1.2,1.5,1.0,155
+WH-10830,2026-06-16,16,14,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,3,816,2.1,1.1,1.4,129
+WH-10831,2026-06-16,16,12,Zone-B,Morning,Electronics,Fulfilled,None,No Return,2,3019,2.2,1.3,1.1,165
+WH-10832,2026-06-16,16,8,Zone-B,Morning,Personal Care,Fulfilled,None,No Return,4,1280,1.9,1.0,1.3,178
+WH-10833,2026-06-16,16,13,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,1,650,1.3,1.0,1.0,116
+WH-10834,2026-06-16,16,16,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,3,2035,1.6,1.0,1.3,123
+WH-10835,2026-06-16,16,8,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,1,1332,1.8,1.1,1.4,105
+WH-10836,2026-06-16,16,13,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,1,779,2.0,0.6,1.3,116
+WH-10837,2026-06-16,16,8,Zone-B,Morning,Apparel,Fulfilled,None,No Return,7,2512,2.5,1.3,1.2,204
+WH-10838,2026-06-16,16,3,Zone-A,night,Home & Kitchen,Fulfilled,None,No Return,3,3321,2.5,1.0,1.1,114
+WH-10839,2026-06-16,16,13,Zone-A,Morning, personal care ,Fulfilled,Wrong SKU Packed,Return Processed,4,1140,1.9,0.8,1.2,130
+WH-10840,2026-06-16,16,16,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,6,1745,2.8,1.6,1.5,207
+WH-10841,2026-06-16,16,14,Zone-B,Afternoon,Electronics,Fulfilled,None,No Return,3,3498,1.7,1.6,1.1,161
+WH-10842,2026-06-16,16,12,Zone-C,Morning,Home & Kitchen,Fulfilled,None,No Return,4,2187,1.2,1.6,1.0,172
+WH-10843,2026-06-16,16,15,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,4,2714,3.6,1.7,1.2,168
+WH-10844,2026-06-16,16,13,Zone-A,Morning,Home & Kitchen,Cancelled,Picking Delay,No Return,4,2119,0.0,0.0,0.0,42
+WH-10845,2026-06-16,16,11,Zone-C,Morning,Grocery & Staples,fulfilled ,None,No Return,1,1495,0.8,2.1,1.4,143
+WH-10846,2026-06-16,16,6,Zone-B,Morning,Grocery & Staples,Fulfilled,None,No Return,7,2158,1.9,1.2,1.4,207
+WH-10847,2026-06-16,16,11,Zone-B,Morning, electronics ,Fulfilled,None,No Return,4,4237,3.3,1.6,1.1,185
+WH-10848,2026-06-16,16,12,Zone-A,Morning,Home & Kitchen,Fulfilled,None,No Return,3,1706,2.2,1.0,1.4,123
+WH-10849,2026-06-16,16,13,Zone-B,Morning, home & kitchen ,Fulfilled,None,No Return,7,4057,2.0,1.8,1.2,197
+WH-10850,2026-06-16,16,21,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,4,1649,1.6,0.7,1.3,121
+WH-10851,2026-06-16,16,12,Zone-B,morning,Home & Kitchen,Fulfilled,None,No Return,7,2846,2.2,1.8,0.9,205
+WH-10852,2026-06-16,16,5,Zone-C,Night,Apparel,Fulfilled,None,No Return,6,2861,2.0,2.0,1.4,168
+WH-10853,2026-06-16,16,13,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,2,814,1.3,1.0,1.1,121
+WH-10854,2026-06-16,16,22,Zone-A,night, grocery & staples ,Fulfilled,None,No Return,5,1996,2.3,0.9,1.3,132
+WH-10855,2026-06-16,16,10,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,1,1479,1.6,0.8,1.2,93
+WH-10856,2026-06-16,16,20,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,2,1450,1.3,0.7,0.8,123
+WH-10857,2026-06-16,16,11,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,6,1825,1.2,0.6,1.2,134
+WH-10858,2026-06-16,16,12,Zone-C,Morning,Apparel,Fulfilled,Wrong SKU Packed,Return Processed,7,2882,1.2,1.9,1.5,190
+WH-10859,2026-06-16,16,8,Zone-C,Morning,Grocery & Staples,Fulfilled,None,No Return,6,1836,1.4,1.4,1.6,176
+WH-10860,2026-06-16,16,10,Zone-C,Morning,Grocery & Staples,Fulfilled,None,No Return,1,1041,1.0,1.1,1.2,146
+WH-10861,2026-06-16,16,15,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,5,1053,1.6,0.7,1.0,136
+WH-10862,2026-06-16,16,21,Zone-B,Afternoon,Electronics,Fulfilled,None,No Return,7,2303,3.5,1.8,1.2,213
+WH-10863,2026-06-16,16,12,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,6,2080,1.6,0.7,1.1,155
+WH-10864,2026-06-16,16,10,Zone-A,Morning,Home & Kitchen,Fulfilled,None,No Return,7,2171,1.9,1.1,1.6,161
+WH-10865,2026-06-16,16,19,Zone-B,Afternoon, personal care ,Cancelled,Wrong SKU Packed,No Return,4,1892,0.0,0.0,0.0,51
+WH-10866,2026-06-16,16,9,Zone-A,morning, grocery & staples ,Fulfilled,None,No Return,7,1665,1.7,0.9,1.2,164
+WH-10867,2026-06-16,16,13,Zone-B,Morning, home & kitchen ,Fulfilled,None,No Return,1,3546,2.7,1.8,1.6,151
+WH-10868,2026-06-16,16,17,Zone-C,Afternoon,Apparel,Fulfilled,None,No Return,5,1012,1.0,1.9,1.1,168
+WH-10869,2026-06-16,16,9,Zone-B,Morning, apparel ,Fulfilled,None,No Return,5,1446,2.5,1.3,1.5,185
+WH-10870,2026-06-16,16,19,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,3,2507,2.3,1.8,1.5,180
+WH-10871,2026-06-16,16,12,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,7,1294,1.9,0.9,1.4,157
+WH-10872,2026-06-16,16,20,Zone-C,Afternoon,Electronics,Fulfilled,None,No Return,4,4913,1.2,1.5,1.3,176
+WH-10873,2026-06-16,16,15,Zone-B,Afternoon,Home & Kitchen,Fulfilled,Picking Delay,Return Processed,1,997,2.1,1.6,1.1,154
+WH-10874,2026-06-16,16,12,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,5,1540,1.0,0.7,1.6,142
+WH-10875,2026-06-16,16,1,Zone-B,Night,Personal Care,Fulfilled,None,No Return,1,1220,3.8,1.6,1.2,150
+WH-10876,2026-06-16,16,15,Zone-C,Afternoon,Grocery & Staples,Fulfilled,None,No Return,7,2235,1.0,1.9,1.5,184
+WH-10877,2026-06-16,16,17,Zone-B,Afternoon,Grocery & Staples,Fulfilled,None,No Return,5,1803,2.9,1.7,1.1,175
+WH-10878,2026-06-16,16,12,Zone-C,Morning,Electronics,Fulfilled,None,No Return,5,4248,1.0,1.4,1.4,172
+WH-10879,2026-06-16,16,17,Zone-B,Afternoon,Grocery & Staples,Fulfilled,None,No Return,7,2199,2.7,2.0,1.2,197
+WH-10880,2026-06-16,16,12,Zone-B,Morning,Electronics,Fulfilled,None,No Return,4,2321,3.2,1.4,1.3,178
+WH-10881,2026-06-16,16,15,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,3,1857,2.7,2.0,1.3,177
+WH-10882,2026-06-17,17,4,Zone-C,Night, home & kitchen ,Fulfilled,None,No Return,6,2259,1.8,2.2,1.0,172
+WH-10883,2026-06-17,17,1,Zone-B,night,Apparel,Fulfilled,None,No Return,1,1257,2.8,1.5,1.2,145
+WH-10884,2026-06-17,17,18,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,3,775,1.7,0.6,1.3,120
+WH-10885,2026-06-17,17,8,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,6,1075,1.3,0.6,1.5,139
+WH-10886,2026-06-17,17,8,Zone-A,Morning,Home & Kitchen,Fulfilled,None,No Return,5,1921,1.4,1.0,1.2,138
+WH-10887,2026-06-17,17,14,Zone-C,Afternoon,Electronics,Fulfilled,None,No Return,2,2233,1.0,2.0,1.5,161
+WH-10888,2026-06-17,17,6,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,3,1284,1.7,0.9,1.6,132
+WH-10889,2026-06-17,17,15,Zone-B,Afternoon,Electronics,Fulfilled,None,No Return,3,5962,2.6,1.5,0.9,179
+WH-10890,2026-06-17,17,16,Zone-A,Afternoon,Electronics,Fulfilled,None,No Return,6,3798,2.0,0.9,1.3,158
+WH-10891,2026-06-17,17,18,Zone-B,afternoon,Home & Kitchen,Fulfilled,None,No Return,5,1289,1.7,1.6,1.2,181
+WH-10892,2026-06-17,17,12,Zone-C,Morning,Electronics,Fulfilled,None,No Return,3,4284,1.4,1.8,1.1,164
+WH-10893,2026-06-17,17,13,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,2,3835,1.7,1.7,1.5,168
+WH-10894,2026-06-17,17,17,Zone-A,Afternoon,Personal Care,Fulfilled,Stockout / OOS,Return Processed,4,1705,1.6,0.6,1.5,139
+WH-10895,2026-06-17,17,6,Zone-C,Morning,Grocery & Staples,fulfilled ,None,No Return,7,890,0.8,1.6,1.0,183
+WH-10896,2026-06-17,17,9,Zone-C,Morning,Electronics,Fulfilled,None,No Return,3,5117,1.4,1.3,1.2,153
+WH-10897,2026-06-17,17,11,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,3,2535,3.1,1.3,1.3,174
+WH-10898,2026-06-17,17,7,Zone-B,Morning,Personal Care,Fulfilled,None,No Return,3,1947,2.1,1.1,1.3,173
+WH-10899,2026-06-17,17,12,Zone-B,Morning,Apparel,Fulfilled,None,No Return,3,1625,2.2,1.7,1.4,174
+WH-10900,2026-06-17,17,7,Zone-C,Morning,Electronics,Fulfilled,None,No Return,6,6514,1.2,1.4,1.1,169
+WH-10901,2026-06-17,17,15,Zone-B,Afternoon,Grocery & Staples,Fulfilled,None,No Return,3,1958,3.1,1.4,1.0,181
+WH-10902,2026-06-17,17,9,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,4,1806,2.1,0.7,1.1,129
+WH-10903,2026-06-17,17,21,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,2,1198,1.8,1.4,1.2,156
+WH-10904,2026-06-17,17,11,Zone-A,Morning,Home & Kitchen,Fulfilled,None,No Return,7,2995,1.2,1.0,1.4,143
+WH-10905,2026-06-17,17,6,Zone-C,Morning, electronics ,Fulfilled,None,No Return,3,5614,1.2,2.0,1.0,146
+WH-10906,2026-06-17,17,19,Zone-A,Afternoon,Home & Kitchen,Fulfilled,None,No Return,7,3554,1.5,1.0,1.5,151
+WH-10907,2026-06-17,17,17,Zone-A,Afternoon,Apparel,Fulfilled,None,No Return,1,877,1.5,0.9,1.1,113
+WH-10908,2026-06-17,17,15,Zone-A,afternoon,Grocery & Staples,Fulfilled,None,No Return,5,1289,1.3,0.7,1.3,148
+WH-10909,2026-06-17,17,7,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,4,1664,2.3,2.0,1.1,187
+WH-10910,2026-06-17,17,16,Zone-B,Afternoon,Personal Care,Fulfilled,None,No Return,4,936,2.4,1.5,1.4,192
+WH-10911,2026-06-17,17,14,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,1,914,1.4,0.7,1.2,103
+WH-10912,2026-06-17,17,21,Zone-B,Afternoon,Electronics,Fulfilled,None,No Return,3,6125,2.8,2.0,1.5,165
+WH-10913,2026-06-17,17,16,Zone-B,Afternoon,Grocery & Staples,Fulfilled,None,No Return,5,1265,2.8,1.4,1.2,189
+WH-10914,2026-06-17,17,13,Zone-C,Morning,Electronics,Fulfilled,None,No Return,1,2136,1.0,1.7,1.5,146
+WH-10915,2026-06-17,17,9,Zone-C,Morning, home & kitchen ,Fulfilled,None,No Return,1,1238,0.9,1.5,1.1,131
+WH-10916,2026-06-17,17,21,Zone-B,Afternoon,Grocery & Staples,Fulfilled,None,No Return,4,1689,2.6,1.9,1.5,181
+WH-10917,2026-06-17,17,17,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,2,945,1.5,0.8,1.4,106
+WH-10918,2026-06-17,17,14,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,5,1852,1.6,0.7,1.2,127
+WH-10919,2026-06-17,17,7,Zone-C,Morning,Personal Care,Fulfilled,Damaged in Handling,Return Processed,4,1175,1.5,1.9,1.4,174
+WH-10920,2026-06-17,17,15,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,1,817,1.4,1.1,1.4,114
+WH-10921,2026-06-17,17,14,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,1,1598,1.4,1.1,1.6,110
+WH-10922,2026-06-17,17,9,Zone-A,Morning,Electronics,Fulfilled,None,No Return,6,5170,1.4,1.0,1.4,141
+WH-10923,2026-06-17,17,13,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,6,1879,1.4,0.8,1.5,145
+WH-10924,2026-06-17,17,9,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,3,1462,1.6,0.8,1.1,110
+WH-10925,2026-06-17,17,13,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,1,2275,2.7,1.4,1.4,163
+WH-10926,2026-06-17,17,10,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,1,1212,1.9,0.9,1.3,106
+WH-10927,2026-06-17,17,8,Zone-C,Morning,Apparel,Fulfilled,None,No Return,1,2150,1.4,2.2,1.1,138
+WH-10928,2026-06-17,17,19,Zone-B,Afternoon,Grocery & Staples,Fulfilled,None,No Return,6,2131,2.3,1.4,1.2,207
+WH-10929,2026-06-17,17,17,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,5,1485,1.7,1.5,1.3,183
+WH-10930,2026-06-17,17,15,Zone-A,Afternoon, personal care ,Fulfilled,None,No Return,2,1341,1.4,0.9,1.3,114
+WH-10931,2026-06-17,17,6,Zone-A,Morning,Personal Care,Cancelled,Picking Delay,No Return,6,1001,0.0,0.0,0.0,28
+WH-10932,2026-06-17,17,15,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,1,982,1.9,0.9,1.5,112
+WH-10933,2026-06-17,17,15,Zone-A,Afternoon, electronics ,Fulfilled,None,No Return,5,4460,1.2,0.7,1.1,149
+WH-10934,2026-06-17,17,11,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,7,1533,1.7,2.0,1.3,196
+WH-10935,2026-06-17,17,11,Zone-C,Morning,Personal Care,Fulfilled,None,No Return,2,769,1.4,2.1,1.2,155
+WH-10936,2026-06-17,17,14,Zone-A,Afternoon,Electronics,Fulfilled,None,No Return,1,2192,2.1,0.7,1.3,103
+WH-10937,2026-06-17,17,13,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,7,2355,1.5,1.3,1.4,211
+WH-10938,2026-06-17,17,15,Zone-C,Afternoon,Electronics,Fulfilled,None,No Return,1,3231,1.3,2.2,1.2,145
+WH-10939,2026-06-17,17,12,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,4,816,2.0,0.7,1.3,125
+WH-10940,2026-06-17,17,10,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,6,2065,1.5,0.6,1.4,143
+WH-10941,2026-06-17,17,6,Zone-B,Morning,Apparel,Fulfilled,None,No Return,2,1918,2.1,1.4,1.5,161
+WH-10942,2026-06-18,18,15,Zone-C,Afternoon,Grocery & Staples,Fulfilled,None,No Return,6,2099,1.3,1.9,1.2,174
+WH-10943,2026-06-18,18,17,Zone-C,Afternoon, electronics ,Fulfilled,None,No Return,6,4137,1.4,1.6,1.4,179
+WH-10944,2026-06-18,18,11,Zone-B,Morning,Personal Care,Fulfilled,None,No Return,5,1142,2.9,1.3,1.1,177
+WH-10945,2026-06-18,18,13,Zone-C,Morning,Grocery & Staples,Fulfilled,None,No Return,7,1432,1.4,2.3,1.4,177
+WH-10946,2026-06-18,18,11,Zone-C,Morning,Electronics,Fulfilled,None,No Return,7,6682,1.0,1.6,1.3,187
+WH-10947,2026-06-18,18,7,Zone-C,Morning,Personal Care,Fulfilled,None,No Return,3,1743,1.3,2.3,1.6,159
+WH-10948,2026-06-18,18,10,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,2,699,1.6,0.8,1.3,119
+WH-10949,2026-06-18,18,3,Zone-B,Night,Home & Kitchen,Fulfilled,None,No Return,6,3289,2.9,1.3,1.2,201
+WH-10950,2026-06-18,18,12,Zone-B,Morning,Electronics,Fulfilled,None,No Return,6,5456,2.6,1.5,1.1,190
+WH-10951,2026-06-18,18,9,Zone-B,Morning,Apparel,Fulfilled,None,No Return,3,2084,2.8,1.3,1.0,174
+WH-10952,2026-06-18,18,10,Zone-A,Morning, grocery & staples ,Fulfilled,None,No Return,1,1051,1.3,1.0,1.1,94
+WH-10953,2026-06-18,18,15,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,3,1378,2.7,1.2,1.2,177
+WH-10954,2026-06-18,18,14,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,6,4164,1.7,1.4,1.4,203
+WH-10955,2026-06-18,18,6,Zone-A,Morning,Electronics,Fulfilled,None,No Return,3,3425,1.1,0.8,1.2,123
+WH-10956,2026-06-18,18,17,Zone-B,Afternoon,Grocery & Staples,Fulfilled,None,No Return,2,1441,2.8,1.3,1.1,156
+WH-10957,2026-06-18,18,16,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,5,1181,1.8,0.9,1.1,150
+WH-10958,2026-06-18,18,7,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,6,1002,1.7,0.8,1.0,133
+WH-10959,2026-06-18,18,10,Zone-A,Morning,Home & Kitchen,Fulfilled,None,No Return,6,3885,1.2,0.9,1.2,144
+WH-10960,2026-06-18,18,16,Zone-C,afternoon,Electronics,Fulfilled,None,No Return,7,5333,1.2,1.8,1.5,185
+WH-10961,2026-06-18,18,16,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,4,1423,1.4,1.0,1.1,134
+WH-10962,2026-06-18,18,16,Zone-B,Afternoon, personal care ,Fulfilled,None,No Return,1,816,2.4,2.0,1.3,162
+WH-10963,2026-06-18,18,11,Zone-C,Morning,Grocery & Staples,Fulfilled,None,No Return,3,1163,0.9,1.9,1.0,164
+WH-10964,2026-06-18,18,20,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,3,1334,2.3,1.5,1.4,163
+WH-10965,2026-06-18,18,10,Zone-C,Morning,Grocery & Staples,Fulfilled,None,No Return,3,919,1.0,2.4,1.5,157
+WH-10966,2026-06-18,18,5,Zone-A,Night,Apparel,Fulfilled,None,No Return,6,2381,2.1,1.0,1.6,154
+WH-10967,2026-06-18,18,16,Zone-A,Afternoon,Electronics,Fulfilled,None,No Return,6,4242,1.0,1.0,1.5,154
+WH-10968,2026-06-18,18,8,Zone-C,Morning,Home & Kitchen,Fulfilled,None,No Return,6,2513,1.3,1.3,1.0,176
+WH-10969,2026-06-18,18,13,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,1,639,2.0,0.7,1.1,114
+WH-10970,2026-06-18,18,16,Zone-C,Afternoon, personal care ,Fulfilled,None,No Return,1,1209,1.4,1.8,0.9,128
+WH-10971,2026-06-18,18,20,Zone-B,Afternoon,Grocery & Staples,Fulfilled,None,No Return,1,1828,2.5,2.0,1.0,144
+WH-10972,2026-06-18,18,11,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,4,1814,1.4,0.6,1.6,125
+WH-10973,2026-06-18,18,13,Zone-A,Morning,Electronics,Fulfilled,None,No Return,1,6214,1.6,1.0,1.2,102
+WH-10974,2026-06-18,18,18,Zone-A,Afternoon, personal care ,Fulfilled,None,No Return,1,1370,2.2,0.9,1.2,111
+WH-10975,2026-06-18,18,7,Zone-C,Morning,Electronics,Fulfilled,None,No Return,7,2310,1.0,2.4,0.9,201
+WH-10976,2026-06-18,18,11,Zone-C,Morning, grocery & staples ,Fulfilled,None,No Return,1,1766,0.9,2.1,1.0,128
+WH-10977,2026-06-18,18,9,Zone-A,Morning,Apparel,Fulfilled,None,No Return,2,1028,1.8,0.7,1.3,112
+WH-10978,2026-06-18,18,5,Zone-C,night,Grocery & Staples,Fulfilled,Wrong SKU Packed,Return Processed,5,837,2.0,1.8,1.4,166
+WH-10979,2026-06-18,18,11,Zone-C,Morning,Grocery & Staples,Fulfilled,None,No Return,4,750,1.2,1.9,1.5,155
+WH-10980,2026-06-18,18,15,Zone-C,Afternoon,Personal Care,Fulfilled,None,No Return,7,1277,1.1,1.5,1.4,188
+WH-10981,2026-06-18,18,16,Zone-C,Afternoon,Electronics,Fulfilled,None,No Return,5,3408,1.3,2.1,1.4,165
+WH-10982,2026-06-18,18,15,Zone-A,Afternoon,Electronics,fulfilled ,None,No Return,4,2385,1.7,0.8,1.0,135
+WH-10983,2026-06-18,18,5,Zone-C,night,Electronics,Fulfilled,None,No Return,2,5993,1.9,1.7,0.9,144
+WH-10984,2026-06-18,18,6,Zone-A,Morning,Electronics,Fulfilled,None,No Return,6,6819,1.4,0.9,1.1,143
+WH-10985,2026-06-18,18,14,Zone-C,Afternoon,Home & Kitchen,fulfilled ,None,No Return,3,2561,1.3,1.1,1.2,162
+WH-10986,2026-06-18,18,7,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,6,3835,2.6,1.8,1.0,203
+WH-10987,2026-06-18,18,6,Zone-C,Morning,Personal Care,Fulfilled,None,No Return,1,579,1.2,1.2,1.1,150
+WH-10988,2026-06-18,18,12,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,1,643,1.8,0.6,1.4,110
+WH-10989,2026-06-18,18,12,Zone-B,Morning,Electronics,Fulfilled,None,No Return,6,5286,2.8,1.4,1.3,207
+WH-10990,2026-06-18,18,8,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,4,1351,1.9,1.0,1.2,128
+WH-10991,2026-06-18,18,14,Zone-B,afternoon,Apparel,Fulfilled,None,No Return,6,2574,1.4,1.9,1.5,205
+WH-10992,2026-06-18,18,15,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,2,1554,1.9,1.0,1.5,121
+WH-10993,2026-06-18,18,10,Zone-C,Morning,Grocery & Staples,Cancelled,Stockout / OOS,No Return,6,2054,0.0,0.0,0.0,44
+WH-10994,2026-06-18,18,12,Zone-C,Morning,Home & Kitchen,Fulfilled,None,No Return,2,1576,1.2,1.6,1.0,157
+WH-10995,2026-06-18,18,7,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,2,1486,1.6,1.0,1.3,103
+WH-10996,2026-06-18,18,7,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,2,659,1.4,1.1,1.1,117
+WH-10997,2026-06-18,18,12,Zone-B,Morning,Apparel,Fulfilled,None,No Return,7,2289,2.8,2.0,1.0,214
+WH-10998,2026-06-18,18,13,Zone-B,Morning,Electronics,Fulfilled,None,No Return,2,2064,2.7,1.4,1.2,170
+WH-10999,2026-06-18,18,8,Zone-C,Morning,Electronics,Fulfilled,None,No Return,1,3112,1.2,2.0,1.3,133
+WH-11000,2026-06-18,18,6,Zone-A,Morning,Personal Care,fulfilled ,None,No Return,7,1609,1.7,0.8,1.1,156
+WH-11001,2026-06-18,18,10,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,5,1603,1.5,0.6,1.5,129
+WH-11002,2026-06-18,18,6,Zone-B,Morning,Apparel,Fulfilled,None,No Return,4,2502,2.5,1.2,1.4,189
+WH-11003,2026-06-18,18,10,Zone-B,Morning,Electronics,Fulfilled,None,No Return,1,3421,1.9,1.5,1.2,163
+WH-11004,2026-06-18,18,9,Zone-B,Morning,Grocery & Staples,Fulfilled,None,No Return,3,1136,1.7,1.7,1.3,162
+WH-11005,2026-06-19,19,18,Zone-B,Afternoon, apparel ,Fulfilled,None,No Return,4,1412,1.8,1.2,1.0,185
+WH-11006,2026-06-19,19,17,Zone-C,Afternoon,Electronics,Fulfilled,None,No Return,2,2498,1.0,1.5,1.5,144
+WH-11007,2026-06-19,19,14,Zone-C,Afternoon,Home & Kitchen,Fulfilled,None,No Return,7,2373,1.1,1.4,1.1,198
+WH-11008,2026-06-19,19,7,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,7,2787,2.6,1.4,1.1,208
+WH-11009,2026-06-19,19,8,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,2,1446,2.0,0.9,0.9,114
+WH-11010,2026-06-19,19,14,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,7,1846,1.7,0.9,1.2,148
+WH-11011,2026-06-19,19,15,Zone-B,Afternoon,Electronics,Fulfilled,None,No Return,7,3954,2.5,1.2,1.3,198
+WH-11012,2026-06-19,19,13,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,5,3268,2.2,1.6,1.4,195
+WH-11013,2026-06-19,19,10,Zone-B,Morning,Apparel,Fulfilled,None,No Return,7,2209,2.4,1.6,1.6,212
+WH-11014,2026-06-19,19,12,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,1,3299,2.8,1.5,1.5,152
+WH-11015,2026-06-19,19,15,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,6,1234,1.6,1.1,1.5,141
+WH-11016,2026-06-19,19,7,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,4,1239,2.0,0.9,1.5,119
+WH-11017,2026-06-19,19,14,Zone-B,Afternoon,Personal Care,Fulfilled,None,No Return,6,1855,2.1,1.6,1.2,184
+WH-11018,2026-06-19,19,18,Zone-A,afternoon, personal care ,Fulfilled,None,No Return,6,1321,1.5,0.7,1.3,143
+WH-11019,2026-06-19,19,8,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,6,1257,1.8,1.0,1.0,135
+WH-11020,2026-06-19,19,15,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,3,2100,2.2,1.2,1.1,163
+WH-11021,2026-06-19,19,14,Zone-A,Afternoon, grocery & staples ,Fulfilled,None,No Return,5,1371,1.5,1.0,1.3,128
+WH-11022,2026-06-19,19,4,Zone-C,Night,Grocery & Staples,Fulfilled,None,No Return,6,1571,1.3,1.9,1.4,180
+WH-11023,2026-06-19,19,12,Zone-A,Morning, grocery & staples ,Fulfilled,None,No Return,5,1358,1.6,0.9,1.2,131
+WH-11024,2026-06-19,19,16,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,5,1568,1.9,1.1,1.0,147
+WH-11025,2026-06-19,19,8,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,1,1356,1.4,0.9,1.5,106
+WH-11026,2026-06-19,19,7,Zone-A,morning, apparel ,Fulfilled,None,No Return,1,1234,1.6,1.1,1.2,103
+WH-11027,2026-06-19,19,15,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,7,2357,2.7,1.3,1.1,210
+WH-11028,2026-06-19,19,13,Zone-B,Morning,Home & Kitchen,fulfilled ,None,No Return,6,3995,2.3,1.6,1.4,206
+WH-11029,2026-06-19,19,12,Zone-A,morning,Grocery & Staples,Cancelled,Picking Delay,No Return,4,1363,0.0,0.0,0.0,36
+WH-11030,2026-06-19,19,3,Zone-C,Night,Electronics,Fulfilled,None,No Return,3,5038,2.3,1.5,1.2,156
+WH-11031,2026-06-19,19,16,Zone-A,Afternoon,Apparel,Fulfilled,None,No Return,2,904,1.9,0.9,1.0,126
+WH-11032,2026-06-19,19,8,Zone-C,Morning, grocery & staples ,Fulfilled,None,No Return,6,818,1.5,1.8,0.9,174
+WH-11033,2026-06-19,19,4,Zone-A,night,Electronics,Fulfilled,None,No Return,6,2480,2.3,1.1,1.2,157
+WH-11034,2026-06-19,19,18,Zone-A,Afternoon,Apparel,Fulfilled,None,No Return,7,2685,1.8,1.0,1.1,148
+WH-11035,2026-06-19,19,15,Zone-B,Afternoon, home & kitchen ,Fulfilled,None,No Return,6,3043,2.1,2.0,1.5,205
+WH-11036,2026-06-19,19,7,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,4,1226,1.8,1.1,1.6,132
+WH-11037,2026-06-19,19,14,Zone-B,Afternoon,Home & Kitchen,Cancelled,Stockout / OOS,No Return,3,1998,0.0,0.0,0.0,48
+WH-11038,2026-06-19,19,15,Zone-A,Afternoon,Grocery & Staples,fulfilled ,None,No Return,7,1010,1.2,0.8,1.4,164
+WH-11039,2026-06-19,19,6,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,4,1723,1.5,1.0,1.1,117
+WH-11040,2026-06-19,19,11,Zone-C,Morning,Personal Care,Fulfilled,None,No Return,1,1503,1.3,1.8,1.0,137
+WH-11041,2026-06-19,19,18,Zone-A,Afternoon,Personal Care,Fulfilled,Wrong SKU Packed,Return Processed,2,1806,1.3,1.0,1.3,114
+WH-11042,2026-06-19,19,15,Zone-A,Afternoon,Home & Kitchen,Fulfilled,None,No Return,4,1943,1.9,0.8,0.8,139
+WH-11043,2026-06-19,19,11,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,6,2239,1.5,1.2,0.9,205
+WH-11044,2026-06-19,19,6,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,5,1407,1.9,1.0,1.5,141
+WH-11045,2026-06-19,19,9,Zone-A,Morning,Home & Kitchen,fulfilled ,None,No Return,2,3518,1.9,0.8,1.3,110
+WH-11046,2026-06-19,19,11,Zone-A,Morning, apparel ,Fulfilled,None,No Return,3,1931,1.8,0.8,1.5,133
+WH-11047,2026-06-19,19,20,Zone-B,Afternoon,Personal Care,Fulfilled,None,No Return,7,1606,2.1,2.0,1.3,196
+WH-11048,2026-06-19,19,15,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,3,1664,1.1,1.1,1.2,132
+WH-11049,2026-06-19,19,8,Zone-B,Morning, apparel ,Fulfilled,None,No Return,3,2717,2.5,2.0,1.1,181
+WH-11050,2026-06-19,19,5,Zone-A,Night,Grocery & Staples,fulfilled ,None,No Return,7,2258,2.4,0.6,1.4,145
+WH-11051,2026-06-19,19,10,Zone-C,Morning, home & kitchen ,Fulfilled,None,No Return,2,1535,1.0,2.1,1.2,139
+WH-11052,2026-06-19,19,5,Zone-C,Night,Electronics,Fulfilled,None,No Return,4,6495,1.7,2.0,1.0,160
+WH-11053,2026-06-19,19,10,Zone-C,Morning,Grocery & Staples,Fulfilled,None,No Return,2,602,1.2,1.2,1.3,140
+WH-11054,2026-06-19,19,11,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,3,1287,1.8,0.9,1.1,116
+WH-11055,2026-06-19,19,13,Zone-B,Morning,Grocery & Staples,Fulfilled,None,No Return,6,1684,2.7,1.3,1.4,208
+WH-11056,2026-06-19,19,12,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,2,885,1.6,1.0,0.9,123
+WH-11057,2026-06-19,19,11,Zone-C,Morning,Home & Kitchen,Fulfilled,None,No Return,2,1918,1.0,2.0,1.2,157
+WH-11058,2026-06-19,19,22,Zone-C,Night,Grocery & Staples,Fulfilled,None,No Return,6,1073,1.3,1.9,1.1,172
+WH-11059,2026-06-19,19,15,Zone-A,Afternoon,Personal Care,Fulfilled,Wrong SKU Packed,Return Processed,2,1798,1.6,0.7,1.4,125
+WH-11060,2026-06-19,19,13,Zone-B,Morning,Grocery & Staples,Fulfilled,Stockout / OOS,Return Processed,5,1905,1.9,1.6,1.2,187
+WH-11061,2026-06-19,19,12,Zone-B,Morning, apparel ,Fulfilled,None,No Return,7,2713,1.8,1.9,1.1,208
+WH-11062,2026-06-19,19,13,Zone-B,Morning, home & kitchen ,Fulfilled,None,No Return,6,1715,2.8,1.3,1.3,188
+WH-11063,2026-06-19,19,17,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,5,2487,1.7,1.6,1.4,185
+WH-11064,2026-06-19,19,15,Zone-A,Afternoon,Apparel,Fulfilled,None,No Return,2,2555,1.2,0.8,1.2,124
+WH-11065,2026-06-19,19,12,Zone-B,Morning,Apparel,Fulfilled,None,No Return,6,2720,2.7,1.8,1.5,186
+WH-11066,2026-06-19,19,14,Zone-A,Afternoon, personal care ,Fulfilled,None,No Return,5,1733,1.8,0.9,1.3,125
+WH-11067,2026-06-19,19,11,Zone-B,morning,Apparel,Fulfilled,None,No Return,6,1663,1.7,1.2,1.3,191
+WH-11068,2026-06-19,19,15,Zone-A,Afternoon,Home & Kitchen,Fulfilled,None,No Return,2,2890,1.3,0.9,1.5,110
+WH-11069,2026-06-19,19,6,Zone-C,Morning,Grocery & Staples,Fulfilled,Wrong SKU Packed,Return Processed,3,1936,0.8,1.8,1.4,167
+WH-11070,2026-06-20,20,22,Zone-B,Night,Grocery & Staples,Fulfilled,None,No Return,2,1729,2.2,1.3,1.2,176
+WH-11071,2026-06-20,20,22,Zone-A,Night,Personal Care,Fulfilled,None,No Return,2,1048,2.5,0.7,1.3,124
+WH-11072,2026-06-20,20,11,Zone-A,Morning,Apparel,Fulfilled,None,No Return,5,1369,1.7,0.7,1.3,125
+WH-11073,2026-06-20,20,17,Zone-C,Afternoon,Grocery & Staples,fulfilled ,None,No Return,3,1077,1.2,1.3,1.2,150
+WH-11074,2026-06-20,20,6,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,4,2390,2.3,1.4,1.5,170
+WH-11075,2026-06-20,20,10,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,5,3402,1.6,1.1,1.1,179
+WH-11076,2026-06-20,20,11,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,7,3223,2.5,1.5,1.4,195
+WH-11077,2026-06-20,20,15,Zone-C,Afternoon,Electronics,Fulfilled,None,No Return,3,3303,1.3,1.7,0.9,169
+WH-11078,2026-06-20,20,8,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,4,1704,1.4,1.0,1.4,140
+WH-11079,2026-06-20,20,12,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,2,1121,2.0,1.1,1.3,117
+WH-11080,2026-06-20,20,11,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,5,1948,2.9,1.5,1.3,188
+WH-11081,2026-06-20,20,23,Zone-C,Night,Grocery & Staples,Fulfilled,None,No Return,5,1733,1.9,1.9,1.3,185
+WH-11082,2026-06-20,20,7,Zone-B,Morning,Apparel,Fulfilled,None,No Return,4,1851,2.4,1.2,1.1,170
+WH-11083,2026-06-20,20,9,Zone-A,Morning,Home & Kitchen,Fulfilled,None,No Return,7,1938,1.2,0.8,1.5,147
+WH-11084,2026-06-20,20,15,Zone-C,Afternoon,Personal Care,Fulfilled,None,No Return,6,865,1.1,2.4,1.3,189
+WH-11085,2026-06-20,20,15,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,2,1311,1.7,0.8,1.4,110
+WH-11086,2026-06-20,20,14,Zone-C,Afternoon,Electronics,Fulfilled,None,No Return,3,3138,1.2,1.5,1.5,150
+WH-11087,2026-06-20,20,22,Zone-A,Night,Electronics,Fulfilled,Picking Delay,Return Processed,6,3783,1.9,0.8,1.3,137
+WH-11088,2026-06-20,20,17,Zone-C,Afternoon,Grocery & Staples,Fulfilled,None,No Return,1,528,1.4,1.7,1.5,132
+WH-11089,2026-06-20,20,6,Zone-C,Morning,Home & Kitchen,Fulfilled,None,No Return,6,2302,0.9,1.3,1.2,179
+WH-11090,2026-06-20,20,7,Zone-B,Morning,Grocery & Staples,Cancelled,Picking Delay,No Return,1,1700,0.0,0.0,0.0,33
+WH-11091,2026-06-20,20,15,Zone-C,Afternoon,Electronics,Fulfilled,None,No Return,3,3279,1.2,1.7,1.3,166
+WH-11092,2026-06-20,20,13,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,5,846,2.1,0.9,1.4,139
+WH-11093,2026-06-20,20,11,Zone-B,Morning,Personal Care,Fulfilled,None,No Return,1,827,1.6,1.4,1.1,155
+WH-11094,2026-06-20,20,13,Zone-C,Morning,Electronics,Fulfilled,None,No Return,5,5697,0.9,1.2,1.2,182
+WH-11095,2026-06-20,20,12,Zone-C,Morning,Electronics,Fulfilled,None,No Return,4,3703,1.0,1.9,1.2,162
+WH-11096,2026-06-20,20,11,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,4,2009,1.7,1.0,1.1,125
+WH-11097,2026-06-20,20,15,Zone-A,Afternoon, grocery & staples ,Fulfilled,None,No Return,3,1660,1.9,0.8,1.1,131
+WH-11098,2026-06-20,20,6,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,7,2312,2.2,1.7,0.9,209
+WH-11099,2026-06-20,20,19,Zone-B,Afternoon,Electronics,Fulfilled,None,No Return,6,3403,2.2,1.0,1.2,204
+WH-11100,2026-06-20,20,8,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,5,1128,1.3,1.0,1.3,147
+WH-11101,2026-06-20,20,16,Zone-B,Afternoon, home & kitchen ,Fulfilled,None,No Return,7,3353,2.0,1.4,1.2,193
+WH-11102,2026-06-20,20,12,Zone-B,Morning,Electronics,Fulfilled,None,No Return,7,3652,1.9,1.8,1.4,212
+WH-11103,2026-06-20,20,7,Zone-A,Morning,Apparel,Fulfilled,None,No Return,7,1959,1.5,0.9,1.3,165
+WH-11104,2026-06-20,20,16,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,1,1626,2.2,0.7,1.4,118
+WH-11105,2026-06-20,20,13,Zone-B,morning,Home & Kitchen,Fulfilled,None,No Return,5,3068,2.6,1.2,1.1,186
+WH-11106,2026-06-20,20,10,Zone-C,Morning,Electronics,Fulfilled,None,No Return,6,5941,1.2,1.5,1.4,168
+WH-11107,2026-06-20,20,14,Zone-A,Afternoon, personal care ,Fulfilled,None,No Return,6,1775,1.9,0.9,1.5,136
+WH-11108,2026-06-20,20,3,Zone-C,Night,Home & Kitchen,Fulfilled,None,No Return,2,3353,1.8,1.8,1.4,145
+WH-11109,2026-06-20,20,9,Zone-B,Morning, personal care ,fulfilled ,None,No Return,7,1258,1.8,1.3,1.5,194
+WH-11110,2026-06-20,20,12,Zone-B,Morning,Grocery & Staples,Fulfilled,None,No Return,7,1950,1.8,1.7,0.8,207
+WH-11111,2026-06-20,20,10,Zone-A,Morning,Home & Kitchen,Fulfilled,None,No Return,4,3042,2.2,1.0,1.4,126
+WH-11112,2026-06-20,20,12,Zone-B,Morning, apparel ,Fulfilled,None,No Return,3,1294,2.1,1.1,1.3,165
+WH-11113,2026-06-20,20,22,Zone-B,Night,Home & Kitchen,Fulfilled,None,No Return,5,3508,2.2,1.8,1.4,189
+WH-11114,2026-06-20,20,11,Zone-B,Morning,Electronics,Fulfilled,None,No Return,6,6761,2.4,1.3,1.3,190
+WH-11115,2026-06-20,20,8,Zone-C,Morning,Home & Kitchen,Cancelled,Stockout / OOS,No Return,6,1633,0.0,0.0,0.0,54
+WH-11116,2026-06-20,20,17,Zone-C,Afternoon, electronics ,Fulfilled,None,No Return,6,5228,1.1,1.3,1.3,181
+WH-11117,2026-06-20,20,12,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,5,1267,1.5,1.1,1.2,139
+WH-11118,2026-06-20,20,15,Zone-B,Afternoon, personal care ,Fulfilled,None,No Return,5,1454,2.9,1.3,1.1,191
+WH-11119,2026-06-20,20,14,Zone-A,afternoon,Personal Care,Fulfilled,None,No Return,6,1198,1.5,0.8,1.3,149
+WH-11120,2026-06-20,20,8,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,5,1919,1.9,1.5,1.1,188
+WH-11121,2026-06-20,20,15,Zone-B,afternoon,Home & Kitchen,Fulfilled,None,No Return,5,2783,2.0,1.5,1.3,187
+WH-11122,2026-06-20,20,10,Zone-A,Morning, electronics ,Fulfilled,None,No Return,1,5964,1.5,0.9,1.3,108
+WH-11123,2026-06-20,20,16,Zone-A,Afternoon,Home & Kitchen,Fulfilled,None,No Return,3,2526,2.0,1.0,1.1,109
+WH-11124,2026-06-20,20,12,Zone-A,Morning,Apparel,Fulfilled,None,No Return,1,1202,1.6,1.0,1.2,118
+WH-11125,2026-06-20,20,6,Zone-B,Morning,Apparel,Fulfilled,None,No Return,1,780,2.4,1.5,1.1,149
+WH-11126,2026-06-20,20,11,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,4,1460,1.5,0.7,1.2,138
+WH-11127,2026-06-20,20,20,Zone-C,Afternoon,Personal Care,Fulfilled,None,No Return,6,1647,1.5,1.8,1.7,179
+WH-11128,2026-06-20,20,19,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,5,1093,1.2,0.7,1.4,138
+WH-11129,2026-06-20,20,15,Zone-A,Afternoon,Apparel,Fulfilled,None,No Return,3,2639,1.4,1.0,0.9,119
+WH-11130,2026-06-20,20,13,Zone-B,Morning,Personal Care,Fulfilled,None,No Return,7,1875,1.5,1.4,1.3,205
+WH-11131,2026-06-20,20,18,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,7,1258,2.2,1.7,1.1,205
+WH-11132,2026-06-20,20,13,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,7,2340,1.6,0.9,1.0,153
+WH-11133,2026-06-20,20,10,Zone-A,Morning, personal care ,Fulfilled,None,No Return,4,968,1.6,0.8,1.6,132
+WH-11134,2026-06-20,20,17,Zone-B,afternoon,Apparel,Fulfilled,None,No Return,5,1894,1.5,1.2,1.0,200
+WH-11135,2026-06-20,20,19,Zone-C,Afternoon,Electronics,Fulfilled,None,No Return,7,6629,1.0,1.5,0.9,198
+WH-11136,2026-06-20,20,15,Zone-B,Afternoon,Grocery & Staples,fulfilled ,None,No Return,3,667,1.7,1.0,1.3,176
+WH-11137,2026-06-20,20,17,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,1,1610,2.1,0.7,1.3,109
+WH-11138,2026-06-21,21,5,Zone-A,Night,Personal Care,fulfilled ,None,No Return,3,929,2.0,0.7,1.0,113
+WH-11139,2026-06-21,21,21,Zone-C,afternoon,Apparel,Fulfilled,None,No Return,5,2316,1.4,2.0,1.4,184
+WH-11140,2026-06-21,21,2,Zone-A,Night,Home & Kitchen,Fulfilled,None,No Return,5,1966,1.6,0.9,1.3,144
+WH-11141,2026-06-21,21,14,Zone-A,Afternoon, personal care ,Fulfilled,Picking Delay,Return Processed,5,1834,1.5,1.0,1.2,139
+WH-11142,2026-06-21,21,13,Zone-A,Morning,Personal Care,Fulfilled,Damaged in Handling,Return Processed,6,1387,1.3,0.9,1.2,155
+WH-11143,2026-06-21,21,6,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,4,1782,2.0,0.8,1.1,135
+WH-11144,2026-06-21,21,16,Zone-B,Afternoon,Personal Care,Fulfilled,None,No Return,5,962,2.5,1.4,1.3,175
+WH-11145,2026-06-21,21,16,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,3,1814,1.1,0.8,1.2,123
+WH-11146,2026-06-21,21,14,Zone-B,Afternoon,Home & Kitchen,Cancelled,Picking Delay,No Return,5,1415,0.0,0.0,0.0,31
+WH-11147,2026-06-21,21,20,Zone-A,Afternoon,Apparel,Fulfilled,None,No Return,3,1089,1.6,0.7,1.3,118
+WH-11148,2026-06-21,21,15,Zone-B,afternoon,Home & Kitchen,Fulfilled,Wrong SKU Packed,Return Processed,5,3773,2.2,1.9,1.2,189
+WH-11149,2026-06-21,21,15,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,7,2147,1.2,1.1,1.1,142
+WH-11150,2026-06-21,21,19,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,2,2103,2.3,1.3,1.4,168
+WH-11151,2026-06-21,21,15,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,3,1621,1.6,0.8,1.0,109
+WH-11152,2026-06-21,21,22,Zone-A,Night,Personal Care,fulfilled ,None,No Return,2,952,1.9,1.0,1.0,106
+WH-11153,2026-06-21,21,11,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,5,3351,1.8,1.4,1.3,182
+WH-11154,2026-06-21,21,17,Zone-A,Afternoon,Apparel,Fulfilled,None,No Return,5,1515,1.0,0.6,1.4,133
+WH-11155,2026-06-21,21,6,Zone-A,Morning,Electronics,Fulfilled,None,No Return,4,5710,1.9,1.0,1.4,141
+WH-11156,2026-06-21,21,19,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,2,1750,1.8,0.7,1.2,111
+WH-11157,2026-06-21,21,6,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,6,1100,1.7,1.0,0.9,144
+WH-11158,2026-06-21,21,16,Zone-B,afternoon,Apparel,Fulfilled,None,No Return,3,2190,2.4,1.4,1.2,161
+WH-11159,2026-06-21,21,7,Zone-B,Morning,Home & Kitchen,Cancelled,Stockout / OOS,No Return,7,1844,0.0,0.0,0.0,35
+WH-11160,2026-06-21,21,13,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,6,1201,1.3,0.9,1.4,146
+WH-11161,2026-06-21,21,4,Zone-A,Night,Grocery & Staples,Fulfilled,None,No Return,2,1322,2.3,1.1,1.3,106
+WH-11162,2026-06-21,21,15,Zone-A,Afternoon, home & kitchen ,Fulfilled,Picking Delay,Return Processed,5,1398,1.6,0.9,1.1,143
+WH-11163,2026-06-21,21,16,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,2,1509,1.8,1.0,1.5,126
+WH-11164,2026-06-21,21,12,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,5,1413,1.5,1.1,1.3,140
+WH-11165,2026-06-21,21,12,Zone-C,morning,Personal Care,Fulfilled,None,No Return,2,1499,1.5,1.4,1.0,141
+WH-11166,2026-06-21,21,11,Zone-B,Morning,Grocery & Staples,Fulfilled,None,No Return,1,594,2.4,1.8,1.3,164
+WH-11167,2026-06-21,21,5,Zone-A,Night,Electronics,Fulfilled,None,No Return,5,2155,2.4,1.0,1.4,133
+WH-11168,2026-06-21,21,20,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,3,2520,1.8,1.6,1.4,167
+WH-11169,2026-06-21,21,14,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,6,1878,1.9,1.9,1.0,201
+WH-11170,2026-06-21,21,11,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,1,1081,1.8,1.7,1.0,167
+WH-11171,2026-06-21,21,3,Zone-A,Night,Personal Care,Fulfilled,None,No Return,2,1346,2.0,0.8,1.0,123
+WH-11172,2026-06-21,21,7,Zone-A,Morning,Home & Kitchen,Fulfilled,None,No Return,7,3806,1.3,0.9,1.3,142
+WH-11173,2026-06-21,21,8,Zone-A,Morning,Home & Kitchen,fulfilled ,None,No Return,7,3476,2.2,0.8,1.3,158
+WH-11174,2026-06-21,21,5,Zone-A,Night,Electronics,Fulfilled,None,No Return,1,3019,2.4,0.7,1.0,115
+WH-11175,2026-06-21,21,14,Zone-C,afternoon, apparel ,Fulfilled,None,No Return,7,1207,1.0,1.7,1.2,194
+WH-11176,2026-06-21,21,13,Zone-C,Morning,Grocery & Staples,Fulfilled,None,No Return,4,1945,1.1,1.7,1.3,167
+WH-11177,2026-06-21,21,9,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,3,3831,2.3,1.6,1.0,181
+WH-11178,2026-06-21,21,9,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,7,1398,1.6,1.0,1.5,154
+WH-11179,2026-06-21,21,16,Zone-C,Afternoon,Personal Care,Fulfilled,None,No Return,6,1857,1.4,2.3,0.9,173
+WH-11180,2026-06-21,21,6,Zone-C,Morning,Electronics,Fulfilled,None,No Return,1,3884,1.2,2.0,1.5,137
+WH-11181,2026-06-21,21,7,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,7,1927,1.6,0.6,1.4,165
+WH-11182,2026-06-21,21,17,Zone-C,Afternoon,Apparel,Fulfilled,None,No Return,6,2011,0.8,1.9,1.5,179
+WH-11183,2026-06-21,21,7,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,4,2669,2.0,1.0,0.9,186
+WH-11184,2026-06-21,21,5,Zone-B,Night,Home & Kitchen,Fulfilled,None,No Return,5,1603,3.3,1.5,1.3,190
+WH-11185,2026-06-21,21,16,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,5,1633,1.3,0.9,1.1,143
+WH-11186,2026-06-21,21,8,Zone-A,Morning, grocery & staples ,Fulfilled,None,No Return,6,855,1.5,0.9,1.2,157
+WH-11187,2026-06-21,21,9,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,1,940,1.5,0.8,1.6,113
+WH-11188,2026-06-21,21,18,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,2,2375,1.5,1.4,1.1,152
+WH-11189,2026-06-21,21,12,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,6,1279,1.8,0.9,1.1,141
+WH-11190,2026-06-21,21,19,Zone-C,Afternoon,Electronics,Fulfilled,None,No Return,4,4861,1.0,1.6,1.1,173
+WH-11191,2026-06-21,21,14,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,2,1774,1.6,0.7,1.1,107
+WH-11192,2026-06-21,21,16,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,3,1231,1.6,1.4,1.7,161
+WH-11193,2026-06-21,21,4,Zone-C,Night, electronics ,Fulfilled,None,No Return,4,2788,1.7,1.6,1.4,163
+WH-11194,2026-06-21,21,11,Zone-B,Morning,Apparel,Fulfilled,None,No Return,4,1429,1.4,1.6,1.5,175
+WH-11195,2026-06-21,21,5,Zone-C,Night,Personal Care,fulfilled ,None,No Return,2,1590,1.9,1.6,1.1,144
+WH-11196,2026-06-21,21,14,Zone-A,Afternoon, home & kitchen ,Fulfilled,None,No Return,4,3788,1.8,0.8,1.3,124
+WH-11197,2026-06-21,21,17,Zone-B,Afternoon,Home & Kitchen,Fulfilled,Wrong SKU Packed,Return Processed,6,2560,1.7,1.8,1.0,204
+WH-11198,2026-06-21,21,19,Zone-A,Afternoon, grocery & staples ,fulfilled ,None,No Return,7,1630,1.9,0.8,1.3,151
+WH-11199,2026-06-21,21,15,Zone-B,Afternoon,Home & Kitchen,Cancelled,Damaged in Handling,No Return,7,2824,0.0,0.0,0.0,44
+WH-11200,2026-06-21,21,2,Zone-A,Night,Grocery & Staples,Fulfilled,None,No Return,1,532,2.5,0.9,1.0,96
+WH-11201,2026-06-21,21,13,Zone-C,Morning,Personal Care,Fulfilled,None,No Return,4,1216,1.5,2.2,1.1,158
+WH-11202,2026-06-21,21,11,Zone-C,Morning,Electronics,Fulfilled,None,No Return,1,4034,1.0,1.2,1.2,150
+WH-11203,2026-06-21,21,20,Zone-A,Afternoon,Home & Kitchen,Fulfilled,None,No Return,6,3183,1.5,0.8,1.0,137
+WH-11204,2026-06-21,21,12,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,4,1450,1.3,0.9,1.4,125
+WH-11205,2026-06-22,22,13,Zone-C,Morning,Grocery & Staples,Fulfilled,None,No Return,5,1259,0.9,1.5,1.0,166
+WH-11206,2026-06-22,22,18,Zone-A,Afternoon,Apparel,Fulfilled,None,No Return,1,978,1.5,0.8,1.2,101
+WH-11207,2026-06-22,22,11,Zone-A,Morning, home & kitchen ,Fulfilled,None,No Return,7,3975,1.3,0.8,1.2,160
+WH-11208,2026-06-22,22,12,Zone-B,morning,Electronics,Fulfilled,None,No Return,2,2453,1.5,1.7,1.6,170
+WH-11209,2026-06-22,22,6,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,3,3094,2.2,1.5,1.3,161
+WH-11210,2026-06-22,22,9,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,4,1647,1.7,1.1,1.3,176
+WH-11211,2026-06-22,22,20,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,4,4046,2.2,1.4,1.4,179
+WH-11212,2026-06-22,22,11,Zone-A,Morning,Personal Care,Cancelled,Picking Delay,No Return,6,859,0.0,0.0,0.0,32
+WH-11213,2026-06-22,22,12,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,6,1710,1.5,0.8,1.3,156
+WH-11214,2026-06-22,22,8,Zone-C,Morning,Home & Kitchen,Fulfilled,None,No Return,6,3863,1.5,2.1,1.5,183
+WH-11215,2026-06-22,22,12,Zone-B,Morning,Home & Kitchen,Fulfilled,Damaged in Handling,Return Processed,4,2678,2.1,1.5,1.5,186
+WH-11216,2026-06-22,22,14,Zone-C,Afternoon,Electronics,Fulfilled,None,No Return,2,5353,1.1,1.7,1.1,154
+WH-11217,2026-06-22,22,17,Zone-A,afternoon,Grocery & Staples,Fulfilled,None,No Return,3,865,1.6,0.8,1.2,125
+WH-11218,2026-06-22,22,13,Zone-A,Morning,Home & Kitchen,Fulfilled,Damaged in Handling,Return Processed,7,2209,1.7,0.9,0.9,144
+WH-11219,2026-06-22,22,11,Zone-C,Morning,Apparel,Fulfilled,None,No Return,5,2032,1.2,2.3,1.4,182
+WH-11220,2026-06-22,22,5,Zone-A,Night, grocery & staples ,Fulfilled,None,No Return,4,658,2.9,0.9,1.5,130
+WH-11221,2026-06-22,22,12,Zone-C,Morning,Grocery & Staples,Fulfilled,Damaged in Handling,Return Processed,3,902,0.9,1.6,1.3,160
+WH-11222,2026-06-22,22,22,Zone-C,Night, home & kitchen ,Fulfilled,None,No Return,4,3328,1.7,1.8,1.6,168
+WH-11223,2026-06-22,22,5,Zone-A,Night,Home & Kitchen,Fulfilled,None,No Return,1,3303,2.5,0.6,1.3,103
+WH-11224,2026-06-22,22,12,Zone-A,morning,Personal Care,Fulfilled,None,No Return,1,1523,1.1,1.0,1.4,109
+WH-11225,2026-06-22,22,11,Zone-B,Morning,Home & Kitchen,Cancelled,Stockout / OOS,No Return,3,3459,0.0,0.0,0.0,40
+WH-11226,2026-06-22,22,18,Zone-A,Afternoon,Apparel,Fulfilled,None,No Return,6,2436,1.9,1.0,1.4,143
+WH-11227,2026-06-22,22,22,Zone-B,Night, electronics ,Fulfilled,None,No Return,6,3996,3.7,1.5,1.1,200
+WH-11228,2026-06-22,22,7,Zone-B,Morning,Apparel,Fulfilled,None,No Return,1,2198,2.2,1.2,1.4,150
+WH-11229,2026-06-22,22,12,Zone-A,Morning,Personal Care,Fulfilled,Wrong SKU Packed,Return Processed,4,1276,1.5,0.6,1.1,133
+WH-11230,2026-06-22,22,19,Zone-B,afternoon,Apparel,Fulfilled,None,No Return,5,2383,1.6,1.6,1.1,197
+WH-11231,2026-06-22,22,17,Zone-A,Afternoon,Grocery & Staples,Fulfilled,Damaged in Handling,Return Processed,2,1533,1.4,0.6,1.1,111
+WH-11232,2026-06-22,22,7,Zone-A,Morning,Home & Kitchen,Fulfilled,None,No Return,1,1283,1.2,0.7,1.0,116
+WH-11233,2026-06-22,22,8,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,3,1750,2.7,1.4,1.3,159
+WH-11234,2026-06-22,22,11,Zone-A,morning,Personal Care,Fulfilled,None,No Return,1,1477,1.3,0.8,1.2,94
+WH-11235,2026-06-22,22,15,Zone-C,Afternoon,Grocery & Staples,Fulfilled,None,No Return,7,1545,0.8,1.6,1.0,178
+WH-11236,2026-06-22,22,19,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,7,1919,1.6,0.6,1.5,146
+WH-11237,2026-06-22,22,6,Zone-C,Morning,Apparel,Fulfilled,None,No Return,6,2590,1.0,1.5,1.5,183
+WH-11238,2026-06-22,22,15,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,7,3853,1.8,1.8,1.4,194
+WH-11239,2026-06-22,22,15,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,5,4131,1.9,1.3,1.2,200
+WH-11240,2026-06-22,22,13,Zone-A,Morning,Home & Kitchen,Fulfilled,None,No Return,3,3385,1.4,0.9,1.2,130
+WH-11241,2026-06-22,22,15,Zone-A,Afternoon,Apparel,Fulfilled,None,No Return,5,2200,1.6,0.9,0.9,141
+WH-11242,2026-06-22,22,6,Zone-B,Morning, grocery & staples ,fulfilled ,None,No Return,5,1868,1.8,1.5,1.5,190
+WH-11243,2026-06-22,22,14,Zone-C,Afternoon, grocery & staples ,Fulfilled,None,No Return,6,1558,0.9,2.2,1.1,188
+WH-11244,2026-06-22,22,17,Zone-C,Afternoon,Electronics,Fulfilled,None,No Return,6,6594,1.1,2.4,1.1,176
+WH-11245,2026-06-22,22,12,Zone-A,Morning,Grocery & Staples,Fulfilled,Damaged in Handling,Return Processed,3,1793,1.6,0.7,1.0,126
+WH-11246,2026-06-22,22,9,Zone-C,morning,Home & Kitchen,cancelled ,Stockout / OOS,No Return,7,2887,0.0,0.0,0.0,34
+WH-11247,2026-06-22,22,5,Zone-B,Night,Apparel,Fulfilled,None,No Return,4,2329,2.6,1.8,1.3,174
+WH-11248,2026-06-22,22,9,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,4,893,1.6,0.8,1.5,123
+WH-11249,2026-06-22,22,18,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,3,1883,1.3,0.7,0.9,125
+WH-11250,2026-06-22,22,15,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,5,2442,2.3,1.2,1.1,188
+WH-11251,2026-06-22,22,12,Zone-C,morning,Personal Care,Fulfilled,None,No Return,2,842,0.9,1.6,1.5,140
+WH-11252,2026-06-22,22,11,Zone-A,Morning, personal care ,Fulfilled,None,No Return,3,1204,2.0,1.1,1.4,131
+WH-11253,2026-06-22,22,16,Zone-B,Afternoon,Electronics,Fulfilled,None,No Return,4,4171,2.3,1.4,1.3,184
+WH-11254,2026-06-22,22,12,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,7,1492,1.0,0.9,1.3,146
+WH-11255,2026-06-22,22,11,Zone-C,Morning,Grocery & Staples,Fulfilled,None,No Return,4,1007,1.1,2.2,1.3,162
+WH-11256,2026-06-22,22,1,Zone-A,Night, personal care ,Fulfilled,None,No Return,2,1610,2.5,0.7,1.4,104
+WH-11257,2026-06-22,22,6,Zone-B,morning,Apparel,Fulfilled,None,No Return,2,927,2.4,1.7,1.3,175
+WH-11258,2026-06-22,22,13,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,7,1471,1.7,0.6,1.2,150
+WH-11259,2026-06-22,22,15,Zone-A,Afternoon,Personal Care,fulfilled ,None,No Return,2,820,2.0,0.8,1.3,111
+WH-11260,2026-06-22,22,13,Zone-A,Morning,Home & Kitchen,Fulfilled,None,No Return,1,1581,1.9,0.6,1.4,117
+WH-11261,2026-06-22,22,14,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,7,2090,1.4,1.0,1.4,141
+WH-11262,2026-06-22,22,7,Zone-C,Morning,Home & Kitchen,Fulfilled,None,No Return,4,1400,1.1,2.0,1.4,160
+WH-11263,2026-06-22,22,12,Zone-A,Morning,Electronics,fulfilled ,None,No Return,7,5490,2.0,0.9,1.4,163
+WH-11264,2026-06-22,22,12,Zone-C,Morning,Electronics,Fulfilled,None,No Return,5,5724,1.1,2.4,1.3,183
+WH-11265,2026-06-22,22,9,Zone-C,Morning,Home & Kitchen,Fulfilled,None,No Return,1,3533,1.3,1.4,1.4,150
+WH-11266,2026-06-23,23,7,Zone-A,Morning,Grocery & Staples,Cancelled,Stockout / OOS,No Return,6,1321,0.0,0.0,0.0,40
+WH-11267,2026-06-23,23,12,Zone-B,Morning,Electronics,Fulfilled,None,No Return,2,2139,2.6,1.6,1.5,173
+WH-11268,2026-06-23,23,14,Zone-C,Afternoon,Grocery & Staples,Fulfilled,None,No Return,6,1804,1.2,2.1,1.2,179
+WH-11269,2026-06-23,23,12,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,6,1090,1.7,0.8,1.4,137
+WH-11270,2026-06-23,23,12,Zone-C,Morning,Electronics,Fulfilled,None,No Return,4,4352,0.9,1.2,1.5,177
+WH-11271,2026-06-23,23,15,Zone-B,Afternoon,Personal Care,fulfilled ,Picking Delay,Pending Return,1,1647,2.6,1.6,1.4,145
+WH-11272,2026-06-23,23,6,Zone-A,morning,Grocery & Staples,fulfilled ,None,No Return,2,976,1.7,0.8,1.1,110
+WH-11273,2026-06-23,23,12,Zone-B,Morning,Apparel,Fulfilled,None,No Return,7,1753,1.7,1.8,1.3,205
+WH-11274,2026-06-23,23,19,Zone-C,afternoon,Home & Kitchen,Fulfilled,Damaged in Handling,Pending Return,3,2483,1.4,1.4,1.4,163
+WH-11275,2026-06-23,23,11,Zone-A,Morning, personal care ,Cancelled,Stockout / OOS,No Return,4,1884,0.0,0.0,0.0,29
+WH-11276,2026-06-23,23,15,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,7,2175,1.7,1.0,1.6,149
+WH-11277,2026-06-23,23,15,Zone-C,afternoon,Home & Kitchen,Fulfilled,None,No Return,1,3054,0.9,1.6,1.3,142
+WH-11278,2026-06-23,23,10,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,4,921,1.6,0.8,1.4,133
+WH-11279,2026-06-23,23,8,Zone-B,morning,Apparel,Fulfilled,None,No Return,1,2334,1.9,1.4,1.2,143
+WH-11280,2026-06-23,23,10,Zone-B,Morning, electronics ,Fulfilled,None,No Return,1,2886,2.1,1.8,1.2,147
+WH-11281,2026-06-23,23,10,Zone-B,Morning,Apparel,Fulfilled,None,No Return,2,1805,2.1,1.3,1.5,161
+WH-11282,2026-06-23,23,12,Zone-C,Morning,Electronics,Fulfilled,None,No Return,2,3768,1.3,1.6,1.1,153
+WH-11283,2026-06-23,23,12,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,4,1767,1.7,0.6,1.2,137
+WH-11284,2026-06-23,23,12,Zone-B,Morning,Home & Kitchen,Cancelled,Damaged in Handling,No Return,5,2991,0.0,0.0,0.0,44
+WH-11285,2026-06-23,23,7,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,6,2259,2.3,1.3,1.1,187
+WH-11286,2026-06-23,23,22,Zone-C,Night,Grocery & Staples,Fulfilled,None,No Return,5,1419,1.8,2.0,1.5,168
+WH-11287,2026-06-23,23,13,Zone-A,Morning,Grocery & Staples,fulfilled ,None,No Return,3,719,1.3,0.7,1.3,116
+WH-11288,2026-06-23,23,10,Zone-B,Morning,Grocery & Staples,Fulfilled,None,No Return,1,1664,2.2,1.7,1.6,157
+WH-11289,2026-06-23,23,10,Zone-A,Morning,Home & Kitchen,Fulfilled,None,No Return,7,3328,2.2,1.0,0.9,158
+WH-11290,2026-06-23,23,7,Zone-C,Morning,Electronics,Fulfilled,None,No Return,5,6326,0.8,2.0,1.5,170
+WH-11291,2026-06-23,23,15,Zone-B,Afternoon,Home & Kitchen,Fulfilled,Wrong SKU Packed,Pending Return,5,2289,2.6,1.9,1.0,198
+WH-11292,2026-06-23,23,19,Zone-C,Afternoon,Electronics,Fulfilled,None,No Return,3,3506,0.9,1.8,1.0,164
+WH-11293,2026-06-23,23,13,Zone-C,Morning,Grocery & Staples,Fulfilled,None,No Return,3,1202,1.4,1.7,1.0,145
+WH-11294,2026-06-23,23,6,Zone-C,Morning,Electronics,Fulfilled,None,No Return,5,4198,1.2,1.2,1.7,171
+WH-11295,2026-06-23,23,13,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,4,1999,2.0,0.8,1.2,137
+WH-11296,2026-06-23,23,14,Zone-A,Afternoon,Electronics,Fulfilled,None,No Return,2,4959,1.4,0.7,1.4,120
+WH-11297,2026-06-23,23,16,Zone-C,Afternoon,Personal Care,Fulfilled,None,No Return,6,2137,0.9,1.5,1.5,189
+WH-11298,2026-06-23,23,8,Zone-A,Morning, grocery & staples ,Fulfilled,None,No Return,1,1690,1.5,0.8,1.2,116
+WH-11299,2026-06-23,23,15,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,2,3630,1.7,1.4,1.2,151
+WH-11300,2026-06-23,23,5,Zone-A,Night,Grocery & Staples,Fulfilled,None,No Return,7,1256,2.7,1.0,1.0,155
+WH-11301,2026-06-23,23,6,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,3,1165,1.6,0.9,1.1,116
+WH-11302,2026-06-23,23,7,Zone-B,Morning, home & kitchen ,Cancelled,Stockout / OOS,No Return,3,3099,0.0,0.0,0.0,29
+WH-11303,2026-06-23,23,10,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,2,1848,1.7,1.0,1.3,119
+WH-11304,2026-06-23,23,18,Zone-B,Afternoon, apparel ,Fulfilled,None,No Return,3,1139,2.1,1.4,1.4,172
+WH-11305,2026-06-23,23,14,Zone-C,Afternoon,Grocery & Staples,Fulfilled,None,No Return,3,1829,1.2,1.6,1.6,148
+WH-11306,2026-06-23,23,8,Zone-B,Morning,Apparel,Fulfilled,None,No Return,3,1324,1.9,1.7,1.4,162
+WH-11307,2026-06-23,23,19,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,1,1739,1.0,1.0,1.6,109
+WH-11308,2026-06-23,23,15,Zone-B,Afternoon,Electronics,Fulfilled,None,No Return,5,5924,1.6,2.0,1.2,180
+WH-11309,2026-06-23,23,11,Zone-A,Morning,Apparel,Fulfilled,None,No Return,5,2020,1.8,1.1,1.2,137
+WH-11310,2026-06-23,23,6,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,7,1981,1.8,0.9,1.3,164
+WH-11311,2026-06-23,23,22,Zone-A,Night, electronics ,Fulfilled,Picking Delay,Pending Return,2,4210,2.0,0.8,0.9,109
+WH-11312,2026-06-23,23,8,Zone-B,Morning,Apparel,Fulfilled,None,No Return,3,1123,1.9,1.8,1.2,160
+WH-11313,2026-06-23,23,8,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,5,1256,1.0,1.0,1.1,131
+WH-11314,2026-06-23,23,15,Zone-C,Afternoon,Home & Kitchen,Fulfilled,None,No Return,7,2320,1.4,1.1,0.9,196
+WH-11315,2026-06-23,23,12,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,7,1862,1.8,1.6,1.1,213
+WH-11316,2026-06-23,23,12,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,5,728,1.4,0.9,1.4,134
+WH-11317,2026-06-23,23,12,Zone-C,Morning,Electronics,Fulfilled,None,No Return,2,4556,1.2,1.7,1.3,136
+WH-11318,2026-06-23,23,11,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,6,3101,2.7,2.0,1.5,193
+WH-11319,2026-06-23,23,11,Zone-A,morning,Electronics,Fulfilled,None,No Return,1,5991,1.2,1.1,1.2,97
+WH-11320,2026-06-23,23,11,Zone-C,Morning,Home & Kitchen,Fulfilled,None,No Return,1,2403,0.9,2.0,1.2,140
+WH-11321,2026-06-23,23,15,Zone-A,Afternoon,Home & Kitchen,Fulfilled,None,No Return,5,1383,2.1,0.7,1.0,146
+WH-11322,2026-06-23,23,8,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,6,1942,1.6,1.0,1.6,157
+WH-11323,2026-06-23,23,12,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,7,2062,1.1,0.6,1.2,159
+WH-11324,2026-06-23,23,10,Zone-A,Morning, grocery & staples ,Fulfilled,None,No Return,1,806,1.5,0.9,1.5,109
+WH-11325,2026-06-23,23,17,Zone-A,afternoon,Apparel,Fulfilled,None,No Return,2,1559,1.7,1.1,0.8,105
+WH-11326,2026-06-23,23,17,Zone-C,Afternoon,Grocery & Staples,Fulfilled,None,No Return,4,1403,1.4,1.2,1.0,160
+WH-11327,2026-06-23,23,14,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,4,3580,2.0,1.6,1.6,184
+WH-11328,2026-06-23,23,12,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,1,1503,1.8,1.1,1.2,116
+WH-11329,2026-06-24,24,15,Zone-B,Afternoon,Grocery & Staples,Fulfilled,None,No Return,4,866,2.5,1.6,1.0,176
+WH-11330,2026-06-24,24,15,Zone-A,Afternoon,Electronics,Fulfilled,None,No Return,5,3873,1.7,1.0,1.5,150
+WH-11331,2026-06-24,24,14,Zone-C,Afternoon,Personal Care,Cancelled,Damaged in Handling,No Return,6,1890,0.0,0.0,0.0,37
+WH-11332,2026-06-24,24,14,Zone-B,Afternoon,Personal Care,Fulfilled,None,No Return,6,1274,2.2,1.1,1.3,183
+WH-11333,2026-06-24,24,15,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,4,1844,1.7,1.8,1.5,167
+WH-11334,2026-06-24,24,18,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,6,1467,1.2,1.0,1.1,154
+WH-11335,2026-06-24,24,8,Zone-A,morning,Electronics,Fulfilled,None,No Return,4,4368,1.8,0.8,1.3,134
+WH-11336,2026-06-24,24,12,Zone-A,Morning,Grocery & Staples,Fulfilled,Damaged in Handling,Pending Return,2,1369,1.4,0.6,1.3,119
+WH-11337,2026-06-24,24,11,Zone-A,Morning,Electronics,Fulfilled,None,No Return,7,2801,1.5,0.6,1.2,152
+WH-11338,2026-06-24,24,9,Zone-B,Morning,Electronics,Fulfilled,None,No Return,3,2936,1.7,1.5,1.1,174
+WH-11339,2026-06-24,24,14,Zone-A,Afternoon,Home & Kitchen,Fulfilled,None,No Return,2,3067,1.4,0.9,1.3,115
+WH-11340,2026-06-24,24,8,Zone-A,Morning,Personal Care,Fulfilled,Damaged in Handling,Pending Return,6,2092,1.2,0.7,1.2,138
+WH-11341,2026-06-24,24,14,Zone-A,Afternoon,Home & Kitchen,Fulfilled,None,No Return,6,2582,1.7,0.8,1.3,143
+WH-11342,2026-06-24,24,5,Zone-C,Night,Electronics,Fulfilled,None,No Return,4,5891,2.1,2.1,1.2,163
+WH-11343,2026-06-24,24,17,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,7,2215,1.6,0.9,0.9,163
+WH-11344,2026-06-24,24,10,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,6,2203,1.3,0.8,1.3,143
+WH-11345,2026-06-24,24,14,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,2,1910,1.5,1.1,1.2,107
+WH-11346,2026-06-24,24,13,Zone-A,Morning,Apparel,Fulfilled,None,No Return,1,2345,1.6,0.9,1.1,96
+WH-11347,2026-06-24,24,6,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,6,1975,1.2,0.9,0.9,156
+WH-11348,2026-06-24,24,13,Zone-B,Morning,Electronics,Fulfilled,None,No Return,3,3349,2.5,0.9,1.2,183
+WH-11349,2026-06-24,24,9,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,4,871,1.5,0.7,1.3,127
+WH-11350,2026-06-24,24,13,Zone-B,Morning, home & kitchen ,Fulfilled,None,No Return,2,2061,2.0,1.6,1.5,168
+WH-11351,2026-06-24,24,7,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,4,769,1.5,0.8,1.6,117
+WH-11352,2026-06-24,24,15,Zone-C,Afternoon,Grocery & Staples,Fulfilled,None,No Return,3,1787,1.4,1.4,1.3,164
+WH-11353,2026-06-24,24,11,Zone-A,Morning,Home & Kitchen,Fulfilled,None,No Return,7,3088,1.7,0.8,1.2,164
+WH-11354,2026-06-24,24,8,Zone-A,Morning,Electronics,Fulfilled,Damaged in Handling,Pending Return,1,2175,1.7,1.1,1.5,103
+WH-11355,2026-06-24,24,13,Zone-B,Morning,Home & Kitchen,fulfilled ,None,No Return,5,4168,1.8,1.7,1.1,179
+WH-11356,2026-06-24,24,10,Zone-B,Morning,Apparel,Fulfilled,Damaged in Handling,Pending Return,2,1574,2.2,1.6,1.4,173
+WH-11357,2026-06-24,24,18,Zone-A,afternoon,Personal Care,Fulfilled,None,No Return,2,868,1.5,1.0,1.3,116
+WH-11358,2026-06-24,24,16,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,1,1781,1.6,1.0,1.3,108
+WH-11359,2026-06-24,24,12,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,2,679,1.5,0.9,1.2,124
+WH-11360,2026-06-24,24,6,Zone-A,morning,Grocery & Staples,Fulfilled,None,No Return,6,1270,1.7,0.8,1.7,144
+WH-11361,2026-06-24,24,11,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,3,900,1.2,0.8,1.1,122
+WH-11362,2026-06-24,24,19,Zone-B,Afternoon, personal care ,Fulfilled,None,No Return,5,1197,2.4,1.8,1.2,199
+WH-11363,2026-06-24,24,7,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,1,780,1.8,0.7,1.2,93
+WH-11364,2026-06-24,24,13,Zone-C,Morning,Grocery & Staples,Fulfilled,None,No Return,1,886,1.2,1.9,1.3,131
+WH-11365,2026-06-24,24,7,Zone-B,Morning,Personal Care,Fulfilled,None,No Return,2,880,2.0,1.7,1.2,165
+WH-11366,2026-06-24,24,6,Zone-B,Morning,Grocery & Staples,Fulfilled,None,No Return,2,1093,1.4,1.5,1.0,163
+WH-11367,2026-06-24,24,18,Zone-C,Afternoon,Electronics,Fulfilled,None,No Return,5,5834,1.1,1.9,1.4,183
+WH-11368,2026-06-24,24,7,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,1,1137,1.3,0.6,1.6,106
+WH-11369,2026-06-24,24,14,Zone-A,Afternoon,Home & Kitchen,Cancelled,Stockout / OOS,No Return,5,2399,0.0,0.0,0.0,42
+WH-11370,2026-06-24,24,18,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,3,1479,1.0,0.8,1.5,130
+WH-11371,2026-06-24,24,13,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,4,1476,1.8,1.8,1.5,171
+WH-11372,2026-06-24,24,11,Zone-C,Morning,Grocery & Staples,Fulfilled,None,No Return,4,2089,1.4,2.1,1.5,171
+WH-11373,2026-06-24,24,13,Zone-A,Morning,Home & Kitchen,Fulfilled,None,No Return,4,1534,1.9,0.7,1.4,138
+WH-11374,2026-06-24,24,22,Zone-A,Night,Electronics,Fulfilled,None,No Return,6,6248,1.7,1.1,1.3,157
+WH-11375,2026-06-24,24,17,Zone-A,Afternoon, grocery & staples ,Fulfilled,None,No Return,6,2097,1.3,0.9,1.5,140
+WH-11376,2026-06-24,24,11,Zone-B,Morning,Grocery & Staples,Fulfilled,None,No Return,6,1753,2.4,1.3,1.1,201
+WH-11377,2026-06-24,24,13,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,4,1575,1.3,1.0,1.1,124
+WH-11378,2026-06-24,24,15,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,3,1431,1.1,0.9,1.1,134
+WH-11379,2026-06-24,24,7,Zone-A,Morning,Electronics,Fulfilled,None,No Return,2,5780,1.7,1.0,1.6,103
+WH-11380,2026-06-24,24,8,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,5,1717,1.9,2.0,1.3,181
+WH-11381,2026-06-24,24,11,Zone-C,Morning,Apparel,Fulfilled,None,No Return,3,2290,0.9,2.0,1.3,145
+WH-11382,2026-06-24,24,3,Zone-A,Night,Grocery & Staples,Fulfilled,None,No Return,7,1245,3.0,0.8,1.2,161
+WH-11383,2026-06-24,24,0,Zone-B,Night,Apparel,Fulfilled,None,No Return,6,2139,3.6,1.3,1.0,187
+WH-11384,2026-06-24,24,9,Zone-C,Morning,Grocery & Staples,Fulfilled,None,No Return,3,1943,1.2,1.4,1.4,148
+WH-11385,2026-06-24,24,6,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,1,1364,1.6,0.8,1.2,96
+WH-11386,2026-06-24,24,20,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,7,1565,1.9,0.7,1.0,153
+WH-11387,2026-06-24,24,16,Zone-C,Afternoon,Grocery & Staples,Fulfilled,None,No Return,6,2158,1.0,1.4,1.3,176
+WH-11388,2026-06-24,24,5,Zone-A,night,Grocery & Staples,Fulfilled,None,No Return,2,1179,2.4,1.0,1.2,114
+WH-11389,2026-06-24,24,11,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,7,1504,1.3,0.7,1.3,142
+WH-11390,2026-06-24,24,13,Zone-B,Morning, home & kitchen ,Cancelled,Stockout / OOS,No Return,5,2964,0.0,0.0,0.0,28
+WH-11391,2026-06-24,24,17,Zone-B,afternoon,Electronics,Fulfilled,None,No Return,4,3731,2.3,1.6,1.3,169
+WH-11392,2026-06-24,24,15,Zone-A,Afternoon, home & kitchen ,Fulfilled,None,No Return,4,3032,1.7,0.7,1.3,133
+WH-11393,2026-06-24,24,12,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,7,1816,2.1,0.8,1.1,143
+WH-11394,2026-06-24,24,7,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,4,3077,2.3,1.1,1.5,186
+WH-11395,2026-06-25,25,12,Zone-A,Morning,Apparel,Fulfilled,None,No Return,3,1267,1.9,0.6,1.1,117
+WH-11396,2026-06-25,25,16,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,1,1084,1.5,1.0,1.5,108
+WH-11397,2026-06-25,25,17,Zone-B,Afternoon,Grocery & Staples,Fulfilled,None,No Return,4,1283,2.2,1.4,1.2,185
+WH-11398,2026-06-25,25,7,Zone-A,Morning, grocery & staples ,Fulfilled,None,No Return,5,1025,1.4,0.9,0.9,126
+WH-11399,2026-06-25,25,16,Zone-C,Afternoon,Grocery & Staples,Fulfilled,None,No Return,3,1035,0.9,2.0,1.4,152
+WH-11400,2026-06-25,25,12,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,3,3885,2.3,1.9,1.1,167
+WH-11401,2026-06-25,25,8,Zone-B,Morning,Electronics,Fulfilled,None,No Return,5,3718,2.0,1.1,1.3,183
+WH-11402,2026-06-25,25,7,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,6,1909,2.1,0.7,1.0,153
+WH-11403,2026-06-25,25,17,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,6,1596,1.5,0.8,1.1,134
+WH-11404,2026-06-25,25,15,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,4,1474,1.5,0.6,1.3,135
+WH-11405,2026-06-25,25,3,Zone-B,Night, apparel ,Fulfilled,None,No Return,5,2303,3.0,1.7,1.5,188
+WH-11406,2026-06-25,25,15,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,1,2145,1.6,1.5,1.0,159
+WH-11407,2026-06-25,25,15,Zone-A,Afternoon,Electronics,Fulfilled,None,No Return,7,3358,2.2,0.9,1.5,166
+WH-11408,2026-06-25,25,16,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,3,1827,1.7,0.6,1.3,110
+WH-11409,2026-06-25,25,6,Zone-C,Morning,Grocery & Staples,Fulfilled,None,No Return,5,1723,1.3,1.5,1.4,185
+WH-11410,2026-06-25,25,12,Zone-A,Morning,Home & Kitchen,Fulfilled,None,No Return,4,2660,1.5,0.7,1.1,122
+WH-11411,2026-06-25,25,12,Zone-B,Morning, electronics ,Fulfilled,None,No Return,4,3004,2.5,1.2,1.2,185
+WH-11412,2026-06-25,25,8,Zone-A,Morning, personal care ,Fulfilled,None,No Return,1,909,1.6,1.1,1.1,95
+WH-11413,2026-06-25,25,22,Zone-A,Night,Apparel,Fulfilled,None,No Return,7,2112,1.9,0.7,1.0,143
+WH-11414,2026-06-25,25,2,Zone-B,Night,Home & Kitchen,Fulfilled,Damaged in Handling,Return Processed,2,1671,3.4,1.5,1.4,153
+WH-11415,2026-06-25,25,11,Zone-B,Morning,Home & Kitchen,fulfilled ,None,No Return,3,2900,2.6,1.7,1.3,178
+WH-11416,2026-06-25,25,10,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,5,2116,1.1,0.9,1.4,128
+WH-11417,2026-06-25,25,11,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,7,917,1.8,0.9,1.0,145
+WH-11418,2026-06-25,25,7,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,1,2567,2.5,1.2,1.5,148
+WH-11419,2026-06-25,25,12,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,2,1137,2.8,1.2,1.2,171
+WH-11420,2026-06-25,25,8,Zone-B,Morning,Personal Care,Fulfilled,None,No Return,3,1211,2.2,1.8,1.4,172
+WH-11421,2026-06-25,25,17,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,1,660,1.6,0.7,1.3,110
+WH-11422,2026-06-25,25,3,Zone-A,Night,Home & Kitchen,Fulfilled,None,No Return,3,2826,2.1,0.6,1.5,130
+WH-11423,2026-06-25,25,17,Zone-B,Afternoon,Grocery & Staples,Fulfilled,None,No Return,5,851,2.6,1.8,1.3,196
+WH-11424,2026-06-25,25,9,Zone-A,Morning,Grocery & Staples,fulfilled ,None,No Return,3,2022,2.0,0.9,1.1,117
+WH-11425,2026-06-25,25,5,Zone-A,Night, apparel ,Fulfilled,None,No Return,3,1981,2.5,0.8,1.3,129
+WH-11426,2026-06-25,25,10,Zone-B,Morning,Home & Kitchen,Fulfilled,Stockout / OOS,Pending Return,1,2361,1.7,1.4,1.3,150
+WH-11427,2026-06-25,25,14,Zone-B,Afternoon,Home & Kitchen,Fulfilled,Damaged in Handling,Pending Return,5,2239,2.1,1.2,1.5,199
+WH-11428,2026-06-25,25,10,Zone-B,Morning,Grocery & Staples,Fulfilled,None,No Return,5,794,2.7,1.6,1.4,178
+WH-11429,2026-06-25,25,18,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,4,1712,1.3,1.0,1.1,124
+WH-11430,2026-06-25,25,19,Zone-C,Afternoon,Grocery & Staples,Fulfilled,None,No Return,3,1441,0.9,2.2,1.4,152
+WH-11431,2026-06-25,25,12,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,6,1473,2.1,1.0,1.0,133
+WH-11432,2026-06-25,25,12,Zone-B,Morning,Apparel,Fulfilled,None,No Return,4,2500,2.1,1.4,1.3,181
+WH-11433,2026-06-25,25,21,Zone-C,Afternoon,Personal Care,Fulfilled,None,No Return,3,2006,1.1,1.9,1.1,166
+WH-11434,2026-06-25,25,15,Zone-A,Afternoon,Electronics,Fulfilled,None,No Return,2,3294,1.3,0.9,1.1,108
+WH-11435,2026-06-25,25,22,Zone-B,Night,Grocery & Staples,Fulfilled,None,No Return,2,1532,3.1,1.3,1.1,171
+WH-11436,2026-06-25,25,22,Zone-B,Night, grocery & staples ,Fulfilled,None,No Return,1,1824,2.2,1.5,1.4,163
+WH-11437,2026-06-25,25,17,Zone-B,Afternoon,Home & Kitchen,fulfilled ,None,No Return,7,1857,2.2,1.6,1.2,195
+WH-11438,2026-06-25,25,16,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,2,881,2.6,1.1,1.1,160
+WH-11439,2026-06-25,25,17,Zone-B,Afternoon, electronics ,Cancelled,Stockout / OOS,No Return,3,6269,0.0,0.0,0.0,54
+WH-11440,2026-06-25,25,10,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,4,1518,1.6,0.8,1.1,133
+WH-11441,2026-06-25,25,19,Zone-A,Afternoon, grocery & staples ,Fulfilled,None,No Return,4,1346,1.6,0.8,1.6,131
+WH-11442,2026-06-25,25,16,Zone-C,Afternoon,Electronics,Fulfilled,None,No Return,6,6074,1.4,1.2,1.2,187
+WH-11443,2026-06-25,25,16,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,2,1262,1.9,0.7,1.3,122
+WH-11444,2026-06-25,25,7,Zone-C,Morning,Personal Care,Fulfilled,Wrong SKU Packed,Pending Return,3,798,1.3,1.6,1.1,165
+WH-11445,2026-06-25,25,15,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,3,870,1.8,1.0,1.1,130
+WH-11446,2026-06-25,25,6,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,2,1646,1.9,0.8,1.4,119
+WH-11447,2026-06-25,25,8,Zone-B,Morning,Home & Kitchen,Cancelled,Picking Delay,No Return,6,3066,0.0,0.0,0.0,29
+WH-11448,2026-06-25,25,9,Zone-C,Morning,Personal Care,Fulfilled,Damaged in Handling,Return Processed,7,1107,1.1,1.8,1.2,181
+WH-11449,2026-06-25,25,20,Zone-A,Afternoon,Grocery & Staples,Cancelled,Wrong SKU Packed,No Return,3,1193,0.0,0.0,0.0,35
+WH-11450,2026-06-25,25,9,Zone-B,Morning,Electronics,Fulfilled,None,No Return,7,6270,2.7,1.6,1.2,193
+WH-11451,2026-06-25,25,3,Zone-A,night,Grocery & Staples,Fulfilled,None,No Return,2,1626,2.0,1.1,1.2,112
+WH-11452,2026-06-25,25,19,Zone-B,Afternoon, apparel ,Fulfilled,None,No Return,3,2550,2.2,1.3,1.1,182
+WH-11453,2026-06-25,25,13,Zone-A,morning,Personal Care,Fulfilled,None,No Return,6,1820,1.5,1.1,1.0,143
+WH-11454,2026-06-25,25,10,Zone-B,Morning,Apparel,Fulfilled,None,No Return,4,1656,2.0,1.8,1.2,179
+WH-11455,2026-06-25,25,16,Zone-C,Afternoon,Apparel,Fulfilled,None,No Return,4,2093,0.9,1.4,1.5,174
+WH-11456,2026-06-25,25,8,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,1,1644,1.5,0.9,1.2,93
+WH-11457,2026-06-25,25,10,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,1,1370,2.0,1.0,1.5,95
+WH-11458,2026-06-25,25,15,Zone-A,afternoon,Personal Care,Fulfilled,None,No Return,3,1754,2.0,0.9,1.3,122
+WH-11459,2026-06-25,25,6,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,1,1620,1.5,0.9,1.3,100
+WH-11460,2026-06-25,25,18,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,6,2553,1.4,1.2,1.3,184
+WH-11461,2026-06-26,26,16,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,1,2186,2.1,1.1,1.5,149
+WH-11462,2026-06-26,26,12,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,1,1250,1.5,0.7,1.1,114
+WH-11463,2026-06-26,26,18,Zone-A,Afternoon,Apparel,Cancelled,Picking Delay,No Return,6,1446,0.0,0.0,0.0,47
+WH-11464,2026-06-26,26,17,Zone-A,Afternoon,Home & Kitchen,Fulfilled,None,No Return,7,2669,1.0,0.9,1.2,142
+WH-11465,2026-06-26,26,9,Zone-B,Morning,Apparel,Fulfilled,None,No Return,3,1261,1.9,1.8,0.9,162
+WH-11466,2026-06-26,26,17,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,2,2336,1.8,1.6,1.2,171
+WH-11467,2026-06-26,26,11,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,7,1107,1.0,1.0,1.3,157
+WH-11468,2026-06-26,26,2,Zone-C,Night,Grocery & Staples,Fulfilled,None,No Return,5,1946,2.1,2.1,1.0,161
+WH-11469,2026-06-26,26,9,Zone-B,Morning,Electronics,Fulfilled,None,No Return,1,2341,2.0,1.1,1.0,160
+WH-11470,2026-06-26,26,15,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,1,1209,1.4,0.8,1.1,118
+WH-11471,2026-06-26,26,13,Zone-A,morning,Electronics,Fulfilled,Damaged in Handling,Pending Return,5,4740,1.4,1.1,1.3,133
+WH-11472,2026-06-26,26,9,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,3,1191,1.7,1.6,1.2,180
+WH-11473,2026-06-26,26,9,Zone-B,Morning,Apparel,Fulfilled,None,No Return,1,1340,1.6,1.3,1.6,160
+WH-11474,2026-06-26,26,17,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,6,2055,1.9,1.8,1.3,189
+WH-11475,2026-06-26,26,15,Zone-A,Afternoon,Apparel,Fulfilled,Wrong SKU Packed,Pending Return,3,2574,2.1,1.0,1.1,130
+WH-11476,2026-06-26,26,15,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,3,884,1.2,1.0,1.4,120
+WH-11477,2026-06-26,26,11,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,7,1672,1.8,0.8,1.4,149
+WH-11478,2026-06-26,26,18,Zone-B,Afternoon,Grocery & Staples,Fulfilled,None,No Return,1,1136,2.2,1.8,1.3,159
+WH-11479,2026-06-26,26,16,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,7,2049,2.0,2.0,1.5,212
+WH-11480,2026-06-26,26,5,Zone-B,Night,Personal Care,Fulfilled,None,No Return,7,1689,1.8,1.3,1.4,193
+WH-11481,2026-06-26,26,13,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,4,2063,1.8,0.6,1.4,123
+WH-11482,2026-06-26,26,11,Zone-A,Morning, grocery & staples ,Fulfilled,None,No Return,1,1777,1.3,0.8,1.2,118
+WH-11483,2026-06-26,26,12,Zone-B,Morning,Electronics,Fulfilled,None,No Return,1,1883,2.5,1.3,1.4,167
+WH-11484,2026-06-26,26,19,Zone-A,Afternoon, personal care ,Fulfilled,None,No Return,3,1852,2.3,1.0,1.0,129
+WH-11485,2026-06-26,26,9,Zone-A,morning,Apparel,Fulfilled,None,No Return,6,1530,1.6,0.8,1.3,148
+WH-11486,2026-06-26,26,15,Zone-B,afternoon,Apparel,Fulfilled,Damaged in Handling,Return Processed,1,1904,2.3,1.7,1.4,164
+WH-11487,2026-06-26,26,5,Zone-B,Night,Home & Kitchen,Fulfilled,None,No Return,4,2289,2.4,1.3,1.1,178
+WH-11488,2026-06-26,26,9,Zone-A,Morning, electronics ,Fulfilled,None,No Return,3,6206,1.3,0.9,1.4,121
+WH-11489,2026-06-26,26,15,Zone-B,Afternoon, grocery & staples ,Fulfilled,None,No Return,6,1206,1.8,2.0,1.0,189
+WH-11490,2026-06-26,26,14,Zone-C,Afternoon,Electronics,Fulfilled,None,No Return,2,4920,1.2,1.9,1.2,158
+WH-11491,2026-06-26,26,18,Zone-B,Afternoon,Grocery & Staples,Fulfilled,None,No Return,5,1021,2.2,1.3,1.5,190
+WH-11492,2026-06-26,26,16,Zone-A,Afternoon,Home & Kitchen,Fulfilled,None,No Return,5,1842,1.5,1.0,1.2,130
+WH-11493,2026-06-26,26,11,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,4,1463,2.0,1.7,1.5,172
+WH-11494,2026-06-26,26,14,Zone-A,Afternoon,Apparel,Fulfilled,None,No Return,1,1307,1.7,0.9,1.1,107
+WH-11495,2026-06-26,26,19,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,2,1283,2.5,2.0,1.3,163
+WH-11496,2026-06-26,26,15,Zone-B,Afternoon,Grocery & Staples,Fulfilled,None,No Return,6,1086,1.6,1.3,1.0,206
+WH-11497,2026-06-26,26,8,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,1,1175,1.3,0.9,1.2,102
+WH-11498,2026-06-26,26,19,Zone-B,Afternoon, apparel ,Fulfilled,None,No Return,5,2060,2.2,1.6,1.0,191
+WH-11499,2026-06-26,26,7,Zone-A,Morning,Home & Kitchen,Fulfilled,Damaged in Handling,Pending Return,5,1378,1.8,0.8,1.1,144
+WH-11500,2026-06-26,26,3,Zone-A,Night,Electronics,Fulfilled,None,No Return,6,6245,1.9,1.1,1.2,140
+WH-11501,2026-06-26,26,10,Zone-A,Morning,Apparel,fulfilled ,None,No Return,6,1434,2.2,1.0,1.0,141
+WH-11502,2026-06-26,26,14,Zone-C,Afternoon,Apparel,Fulfilled,None,No Return,3,2459,1.5,1.1,1.1,151
+WH-11503,2026-06-26,26,9,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,1,1510,1.9,1.0,1.4,105
+WH-11504,2026-06-26,26,12,Zone-A,Morning, home & kitchen ,Fulfilled,None,No Return,4,2730,1.6,0.6,1.3,133
+WH-11505,2026-06-26,26,5,Zone-B,Night,Apparel,Fulfilled,None,No Return,5,1311,2.6,1.7,1.3,199
+WH-11506,2026-06-26,26,10,Zone-C,Morning,Apparel,Fulfilled,None,No Return,3,1023,1.1,1.9,1.1,158
+WH-11507,2026-06-26,26,10,Zone-C,Morning,Home & Kitchen,Fulfilled,None,No Return,4,2589,1.1,2.1,1.3,174
+WH-11508,2026-06-26,26,16,Zone-C,afternoon,Home & Kitchen,Fulfilled,None,No Return,4,1379,1.2,1.8,1.0,169
+WH-11509,2026-06-26,26,17,Zone-B,Afternoon,Grocery & Staples,Fulfilled,None,No Return,3,1336,2.4,1.0,1.4,166
+WH-11510,2026-06-26,26,5,Zone-A,Night,Grocery & Staples,Fulfilled,None,No Return,3,1505,2.6,1.0,1.3,118
+WH-11511,2026-06-26,26,19,Zone-B,Afternoon,Grocery & Staples,Fulfilled,None,No Return,2,1739,2.7,1.4,1.5,154
+WH-11512,2026-06-26,26,15,Zone-C,Afternoon,Home & Kitchen,Fulfilled,None,No Return,3,2054,1.1,2.1,1.4,153
+WH-11513,2026-06-26,26,14,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,2,1289,1.3,1.0,1.1,107
+WH-11514,2026-06-26,26,13,Zone-A,Morning,Electronics,Fulfilled,None,No Return,5,6296,1.9,0.7,1.2,144
+WH-11515,2026-06-26,26,12,Zone-C,Morning,Electronics,Fulfilled,None,No Return,3,5751,1.2,1.7,1.3,168
+WH-11516,2026-06-26,26,7,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,2,1794,1.5,1.0,1.2,101
+WH-11517,2026-06-26,26,13,Zone-B,Morning,Apparel,Cancelled,Stockout / OOS,No Return,6,1586,0.0,0.0,0.0,42
+WH-11518,2026-06-26,26,15,Zone-C,Afternoon,Apparel,Fulfilled,None,No Return,7,1522,1.1,2.2,1.0,196
+WH-11519,2026-06-26,26,9,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,6,2585,1.6,1.5,1.6,195
+WH-11520,2026-06-26,26,13,Zone-C,morning,Grocery & Staples,Fulfilled,None,No Return,5,1498,1.0,2.1,1.0,183
+WH-11521,2026-06-26,26,13,Zone-C,Morning,Electronics,Fulfilled,Wrong SKU Packed,Pending Return,6,5052,1.3,1.7,1.0,174
+WH-11522,2026-06-26,26,13,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,4,1634,1.8,0.7,1.5,130
+WH-11523,2026-06-26,26,14,Zone-A,Afternoon,Electronics,fulfilled ,None,No Return,1,5068,1.3,0.7,1.2,106
+WH-11524,2026-06-26,26,13,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,6,1947,1.8,1.1,1.5,148
+WH-11525,2026-06-26,26,15,Zone-A,Afternoon,Home & Kitchen,Fulfilled,None,No Return,6,1600,1.6,0.6,1.4,136
+WH-11526,2026-06-26,26,16,Zone-C,Afternoon,Personal Care,Fulfilled,None,No Return,7,1831,1.5,1.4,1.2,197
+WH-11527,2026-06-27,27,19,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,1,1054,1.5,0.7,1.4,117
+WH-11528,2026-06-27,27,12,Zone-A,Morning,Home & Kitchen,Fulfilled,None,No Return,4,3917,1.9,0.8,1.5,138
+WH-11529,2026-06-27,27,8,Zone-B,Morning,Apparel,Fulfilled,None,No Return,6,2428,2.1,1.9,1.2,184
+WH-11530,2026-06-27,27,20,Zone-C,Afternoon,Home & Kitchen,fulfilled ,None,No Return,4,3833,1.2,2.0,1.3,169
+WH-11531,2026-06-27,27,10,Zone-B,Morning,Electronics,Fulfilled,None,No Return,4,4447,2.5,1.4,1.5,171
+WH-11532,2026-06-27,27,9,Zone-B,Morning,Apparel,Fulfilled,None,No Return,2,2438,2.1,1.5,0.9,169
+WH-11533,2026-06-27,27,16,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,6,2702,1.6,1.5,1.3,199
+WH-11534,2026-06-27,27,15,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,1,1816,1.9,0.8,1.3,111
+WH-11535,2026-06-27,27,8,Zone-B,Morning,Personal Care,Fulfilled,None,No Return,6,1374,1.6,1.6,1.5,203
+WH-11536,2026-06-27,27,16,Zone-C,Afternoon,Grocery & Staples,fulfilled ,None,No Return,2,1432,1.0,2.2,1.5,158
+WH-11537,2026-06-27,27,7,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,2,1842,2.2,1.0,1.2,113
+WH-11538,2026-06-27,27,6,Zone-B,Morning,Electronics,Fulfilled,None,No Return,6,2763,1.7,1.2,1.3,203
+WH-11539,2026-06-27,27,20,Zone-C,Afternoon,Personal Care,Fulfilled,None,No Return,7,2282,1.2,1.9,1.2,193
+WH-11540,2026-06-27,27,6,Zone-B,Morning,Grocery & Staples,Fulfilled,None,No Return,2,729,2.3,1.4,1.1,165
+WH-11541,2026-06-27,27,10,Zone-B,Morning,Electronics,Fulfilled,None,No Return,6,5726,2.0,1.7,1.5,204
+WH-11542,2026-06-27,27,14,Zone-B,Afternoon,Personal Care,Fulfilled,Wrong SKU Packed,Pending Return,3,811,2.3,1.2,1.4,182
+WH-11543,2026-06-27,27,10,Zone-B,Morning,Electronics,Fulfilled,None,No Return,5,6551,2.7,1.2,1.6,191
+WH-11544,2026-06-27,27,10,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,3,952,1.7,0.9,1.2,132
+WH-11545,2026-06-27,27,7,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,4,880,1.5,1.1,1.0,120
+WH-11546,2026-06-27,27,11,Zone-A,Morning,Apparel,Fulfilled,None,No Return,3,1413,2.1,1.0,1.2,120
+WH-11547,2026-06-27,27,7,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,7,4317,1.5,1.9,1.3,214
+WH-11548,2026-06-27,27,0,Zone-B,Night,Apparel,Fulfilled,None,No Return,3,2596,2.2,1.1,1.2,170
+WH-11549,2026-06-27,27,9,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,5,2453,1.7,1.6,1.2,195
+WH-11550,2026-06-27,27,15,Zone-C,Afternoon, personal care ,fulfilled ,None,No Return,6,1614,1.1,1.4,1.2,185
+WH-11551,2026-06-27,27,16,Zone-C,Afternoon,Grocery & Staples,Fulfilled,None,No Return,1,898,1.2,1.6,1.4,151
+WH-11552,2026-06-27,27,14,Zone-A,Afternoon,Electronics,Fulfilled,None,No Return,4,3508,1.6,1.0,1.3,133
+WH-11553,2026-06-27,27,15,Zone-A,Afternoon, grocery & staples ,Fulfilled,None,No Return,1,1710,2.2,1.1,1.0,106
+WH-11554,2026-06-27,27,6,Zone-B,Morning,Apparel,Fulfilled,None,No Return,5,2477,2.0,1.7,1.6,194
+WH-11555,2026-06-27,27,7,Zone-B,Morning,Grocery & Staples,Fulfilled,None,No Return,4,1851,2.2,1.2,1.3,176
+WH-11556,2026-06-27,27,11,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,5,1200,1.7,0.7,1.0,145
+WH-11557,2026-06-27,27,13,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,1,2576,2.8,1.8,1.2,154
+WH-11558,2026-06-27,27,13,Zone-B,Morning,Home & Kitchen,Cancelled,Picking Delay,No Return,4,1137,0.0,0.0,0.0,44
+WH-11559,2026-06-27,27,9,Zone-A,Morning,Apparel,Fulfilled,None,No Return,6,1421,1.3,0.8,1.5,153
+WH-11560,2026-06-27,27,16,Zone-A,Afternoon,Apparel,Fulfilled,None,No Return,2,827,2.1,0.9,1.2,107
+WH-11561,2026-06-27,27,18,Zone-C,Afternoon,Home & Kitchen,Fulfilled,Wrong SKU Packed,Pending Return,6,2974,1.2,1.5,1.4,185
+WH-11562,2026-06-27,27,17,Zone-B,Afternoon,Electronics,Fulfilled,None,No Return,1,6147,2.4,1.3,1.2,154
+WH-11563,2026-06-27,27,18,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,6,2734,2.1,1.0,1.4,208
+WH-11564,2026-06-27,27,16,Zone-B,Afternoon,Grocery & Staples,Fulfilled,None,No Return,6,1740,2.5,1.8,1.1,184
+WH-11565,2026-06-27,27,12,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,3,2027,2.1,0.8,1.0,119
+WH-11566,2026-06-27,27,23,Zone-B,Night,Home & Kitchen,Fulfilled,None,No Return,1,2393,3.1,1.7,1.1,163
+WH-11567,2026-06-27,27,13,Zone-C,Morning,Electronics,Fulfilled,None,No Return,2,5759,1.2,2.3,1.3,146
+WH-11568,2026-06-27,27,5,Zone-A,Night,Grocery & Staples,Fulfilled,None,No Return,6,1201,2.7,0.9,1.5,155
+WH-11569,2026-06-27,27,9,Zone-B,Morning,Personal Care,Fulfilled,None,No Return,7,2111,2.4,1.5,1.0,194
+WH-11570,2026-06-27,27,10,Zone-B,Morning,Apparel,Fulfilled,None,No Return,2,1278,1.4,1.5,1.6,168
+WH-11571,2026-06-27,27,19,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,2,1817,1.6,0.7,1.3,126
+WH-11572,2026-06-27,27,6,Zone-B,Morning,Home & Kitchen,Cancelled,Damaged in Handling,No Return,3,1918,0.0,0.0,0.0,31
+WH-11573,2026-06-27,27,12,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,2,1232,1.5,0.8,1.4,115
+WH-11574,2026-06-27,27,15,Zone-C,Afternoon, home & kitchen ,Fulfilled,None,No Return,4,1848,1.4,1.2,1.4,157
+WH-11575,2026-06-27,27,14,Zone-B,Afternoon,Grocery & Staples,Fulfilled,Damaged in Handling,Pending Return,6,1534,1.3,1.6,1.4,190
+WH-11576,2026-06-27,27,14,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,3,805,1.7,0.8,1.6,114
+WH-11577,2026-06-27,27,13,Zone-C,Morning,Grocery & Staples,Fulfilled,None,No Return,1,1613,1.0,1.8,1.5,141
+WH-11578,2026-06-27,27,12,Zone-B,Morning,Home & Kitchen,Fulfilled,Stockout / OOS,Pending Return,2,2521,2.3,1.0,1.3,164
+WH-11579,2026-06-27,27,7,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,2,1531,1.4,1.0,1.2,126
+WH-11580,2026-06-27,27,17,Zone-B,Afternoon,Electronics,Fulfilled,None,No Return,5,2746,2.5,1.7,1.3,180
+WH-11581,2026-06-27,27,12,Zone-A,Morning,Home & Kitchen,Fulfilled,None,No Return,2,3819,1.3,0.7,1.1,113
+WH-11582,2026-06-27,27,19,Zone-C,Afternoon,Electronics,Fulfilled,Damaged in Handling,Pending Return,2,3851,1.4,1.7,1.1,151
+WH-11583,2026-06-27,27,20,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,7,1781,1.9,0.7,1.0,152
+WH-11584,2026-06-27,27,21,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,5,952,1.5,0.7,1.1,140
+WH-11585,2026-06-27,27,16,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,3,2211,2.6,1.1,1.1,174
+WH-11586,2026-06-27,27,14,Zone-B,Afternoon,Personal Care,Fulfilled,None,No Return,4,1965,1.8,1.6,1.5,175
+WH-11587,2026-06-27,27,16,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,1,3144,2.0,1.3,1.3,143
+WH-11588,2026-06-28,28,8,Zone-B,Morning,Apparel,Fulfilled,None,No Return,3,2567,1.7,1.1,1.3,165
+WH-11589,2026-06-28,28,9,Zone-C,Morning,Electronics,Fulfilled,None,No Return,4,2667,0.8,1.8,1.0,160
+WH-11590,2026-06-28,28,9,Zone-B,morning, home & kitchen ,Fulfilled,None,No Return,7,2150,1.7,1.7,1.2,193
+WH-11591,2026-06-28,28,9,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,2,1039,2.2,1.9,1.1,154
+WH-11592,2026-06-28,28,7,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,5,869,2.0,1.1,1.0,144
+WH-11593,2026-06-28,28,6,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,7,1899,1.6,0.9,1.4,143
+WH-11594,2026-06-28,28,9,Zone-A,morning,Apparel,Fulfilled,None,No Return,6,1852,1.2,1.0,1.5,136
+WH-11595,2026-06-28,28,12,Zone-B,Morning,Electronics,Fulfilled,None,No Return,2,5509,1.8,1.4,1.1,156
+WH-11596,2026-06-28,28,15,Zone-C,Afternoon,Electronics,Fulfilled,None,No Return,7,4391,1.1,2.0,1.2,193
+WH-11597,2026-06-28,28,11,Zone-B,Morning,Personal Care,Cancelled,Picking Delay,No Return,3,1151,0.0,0.0,0.0,44
+WH-11598,2026-06-28,28,13,Zone-C,Morning,Grocery & Staples,Fulfilled,None,No Return,6,1099,1.3,1.9,1.2,179
+WH-11599,2026-06-28,28,10,Zone-A,Morning,Home & Kitchen,Fulfilled,None,No Return,2,3369,1.9,1.0,1.2,122
+WH-11600,2026-06-28,28,12,Zone-C,Morning,Apparel,Fulfilled,None,No Return,2,2541,1.0,1.3,1.1,152
+WH-11601,2026-06-28,28,14,Zone-B,afternoon,Home & Kitchen,Fulfilled,None,No Return,4,3075,1.8,1.2,1.2,167
+WH-11602,2026-06-28,28,8,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,6,3845,1.7,2.0,1.6,191
+WH-11603,2026-06-28,28,11,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,2,1156,2.0,1.5,1.4,174
+WH-11604,2026-06-28,28,5,Zone-B,Night,Home & Kitchen,Fulfilled,None,No Return,3,1147,2.7,1.3,1.4,161
+WH-11605,2026-06-28,28,5,Zone-A,Night,Grocery & Staples,Fulfilled,None,No Return,5,1554,2.2,1.1,1.4,133
+WH-11606,2026-06-28,28,10,Zone-B,Morning,Apparel,Fulfilled,None,No Return,1,932,2.3,1.8,1.2,149
+WH-11607,2026-06-28,28,4,Zone-B,night,Apparel,Fulfilled,None,No Return,4,1863,2.8,1.4,1.6,184
+WH-11608,2026-06-28,28,14,Zone-B,Afternoon,Grocery & Staples,Fulfilled,None,No Return,6,1021,1.7,1.5,1.1,190
+WH-11609,2026-06-28,28,5,Zone-A,Night,Personal Care,Fulfilled,None,No Return,2,1859,1.9,0.9,1.3,111
+WH-11610,2026-06-28,28,9,Zone-B,Morning,Electronics,Fulfilled,None,No Return,5,5653,2.1,1.2,1.3,183
+WH-11611,2026-06-28,28,14,Zone-C,Afternoon,Home & Kitchen,Fulfilled,None,No Return,2,1182,1.1,1.9,1.0,140
+WH-11612,2026-06-28,28,5,Zone-C,Night,Grocery & Staples,fulfilled ,None,No Return,2,1797,2.0,2.3,1.5,147
+WH-11613,2026-06-28,28,18,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,1,1719,1.9,0.6,1.3,94
+WH-11614,2026-06-28,28,17,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,5,792,2.0,0.7,1.3,140
+WH-11615,2026-06-28,28,16,Zone-A,Afternoon,Home & Kitchen,Fulfilled,None,No Return,3,2431,1.6,1.1,1.4,122
+WH-11616,2026-06-28,28,22,Zone-B,Night,Home & Kitchen,Fulfilled,None,No Return,4,1651,3.3,1.7,1.5,169
+WH-11617,2026-06-28,28,10,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,7,1254,1.2,1.0,1.5,155
+WH-11618,2026-06-28,28,17,Zone-A,Afternoon,Grocery & Staples,fulfilled ,None,No Return,5,2192,1.1,0.8,1.3,144
+WH-11619,2026-06-28,28,17,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,4,1212,2.1,1.7,1.3,180
+WH-11620,2026-06-28,28,17,Zone-C,Afternoon, electronics ,Fulfilled,None,No Return,7,3340,0.8,2.2,1.1,184
+WH-11621,2026-06-28,28,12,Zone-C,Morning,Grocery & Staples,Fulfilled,None,No Return,7,1962,1.4,1.7,1.5,181
+WH-11622,2026-06-28,28,22,Zone-B,Night,Home & Kitchen,Fulfilled,None,No Return,3,2754,2.3,1.2,1.4,176
+WH-11623,2026-06-28,28,15,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,6,1273,1.9,0.8,1.2,144
+WH-11624,2026-06-28,28,8,Zone-A,morning,Home & Kitchen,Fulfilled,None,No Return,3,2206,1.6,0.7,0.9,122
+WH-11625,2026-06-28,28,11,Zone-C,Morning,Personal Care,Fulfilled,None,No Return,5,1071,1.3,2.3,1.4,160
+WH-11626,2026-06-28,28,14,Zone-B,Afternoon,Electronics,Fulfilled,Picking Delay,Pending Return,2,3822,2.1,1.3,1.3,155
+WH-11627,2026-06-28,28,12,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,1,1446,1.2,1.1,0.9,118
+WH-11628,2026-06-28,28,15,Zone-C,Afternoon, home & kitchen ,Fulfilled,None,No Return,1,2737,1.0,2.0,1.4,130
+WH-11629,2026-06-28,28,0,Zone-B,Night,Home & Kitchen,Fulfilled,None,No Return,1,2211,2.5,1.3,1.2,160
+WH-11630,2026-06-28,28,18,Zone-C,Afternoon,Electronics,Fulfilled,None,No Return,6,3812,0.9,1.5,1.1,168
+WH-11631,2026-06-28,28,15,Zone-C,Afternoon, electronics ,Fulfilled,None,No Return,6,4344,1.0,1.5,1.5,188
+WH-11632,2026-06-28,28,17,Zone-B,Afternoon,Apparel,Fulfilled,Wrong SKU Packed,Pending Return,3,1577,1.6,1.0,1.5,172
+WH-11633,2026-06-28,28,12,Zone-B,Morning,Grocery & Staples,Fulfilled,None,No Return,1,565,2.7,1.3,1.1,165
+WH-11634,2026-06-28,28,7,Zone-B,Morning,Grocery & Staples,Fulfilled,Wrong SKU Packed,Return Processed,5,1296,2.6,1.2,1.6,189
+WH-11635,2026-06-28,28,12,Zone-C,Morning, personal care ,Fulfilled,None,No Return,6,1760,1.3,1.3,1.2,177
+WH-11636,2026-06-28,28,10,Zone-C,Morning, personal care ,Fulfilled,None,No Return,7,1234,1.1,1.9,1.1,176
+WH-11637,2026-06-28,28,8,Zone-C,Morning, apparel ,Fulfilled,None,No Return,6,2385,0.9,1.6,1.4,180
+WH-11638,2026-06-28,28,17,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,6,2806,1.7,1.5,1.6,205
+WH-11639,2026-06-28,28,12,Zone-C,Morning,Home & Kitchen,Fulfilled,None,No Return,1,2983,0.9,1.3,1.6,139
+WH-11640,2026-06-28,28,13,Zone-B,Morning,Home & Kitchen,Fulfilled,Picking Delay,Return Processed,1,2015,2.6,1.3,1.1,166
+WH-11641,2026-06-28,28,5,Zone-B,Night,Home & Kitchen,Fulfilled,None,No Return,4,1395,2.8,1.2,1.2,186
+WH-11642,2026-06-28,28,11,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,4,1621,1.6,0.7,1.6,134
+WH-11643,2026-06-28,28,20,Zone-C,Afternoon,Apparel,Fulfilled,None,No Return,4,1364,0.8,2.1,1.3,166
+WH-11644,2026-06-28,28,23,Zone-B,Night,Home & Kitchen,Fulfilled,None,No Return,3,3787,3.3,1.5,1.1,170
+WH-11645,2026-06-28,28,16,Zone-A,Afternoon,Home & Kitchen,Fulfilled,None,No Return,2,1280,1.9,0.6,1.1,120
+WH-11646,2026-06-28,28,4,Zone-A,Night,Grocery & Staples,Fulfilled,None,No Return,3,964,1.9,0.8,1.1,118
+WH-11647,2026-06-28,28,11,Zone-A,Morning, grocery & staples ,Fulfilled,None,No Return,4,1226,1.6,1.1,1.0,127
+WH-11648,2026-06-28,28,15,Zone-A,Afternoon, personal care ,Fulfilled,None,No Return,5,1529,1.5,0.9,1.6,141
+WH-11649,2026-06-28,28,9,Zone-B,Morning,Home & Kitchen,Cancelled,Stockout / OOS,No Return,6,3164,0.0,0.0,0.0,37
+WH-11650,2026-06-28,28,16,Zone-A,afternoon,Home & Kitchen,fulfilled ,None,No Return,7,2637,1.2,0.8,1.5,164
+WH-11651,2026-06-28,28,15,Zone-C,Afternoon,Home & Kitchen,Fulfilled,None,No Return,5,3625,1.4,1.9,0.9,178
+WH-11652,2026-06-28,28,7,Zone-B,Morning,Home & Kitchen,fulfilled ,None,No Return,4,2121,1.9,1.8,1.4,183
+WH-11653,2026-06-29,29,16,Zone-A,Afternoon, personal care ,Fulfilled,None,No Return,7,2413,1.5,0.6,1.3,155
+WH-11654,2026-06-29,29,13,Zone-C,Morning,Apparel,Fulfilled,None,No Return,6,2145,0.9,2.1,1.6,182
+WH-11655,2026-06-29,29,18,Zone-A,Afternoon,Personal Care,Fulfilled,Damaged in Handling,Pending Return,4,1177,1.7,0.8,1.2,127
+WH-11656,2026-06-29,29,14,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,4,1348,1.6,1.0,1.1,121
+WH-11657,2026-06-29,29,13,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,7,2409,1.8,0.6,1.0,148
+WH-11658,2026-06-29,29,5,Zone-B,Night,Grocery & Staples,Fulfilled,None,No Return,4,1781,3.3,1.3,1.2,169
+WH-11659,2026-06-29,29,11,Zone-B,Morning, home & kitchen ,Fulfilled,None,No Return,2,3342,1.7,1.1,1.2,159
+WH-11660,2026-06-29,29,8,Zone-A,morning,Grocery & Staples,Fulfilled,None,No Return,3,619,2.0,1.0,1.2,114
+WH-11661,2026-06-29,29,4,Zone-B,Night,Home & Kitchen,Cancelled,Wrong SKU Packed,No Return,2,2586,0.0,0.0,0.0,43
+WH-11662,2026-06-29,29,5,Zone-A,Night,Grocery & Staples,Fulfilled,None,No Return,4,1845,3.1,1.1,1.0,123
+WH-11663,2026-06-29,29,8,Zone-A,morning,Grocery & Staples,Fulfilled,None,No Return,2,1921,1.2,1.1,1.0,123
+WH-11664,2026-06-29,29,7,Zone-C,Morning,Personal Care,Fulfilled,None,No Return,5,1457,1.1,2.0,1.2,173
+WH-11665,2026-06-29,29,7,Zone-B,Morning, apparel ,Fulfilled,None,No Return,7,1571,1.6,1.3,1.3,206
+WH-11666,2026-06-29,29,16,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,4,1954,1.6,0.8,1.2,138
+WH-11667,2026-06-29,29,9,Zone-B,Morning,Home & Kitchen,Fulfilled,Damaged in Handling,Pending Return,4,2275,1.8,1.3,1.4,182
+WH-11668,2026-06-29,29,12,Zone-B,Morning,Electronics,fulfilled ,None,No Return,2,6271,1.6,1.7,1.3,176
+WH-11669,2026-06-29,29,17,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,7,1130,1.8,1.3,1.3,197
+WH-11670,2026-06-29,29,12,Zone-C,morning,Electronics,Fulfilled,None,No Return,7,3539,0.9,1.8,1.5,177
+WH-11671,2026-06-29,29,10,Zone-B,Morning,Electronics,Fulfilled,None,No Return,2,5156,2.4,1.2,1.1,167
+WH-11672,2026-06-29,29,17,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,6,1364,1.3,0.9,1.6,151
+WH-11673,2026-06-29,29,17,Zone-A,Afternoon,Home & Kitchen,Fulfilled,None,No Return,5,2812,1.8,0.6,1.1,150
+WH-11674,2026-06-29,29,13,Zone-C,Morning,Home & Kitchen,Fulfilled,None,No Return,2,3564,1.0,1.5,1.4,160
+WH-11675,2026-06-29,29,8,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,5,1969,1.5,0.7,1.2,131
+WH-11676,2026-06-29,29,14,Zone-C,afternoon, apparel ,Fulfilled,None,No Return,2,1325,1.2,1.5,1.5,149
+WH-11677,2026-06-29,29,13,Zone-B,Morning,Apparel,Fulfilled,None,No Return,4,1454,2.0,1.6,1.2,183
+WH-11678,2026-06-29,29,13,Zone-A,morning,Electronics,Fulfilled,None,No Return,3,3776,1.2,0.7,1.4,111
+WH-11679,2026-06-29,29,14,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,4,1844,1.3,0.7,1.1,125
+WH-11680,2026-06-29,29,11,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,7,1002,2.0,1.0,1.5,164
+WH-11681,2026-06-29,29,20,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,5,1215,1.0,0.7,1.1,126
+WH-11682,2026-06-29,29,9,Zone-B,Morning,Electronics,Fulfilled,None,No Return,1,2766,1.7,1.5,1.2,166
+WH-11683,2026-06-29,29,15,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,1,1063,2.3,1.6,1.1,144
+WH-11684,2026-06-29,29,13,Zone-A,morning,Grocery & Staples,Fulfilled,None,No Return,3,1756,1.7,0.9,1.2,130
+WH-11685,2026-06-29,29,9,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,5,1327,1.5,0.6,1.0,136
+WH-11686,2026-06-29,29,15,Zone-A,Afternoon,Home & Kitchen,Fulfilled,None,No Return,2,3579,1.6,0.7,1.3,119
+WH-11687,2026-06-29,29,13,Zone-B,Morning,Personal Care,Fulfilled,None,No Return,4,1217,1.8,1.7,1.3,183
+WH-11688,2026-06-29,29,18,Zone-C,Afternoon,Electronics,Fulfilled,None,No Return,7,5942,1.4,2.2,1.2,191
+WH-11689,2026-06-29,29,15,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,7,1707,1.5,1.0,1.2,162
+WH-11690,2026-06-29,29,10,Zone-A,Morning,Grocery & Staples,fulfilled ,None,No Return,6,2302,1.5,1.1,1.3,139
+WH-11691,2026-06-29,29,22,Zone-A,night,Apparel,Fulfilled,None,No Return,1,1956,2.6,0.8,1.0,93
+WH-11692,2026-06-29,29,6,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,7,1075,1.8,0.9,1.4,150
+WH-11693,2026-06-29,29,21,Zone-B,Afternoon,Home & Kitchen,Unfulfilled,Picking Delay,No Return,6,2350,2.6,1.5,0.0,208
+WH-11694,2026-06-29,29,2,Zone-C,night,Grocery & Staples,Fulfilled,None,No Return,3,1276,2.2,1.4,1.0,160
+WH-11695,2026-06-29,29,7,Zone-C,Morning,Personal Care,Fulfilled,None,No Return,7,1300,1.4,1.8,0.8,189
+WH-11696,2026-06-29,29,9,Zone-A,Morning,Home & Kitchen,Fulfilled,None,No Return,4,2606,1.4,1.1,1.2,138
+WH-11697,2026-06-29,29,6,Zone-A,Morning, home & kitchen ,Fulfilled,None,No Return,3,2580,1.7,0.9,1.5,111
+WH-11698,2026-06-29,29,14,Zone-A,Afternoon,Electronics,Fulfilled,None,No Return,1,5651,1.8,0.8,1.3,112
+WH-11699,2026-06-29,29,15,Zone-C,Afternoon,Grocery & Staples,Fulfilled,None,No Return,2,1507,1.0,2.4,1.4,155
+WH-11700,2026-06-29,29,12,Zone-A,Morning, grocery & staples ,Fulfilled,None,No Return,2,1830,1.5,0.7,1.6,125
+WH-11701,2026-06-29,29,15,Zone-A,Afternoon,Electronics,Fulfilled,None,No Return,1,2014,1.5,1.0,1.3,106
+WH-11702,2026-06-29,29,15,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,1,3761,1.9,1.7,1.3,161
+WH-11703,2026-06-29,29,8,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,5,1703,1.9,1.4,1.3,177
+WH-11704,2026-06-29,29,12,Zone-B,Morning,Apparel,Fulfilled,None,No Return,6,2500,1.7,1.3,1.3,185
+WH-11705,2026-06-29,29,21,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,7,1559,1.7,0.9,1.5,166
+WH-11706,2026-06-29,29,11,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,5,2944,2.5,1.2,1.1,175
+WH-11707,2026-06-29,29,18,Zone-A,Afternoon,Electronics,Fulfilled,None,No Return,5,4623,1.6,0.8,1.1,128
+WH-11708,2026-06-29,29,15,Zone-B,Afternoon, home & kitchen ,Fulfilled,None,No Return,6,2806,2.3,1.6,1.2,197
+WH-11709,2026-06-29,29,11,Zone-B,Morning,Apparel,Fulfilled,None,No Return,2,1385,1.8,1.7,1.0,153
+WH-11710,2026-06-29,29,11,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,2,1439,2.2,0.9,1.5,115
+WH-11711,2026-06-29,29,10,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,7,1947,1.1,0.6,1.6,155
+WH-11712,2026-06-29,29,15,Zone-C,Afternoon,Electronics,Cancelled,Picking Delay,No Return,5,3878,0.0,0.0,0.0,51
+WH-11713,2026-06-29,29,15,Zone-A,Afternoon,Electronics,Fulfilled,None,No Return,2,6488,1.8,0.6,1.0,124
+WH-11714,2026-06-29,29,10,Zone-B,Morning,Apparel,Fulfilled,None,No Return,1,1409,2.1,1.6,1.1,146
+WH-11715,2026-06-29,29,13,Zone-C,Morning,Personal Care,fulfilled ,None,No Return,6,2081,1.5,1.2,1.1,177
+WH-11716,2026-06-30,30,14,Zone-A,Afternoon,Personal Care,Unfulfilled,None,No Return,5,1294,2.1,0.6,0.0,142
+WH-11717,2026-06-30,30,10,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,7,2089,2.2,1.0,1.0,153
+WH-11718,2026-06-30,30,11,Zone-C,Morning,Electronics,Fulfilled,None,No Return,4,4017,1.4,1.2,1.4,176
+WH-11719,2026-06-30,30,10,Zone-C,Morning,Electronics,Fulfilled,None,No Return,6,2720,1.3,1.4,1.3,193
+WH-11720,2026-06-30,30,8,Zone-B,Morning,Apparel,Cancelled,Picking Delay,No Return,1,1651,0.0,0.0,0.0,54
+WH-11721,2026-06-30,30,9,Zone-A,Morning, grocery & staples ,Unfulfilled,None,No Return,4,1366,2.0,1.0,0.0,123
+WH-11722,2026-06-30,30,12,Zone-C,Morning,Electronics,Unfulfilled,None,No Return,4,6390,1.3,1.7,0.0,165
+WH-11723,2026-06-30,30,12,Zone-C,Morning,Personal Care,Unfulfilled,None,No Return,1,1304,1.3,1.7,0.0,139
+WH-11724,2026-06-30,30,5,Zone-A,Night,Personal Care,Fulfilled,None,No Return,4,1305,2.7,0.9,1.6,122
+WH-11725,2026-06-30,30,15,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,4,946,1.4,1.5,1.3,188
+WH-11726,2026-06-30,30,7,Zone-A,Morning,Grocery & Staples,Cancelled,Picking Delay,No Return,7,1527,0.0,0.0,0.0,48
+WH-11727,2026-06-30,30,13,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,3,1614,2.0,0.6,1.6,133
+WH-11728,2026-06-30,30,6,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,3,1623,1.6,0.9,1.2,121
+WH-11729,2026-06-30,30,10,Zone-C,Morning,Home & Kitchen,Fulfilled,None,No Return,6,2637,0.8,1.5,1.2,188
+WH-11730,2026-06-30,30,13,Zone-C,Morning,Home & Kitchen,Fulfilled,None,No Return,2,3811,1.4,2.0,1.0,143
+WH-11731,2026-06-30,30,13,Zone-B,Morning,Grocery & Staples,Fulfilled,None,No Return,7,980,2.0,1.5,1.0,207
+WH-11732,2026-06-30,30,15,Zone-B,Afternoon,Electronics,Fulfilled,None,No Return,3,2015,1.9,1.4,1.3,161
+WH-11733,2026-06-30,30,12,Zone-A,Morning,Electronics,Unfulfilled,None,No Return,7,6299,1.3,0.9,0.0,150
+WH-11734,2026-06-30,30,8,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,5,3813,1.5,1.9,1.2,199
+WH-11735,2026-06-30,30,11,Zone-A,Morning,Grocery & Staples,Cancelled,Picking Delay,No Return,4,2109,0.0,0.0,0.0,39
+WH-11736,2026-06-30,30,13,Zone-C,Morning,Apparel,Fulfilled,None,No Return,1,794,1.4,2.0,1.0,143
+WH-11737,2026-06-30,30,11,Zone-B,Morning, home & kitchen ,Unfulfilled,Picking Delay,No Return,2,1813,2.9,1.3,0.0,176
+WH-11738,2026-06-30,30,16,Zone-A,Afternoon,Home & Kitchen,Fulfilled,None,No Return,6,2374,1.0,0.9,0.8,142
+WH-11739,2026-06-30,30,9,Zone-A,Morning, grocery & staples ,Fulfilled,None,No Return,1,1772,1.9,0.8,1.0,100
+WH-11740,2026-06-30,30,15,Zone-C,Afternoon, grocery & staples ,Unfulfilled,None,No Return,5,1558,1.2,2.0,0.0,160
+WH-11741,2026-06-30,30,14,Zone-A,Afternoon,Home & Kitchen,Unfulfilled,None,No Return,2,1556,1.7,0.6,0.0,126
+WH-11742,2026-06-30,30,19,Zone-B,Afternoon,Personal Care,Fulfilled,None,No Return,3,1595,1.9,1.8,1.0,162
+WH-11743,2026-06-30,30,13,Zone-A,Morning,Home & Kitchen,Unfulfilled,None,No Return,4,3498,1.8,0.9,0.0,119
+WH-11744,2026-06-30,30,10,Zone-B,Morning,Apparel,Fulfilled,None,No Return,7,2316,2.3,1.7,1.2,193
+WH-11745,2026-06-30,30,10,Zone-C,Morning,Grocery & Staples,Fulfilled,None,No Return,1,787,1.1,1.8,1.2,148
+WH-11746,2026-06-30,30,12,Zone-A,Morning,Personal Care,Unfulfilled,None,No Return,3,939,1.3,1.1,0.0,129
+WH-11747,2026-06-30,30,12,Zone-B,Morning,Personal Care,Cancelled,Picking Delay,No Return,3,2045,0.0,0.0,0.0,49
+WH-11748,2026-06-30,30,11,Zone-B,morning,Apparel,Fulfilled,None,No Return,4,2682,2.5,1.5,1.4,168
+WH-11749,2026-06-30,30,14,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,4,1270,1.9,0.7,1.4,118
+WH-11750,2026-06-30,30,11,Zone-B,Morning,Apparel,Fulfilled,None,No Return,3,2361,1.2,1.4,1.2,172
+WH-11751,2026-06-30,30,6,Zone-A,Morning,Home & Kitchen,Fulfilled,None,No Return,6,2114,1.7,0.6,1.2,155
+WH-11752,2026-06-30,30,7,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,3,1571,1.6,0.6,1.1,112
+WH-11753,2026-06-30,30,14,Zone-A,Afternoon,Personal Care,Fulfilled,None,No Return,1,1170,1.9,0.9,1.6,96
+WH-11754,2026-06-30,30,11,Zone-C,Morning,Grocery & Staples,Unfulfilled,None,No Return,1,533,0.9,1.9,0.0,141
+WH-11755,2026-06-30,30,15,Zone-C,afternoon,Personal Care,Fulfilled,None,No Return,2,1533,1.3,2.4,1.5,139
+WH-11756,2026-06-30,30,9,Zone-A,Morning,Home & Kitchen,Fulfilled,None,No Return,5,2600,2.0,1.0,1.1,144
+WH-11757,2026-06-30,30,11,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,1,866,2.1,0.8,1.0,100
+WH-11758,2026-06-30,30,12,Zone-B,Morning,Personal Care,Unfulfilled,Picking Delay,No Return,3,1635,2.7,1.7,0.0,174
+WH-11759,2026-06-30,30,16,Zone-C,Afternoon,Electronics,Unfulfilled,None,No Return,4,5617,1.1,2.0,0.0,170
+WH-11760,2026-06-30,30,15,Zone-C,Afternoon, home & kitchen ,unfulfilled ,None,No Return,1,2556,1.0,1.6,0.0,149
+WH-11761,2026-06-30,30,17,Zone-A,Afternoon,Personal Care,Unfulfilled,None,No Return,1,662,1.5,0.6,0.0,97
+WH-11762,2026-06-30,30,5,Zone-A,Night,Personal Care,Fulfilled,None,No Return,2,949,2.0,0.9,1.2,105
+WH-11763,2026-06-30,30,7,Zone-B,Morning,Apparel,Unfulfilled,Picking Delay,No Return,5,1658,1.7,1.4,0.0,190
+WH-11764,2026-06-30,30,10,Zone-B,Morning,Apparel,fulfilled ,None,No Return,3,2539,1.7,1.6,1.2,177
+WH-11765,2026-06-30,30,11,Zone-A,Morning,Personal Care,Cancelled,Stockout / OOS,No Return,4,2055,0.0,0.0,0.0,36
+WH-11766,2026-06-30,30,16,Zone-C,afternoon,Apparel,Fulfilled,None,No Return,6,2154,1.3,2.4,1.1,177
+WH-11767,2026-06-30,30,9,Zone-A,Morning, electronics ,Fulfilled,None,No Return,5,4916,1.7,0.7,1.5,129
+WH-11768,2026-06-30,30,13,Zone-A,Morning,Home & Kitchen,Fulfilled,None,No Return,6,3118,1.0,0.9,1.4,150
+WH-11769,2026-06-30,30,9,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,5,4163,2.2,1.9,1.3,193
+WH-11770,2026-06-30,30,11,Zone-B,Morning,Apparel,Unfulfilled,Picking Delay,No Return,1,1076,2.1,1.3,0.0,152
+WH-11771,2026-06-30,30,7,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,1,1544,2.5,1.6,1.1,161
+WH-11772,2026-06-30,30,14,Zone-C,Afternoon,Personal Care,Fulfilled,None,No Return,3,933,0.9,1.6,1.2,153
+WH-11773,2026-06-30,30,13,Zone-C,Morning,Home & Kitchen,Fulfilled,None,No Return,2,2503,0.9,1.9,1.3,156
+WH-11774,2026-06-30,30,6,Zone-B,Morning,Home & Kitchen,Unfulfilled,Picking Delay,No Return,6,1376,2.4,1.9,0.0,207
+WH-11775,2026-06-30,30,10,Zone-C,Morning, personal care ,Fulfilled,None,No Return,4,1441,1.2,1.5,1.0,174
+WH-11776,2026-06-30,30,16,Zone-A,Afternoon,Grocery & Staples,Fulfilled,None,No Return,7,2149,1.9,0.8,1.3,151
+WH-11777,2026-06-30,30,14,Zone-A,Afternoon,Apparel,Unfulfilled,None,No Return,4,1687,1.6,0.6,0.0,129
+WH-11778,2026-06-30,30,9,Zone-A,Morning,Electronics,Fulfilled,None,No Return,4,2551,1.6,1.0,1.2,138
+WH-11779,2026-06-30,30,15,Zone-A,Afternoon,Electronics,Fulfilled,None,No Return,3,5364,1.3,1.0,1.4,115
+WH-11780,2026-06-30,30,18,Zone-C,Afternoon,Apparel,Fulfilled,None,No Return,1,1913,1.0,2.3,1.1,128
+WH-11781,2026-06-30,30,10,Zone-B,Morning,Personal Care,Fulfilled,None,No Return,4,823,2.2,1.3,1.4,172
+WH-11782,2026-06-30,30,10,Zone-B,Morning,Grocery & Staples,Unfulfilled,Picking Delay,No Return,3,1557,2.3,1.2,0.0,172
+WH-11783,2026-06-30,30,12,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,2,899,1.5,0.7,1.3,104
+WH-11784,2026-06-30,30,7,Zone-B,Morning, apparel ,Fulfilled,None,No Return,2,1263,1.9,1.5,1.6,160
+WH-11785,2026-06-30,30,10,Zone-C,Morning,Personal Care,Fulfilled,None,No Return,3,1207,0.8,1.1,1.4,145
+WH-11786,2026-06-30,30,9,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,1,1486,2.5,1.2,0.9,151
+WH-11787,2026-06-30,30,13,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,1,1753,1.7,1.7,1.3,156
+WH-11788,2026-06-30,30,13,Zone-A,Morning,Grocery & Staples,Fulfilled,Wrong SKU Packed,Pending Return,2,983,2.1,0.7,1.4,125
+WH-11789,2026-06-30,30,9,Zone-C,Morning,Grocery & Staples,Fulfilled,None,No Return,6,1556,0.9,2.1,1.2,184
+WH-11790,2026-06-30,30,11,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,3,1901,2.0,0.6,1.1,128
+WH-11791,2026-06-30,30,15,Zone-B,Afternoon,Apparel,Fulfilled,Wrong SKU Packed,Pending Return,3,1948,1.3,1.1,1.6,159
+WH-11792,2026-06-30,30,14,Zone-A,Afternoon,Home & Kitchen,Unfulfilled,None,No Return,2,2706,1.3,0.7,0.0,119
+WH-11793,2026-06-30,30,13,Zone-C,Morning,Home & Kitchen,Fulfilled,None,No Return,2,3107,1.0,2.0,1.1,145
+WH-11794,2026-06-30,30,14,Zone-A,Afternoon,Personal Care,Unfulfilled,None,No Return,5,1321,1.4,0.9,0.0,145
+WH-11795,2026-06-30,30,19,Zone-B,Afternoon,Apparel,Fulfilled,None,No Return,4,2654,1.8,1.1,0.9,174
+WH-11796,2026-06-30,30,15,Zone-A,afternoon,Personal Care,Fulfilled,None,No Return,2,1179,1.7,0.8,1.4,125
+WH-11797,2026-06-30,30,16,Zone-A,Afternoon,Apparel,Unfulfilled,None,No Return,4,2486,2.0,1.1,0.0,139
+WH-11798,2026-06-30,30,17,Zone-A,Afternoon, personal care ,Unfulfilled,None,No Return,7,949,1.4,1.0,0.0,160
+WH-11799,2026-06-30,30,15,Zone-B,Afternoon, home & kitchen ,Cancelled,Stockout / OOS,No Return,3,1403,0.0,0.0,0.0,49
+WH-11800,2026-06-30,30,17,Zone-A,Afternoon,Grocery & Staples,Cancelled,Stockout / OOS,No Return,3,1535,0.0,0.0,0.0,55
+WH-11801,2026-06-30,30,15,Zone-A,Afternoon,Grocery & Staples,cancelled ,Stockout / OOS,No Return,1,584,0.0,0.0,0.0,32
+WH-11802,2026-06-30,30,12,Zone-A,Morning,Grocery & Staples,fulfilled ,Wrong SKU Packed,Pending Return,6,1373,1.0,1.0,1.3,143
+WH-11803,2026-06-30,30,12,Zone-B,morning,Home & Kitchen,Fulfilled,None,No Return,4,2021,2.2,1.5,0.9,191
+WH-11804,2026-06-30,30,7,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,7,1840,2.7,1.4,1.2,192
+WH-11805,2026-06-30,30,10,Zone-B,Morning,Home & Kitchen,Fulfilled,None,No Return,2,1949,2.6,1.4,1.0,156
+WH-11806,2026-06-30,30,6,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,3,1786,1.6,0.6,1.3,134
+WH-11807,2026-06-30,30,9,Zone-B,Morning,Apparel,Unfulfilled,Picking Delay,No Return,5,1376,2.0,2.0,0.0,191
+WH-11808,2026-06-30,30,13,Zone-A,Morning,Home & Kitchen,Fulfilled,None,No Return,2,1325,1.5,0.9,1.4,124
+WH-11809,2026-06-30,30,9,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,2,716,1.5,0.9,1.3,101
+WH-11810,2026-06-30,30,15,Zone-A,Afternoon, apparel ,Fulfilled,None,No Return,6,1197,1.7,1.0,0.9,141
+WH-11811,2026-06-30,30,10,Zone-A,morning,Personal Care,Fulfilled,None,No Return,7,1417,1.9,1.1,1.3,164
+WH-11812,2026-06-30,30,6,Zone-A,Morning,Apparel,Cancelled,Wrong SKU Packed,No Return,3,1520,0.0,0.0,0.0,53
+WH-11813,2026-06-30,30,14,Zone-B,Afternoon,Personal Care,Unfulfilled,Picking Delay,No Return,7,1029,2.2,1.1,0.0,195
+WH-11814,2026-06-30,30,6,Zone-C,Morning,Electronics,Fulfilled,None,No Return,4,5014,1.1,1.8,1.1,175
+WH-11815,2026-06-30,30,6,Zone-A,Morning,Personal Care,Unfulfilled,None,No Return,2,1790,1.5,0.9,0.0,106
+WH-11816,2026-06-30,30,17,Zone-B,Afternoon, electronics ,Cancelled,Stockout / OOS,No Return,1,2093,0.0,0.0,0.0,45
+WH-11817,2026-06-30,30,14,Zone-B,Afternoon,Apparel,fulfilled ,None,No Return,3,2303,2.0,1.3,1.4,163
+WH-11818,2026-06-30,30,9,Zone-A,Morning,Personal Care,Fulfilled,None,No Return,3,1644,1.2,1.0,1.1,133
+WH-11819,2026-06-30,30,12,Zone-A,Morning,Grocery & Staples,Unfulfilled,None,No Return,2,920,1.1,0.8,0.0,110
+WH-11820,2026-06-30,30,13,Zone-A,Morning,Electronics,Unfulfilled,None,No Return,2,4830,1.7,1.0,0.0,126
+WH-11821,2026-06-30,30,8,Zone-B,morning,Home & Kitchen,Fulfilled,None,No Return,5,1547,2.0,1.5,1.1,189
+WH-11822,2026-06-30,30,12,Zone-A,Morning,Grocery & Staples,Unfulfilled,None,No Return,1,1723,1.7,0.7,0.0,108
+WH-11823,2026-06-30,30,14,Zone-A,Afternoon,Grocery & Staples,Unfulfilled,None,No Return,2,1645,1.5,0.7,0.0,104
+WH-11824,2026-06-30,30,14,Zone-A,Afternoon,Electronics,Fulfilled,None,No Return,7,4828,1.3,1.0,1.3,141
+WH-11825,2026-06-30,30,13,Zone-B,Morning,Apparel,Fulfilled,None,No Return,4,1373,1.5,1.8,1.1,191
+WH-11826,2026-06-30,30,14,Zone-A,afternoon,Personal Care,Unfulfilled,None,No Return,3,2059,1.6,0.6,0.0,125
+WH-11827,2026-06-30,30,15,Zone-B,Afternoon,Grocery & Staples,Fulfilled,None,No Return,4,1424,2.1,1.3,1.1,182
+WH-11828,2026-06-30,30,20,Zone-B,Afternoon,Home & Kitchen,Fulfilled,None,No Return,3,3865,2.8,1.3,1.2,180
+WH-11829,2026-06-30,30,12,Zone-B,Morning,Electronics,Fulfilled,None,No Return,3,5535,2.0,1.2,1.0,176
+WH-11830,2026-06-30,30,10,Zone-C,Morning, grocery & staples ,Fulfilled,None,No Return,5,2181,0.8,2.3,1.4,179
+WH-11831,2026-06-30,30,9,Zone-B,Morning,Electronics,Cancelled,Stockout / OOS,No Return,2,4441,0.0,0.0,0.0,38
+WH-11832,2026-06-30,30,7,Zone-B,Morning, home & kitchen ,Fulfilled,Wrong SKU Packed,Pending Return,1,1416,2.1,1.7,1.2,167
+WH-11833,2026-06-30,30,6,Zone-C,Morning,Home & Kitchen,Cancelled,Picking Delay,No Return,1,1685,0.0,0.0,0.0,50
+WH-11834,2026-06-30,30,11,Zone-B,Morning,Electronics,Fulfilled,None,No Return,3,2816,2.2,1.6,1.1,180
+WH-11835,2026-06-30,30,9,Zone-B,Morning,Personal Care,Unfulfilled,Picking Delay,No Return,5,2035,2.1,1.4,0.0,194
+WH-11836,2026-06-30,30,6,Zone-B,Morning,Electronics,Fulfilled,None,No Return,7,6773,2.0,1.5,1.2,212
+WH-11837,2026-06-30,30,11,Zone-A,Morning,Grocery & Staples,Fulfilled,None,No Return,2,671,1.7,0.8,1.3,102
+WH-11838,2026-06-30,30,14,Zone-A,afternoon,Personal Care,fulfilled ,None,No Return,7,1155,1.8,0.6,1.4,147
+WH-11839,2026-06-30,30,6,Zone-A,Morning, apparel ,Unfulfilled,None,No Return,6,1616,1.1,1.0,0.0,142
+WH-11840,2026-06-30,30,10,Zone-A,Morning,Grocery & Staples,Cancelled,Stockout / OOS,No Return,7,1183,0.0,0.0,0.0,28
+WH-11841,2026-06-30,30,17,Zone-A,Afternoon,Apparel,Unfulfilled,None,No Return,7,1521,1.1,1.1,0.0,151
+WH-11842,2026-06-30,30,14,Zone-A,Afternoon,Grocery & Staples,unfulfilled ,None,No Return,3,1472,1.6,1.0,0.0,115
+WH-11843,2026-06-30,30,13,Zone-C,Morning,Apparel,Fulfilled,None,No Return,5,2513,1.2,1.9,1.2,163
+WH-11844,2026-06-30,30,7,Zone-C,Morning,Home & Kitchen,Fulfilled,None,No Return,6,3674,0.8,1.6,1.6,179
+WH-11845,2026-06-30,30,11,Zone-A,Morning,Personal Care,Unfulfilled,None,No Return,4,1262,1.4,1.0,0.0,139
+WH-11846,2026-06-30,30,11,Zone-B,Morning,Personal Care,Fulfilled,None,No Return,1,1423,1.4,1.5,0.9,166
+WH-11847,2026-06-30,30,15,Zone-A,Afternoon,Home & Kitchen,Cancelled,Stockout / OOS,No Return,4,1267,0.0,0.0,0.0,37
