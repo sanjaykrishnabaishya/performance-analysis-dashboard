@@ -572,7 +572,7 @@
           <span id="pageTitle">Show-Wise Meta &amp; Bottom Funnel Performance DB</span>
           <span id="sourceBadge" class="badge live">Live Sync</span>
         </h1>
-        <p id="pageSub">Synced with PocketFM_Show_Performance.csv &amp; PocketFM_Writer_Performance.csv (5s auto-refresh over localhost)</p>
+        <p id="pageSub">Live-synced with Google Master Sheet (30s auto-refresh) &amp; CSV fallback</p>
       </div>
       <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
         <button class="btn primary" id="btnOpenSheetModal">Connect Google Sheet</button>
@@ -632,7 +632,7 @@
       </div>
 
       <!-- KPI Grid -->
-      <div class="kpi-grid">
+      <div class="kpi-grid" style="grid-template-columns: repeat(3, 1fr);">
         <div class="card">
           <div class="kpi-label">Live Scripts (USA)</div>
           <div id="kpiTotalScripts" class="kpi-val">0</div>
@@ -653,27 +653,30 @@
           <div id="kpiSpendPerScript" class="kpi-val">$0.00</div>
           <div id="kpiSpendTotalSub" class="kpi-sub">Total Spend: $0</div>
         </div>
+      </div>
 
+      <div style="font-size:11.5px;font-weight:700;text-transform:uppercase;letter-spacing:0.06em;color:#86efac;margin:4px 0 8px 2px;">Average for Cracked Assets</div>
+      <div class="kpi-grid" style="grid-template-columns: repeat(4, 1fr);">
         <div class="card">
-          <div class="kpi-label">D0 Activation %</div>
+          <div class="kpi-label">Avg for Cracked Assets — D0 Activation %</div>
           <div id="kpiD0Act" class="kpi-val">0.0%</div>
           <div id="kpiD0ActSub" class="kpi-sub">Target &gt; 25.0%</div>
         </div>
 
         <div class="card">
-          <div class="kpi-label">D7 Conversion %</div>
+          <div class="kpi-label">Avg for Cracked Assets — D7 Conversion %</div>
           <div id="kpiD7Conv" class="kpi-val">0.0%</div>
           <div id="kpiD7ConvSub" class="kpi-sub">Target &gt; 15.0%</div>
         </div>
 
         <div class="card">
-          <div class="kpi-label">Retention (D7 / D15 / D30)</div>
+          <div class="kpi-label">Avg for Cracked Assets — Retention (D7 / D15 / D30)</div>
           <div id="kpiRet" class="kpi-val">0% / 0%</div>
           <div id="kpiRetSub" class="kpi-sub">D30: 0.0% (Target &gt; 20.0%)</div>
         </div>
 
         <div class="card">
-          <div class="kpi-label">Whale Creation %</div>
+          <div class="kpi-label">Avg for Cracked Assets — Whale Creation %</div>
           <div id="kpiWhale" class="kpi-val">0.00%</div>
           <div id="kpiWhaleSub" class="kpi-sub">Target &gt; 2.0%</div>
         </div>
@@ -1025,7 +1028,7 @@
       <div class="form-grid">
         <div class="form-field full">
           <label>Google Sheet URL or Spreadsheet ID</label>
-          <input type="url" id="gsUrlInput" placeholder="https://docs.google.com/spreadsheets/d/1ABC.../edit" />
+          <input type="url" id="gsUrlInput" value="https://docs.google.com/spreadsheets/d/1XIFF-ZRGNIY4neHNFI6BgN-moPgdLCBkKbjNKrwCY9I/edit" placeholder="https://docs.google.com/spreadsheets/d/1ABC.../edit" />
         </div>
         <div class="form-field">
           <label>Show Data Tab Name</label>
@@ -1114,6 +1117,18 @@
       return { checks, states, failed, near, passed: failed.length === 0 && near.length === 0 };
     }
 
+    function cleanDate(v, fallback = "2026-06-01") {
+      const s = String(v ?? "").trim();
+      if (!s) return fallback;
+      if (/^\d{4}-\d{2}-\d{2}/.test(s)) return s.slice(0, 10);
+      const gm = s.match(/Date\((\d+),(\d+),(\d+)\)/);
+      if (gm) return `${gm[1]}-${String(Number(gm[2]) + 1).padStart(2, "0")}-${String(gm[3]).padStart(2, "0")}`;
+      const sm = s.match(/^(\d{1,2})\/(\d{1,2})\/(\d{4})/);
+      if (sm) return `${sm[3]}-${sm[1].padStart(2, "0")}-${sm[2].padStart(2, "0")}`;
+      const d = new Date(s);
+      return Number.isFinite(d.getTime()) ? d.toISOString().slice(0, 10) : fallback;
+    }
+
     function cleanShows(rows) {
       return rows
         .filter((r) => r && String(r.Script_Name || "").trim() !== "")
@@ -1125,7 +1140,7 @@
             Market: "USA",
             Writer_Name: String(r.Writer_Name || "").trim(),
             Creative_Format: String(r.Creative_Format || "Hook-VO-30s").trim(),
-            Launch_Date: String(r.Launch_Date || "2026-06-01").trim().slice(0, 10),
+            Launch_Date: cleanDate(r.Launch_Date, "2026-06-01"),
             Spend_USD: toNum(r.Spend_USD),
             Impressions: toNum(r.Impressions),
             Installs: toNum(r.Installs),
@@ -1160,7 +1175,7 @@
         .filter((r) => r && String(r.Writer_Name || "").trim() !== "")
         .map((r, idx) => ({
           Record_ID: String(r.Record_ID || `WPR-${String(idx + 1).padStart(3, "0")}`).trim(),
-          Report_Date: String(r.Report_Date || "2026-06-22").trim().slice(0, 10),
+          Report_Date: cleanDate(r.Report_Date, "2026-06-22"),
           Writer_Name: String(r.Writer_Name || "").trim(),
           Primary_Genre: String(r.Primary_Genre || "Fantasy").trim(),
           Ideations_Count: toNum(r.Ideations_Count),
@@ -1354,21 +1369,30 @@
       const d30r = filtered.length ? avg("D30_Retention_Pct") : 0;
       const whale = filtered.length ? avg("Whale_Creation_Pct") : 0;
 
-      document.getElementById("kpiD0Act").textContent = `${d0.toFixed(1)}%`;
-      document.getElementById("kpiD0ActSub").className = "kpi-sub " + (d0 > 25 ? "ok" : "bad");
-      document.getElementById("kpiD0ActSub").textContent = `Target > 25.0% (${d0 > 25 ? "Pass" : "Watch"})`;
+      // Cracked-assets-only averages for the 4 KPI cards under "Average for Cracked Assets"
+      const cAvg = (k) => (cracked.length ? cracked.reduce((s, r) => s + r[k], 0) / cracked.length : 0);
+      const cd0 = cAvg("D0_Activation_Pct");
+      const cd7c = cAvg("D7_Conversion_Pct");
+      const cd7r = cAvg("D7_Retention_Pct");
+      const cd15r = cAvg("D15_Retention_Pct");
+      const cd30r = cAvg("D30_Retention_Pct");
+      const cwhale = cAvg("Whale_Creation_Pct");
 
-      document.getElementById("kpiD7Conv").textContent = `${d7c.toFixed(1)}%`;
-      document.getElementById("kpiD7ConvSub").className = "kpi-sub " + (d7c > 15 ? "ok" : "bad");
-      document.getElementById("kpiD7ConvSub").textContent = `Target > 15.0% (${d7c > 15 ? "Pass" : "Watch"})`;
+      document.getElementById("kpiD0Act").textContent = `${cd0.toFixed(1)}%`;
+      document.getElementById("kpiD0ActSub").className = "kpi-sub " + (cd0 > 25 ? "ok" : "bad");
+      document.getElementById("kpiD0ActSub").textContent = `Target > 25.0% (${cd0 > 25 ? "Pass" : "Watch"})`;
 
-      document.getElementById("kpiRet").textContent = `${d7r.toFixed(0)}% / ${d15r.toFixed(0)}%`;
-      document.getElementById("kpiRetSub").className = "kpi-sub " + (d30r > 20 ? "ok" : "bad");
-      document.getElementById("kpiRetSub").textContent = `D30: ${d30r.toFixed(1)}% (Target > 20%)`;
+      document.getElementById("kpiD7Conv").textContent = `${cd7c.toFixed(1)}%`;
+      document.getElementById("kpiD7ConvSub").className = "kpi-sub " + (cd7c > 15 ? "ok" : "bad");
+      document.getElementById("kpiD7ConvSub").textContent = `Target > 15.0% (${cd7c > 15 ? "Pass" : "Watch"})`;
 
-      document.getElementById("kpiWhale").textContent = `${whale.toFixed(2)}%`;
-      document.getElementById("kpiWhaleSub").className = "kpi-sub " + (whale > 2 ? "ok" : "bad");
-      document.getElementById("kpiWhaleSub").textContent = `Target > 2.0% (${whale > 2 ? "Pass" : "Watch"})`;
+      document.getElementById("kpiRet").textContent = `${cd7r.toFixed(0)}% / ${cd15r.toFixed(0)}%`;
+      document.getElementById("kpiRetSub").className = "kpi-sub " + (cd30r > 20 ? "ok" : "bad");
+      document.getElementById("kpiRetSub").textContent = `D30: ${cd30r.toFixed(1)}% (Target > 20%)`;
+
+      document.getElementById("kpiWhale").textContent = `${cwhale.toFixed(2)}%`;
+      document.getElementById("kpiWhaleSub").className = "kpi-sub " + (cwhale > 2 ? "ok" : "bad");
+      document.getElementById("kpiWhaleSub").textContent = `Target > 2.0% (${cwhale > 2 ? "Pass" : "Watch"})`;
 
       const showList = [...new Set(filtered.map((r) => r.Show_Name))].sort();
       const metaSel = document.getElementById("metaMetricSel").value;
@@ -1916,8 +1940,22 @@
       if (!ok) alert("Open via http://localhost:5500/pocketfm_dashboard.html to sync CSVs live.");
     });
 
+    const DEFAULT_GOOGLE_SHEET = {
+      id: "1XIFF-ZRGNIY4neHNFI6BgN-moPgdLCBkKbjNKrwCY9I",
+      sTab: "Show_Performance_Data",
+      wTab: "Writer_Performance_Data",
+    };
+
     document.getElementById("btnResetAll").addEventListener("click", async () => {
       isEdited = false; sheetConfig = null; writerInlineOverrides = {};
+      try {
+        await fetchGoogleMaster(DEFAULT_GOOGLE_SHEET.id, DEFAULT_GOOGLE_SHEET.sTab, DEFAULT_GOOGLE_SHEET.wTab);
+        sheetConfig = { ...DEFAULT_GOOGLE_SHEET };
+        document.getElementById("btnSyncSheetNow").style.display = "inline-flex";
+        sourceLabel = "Google Master Sheet (Live • 30s sync)";
+        document.getElementById("sourceBadge").textContent = sourceLabel;
+        return;
+      } catch (_) {}
       document.getElementById("btnSyncSheetNow").style.display = "none";
       const ok = await loadLocalCsvs(true);
       if (!ok) {
@@ -1977,6 +2015,26 @@
     });
 
     (async function boot() {
+      // Load Seed/CSVs first for instant first paint, then auto-sync from Google Master Sheet every 30s
+      let syncedSheet = false;
+      try {
+        await fetchGoogleMaster(DEFAULT_GOOGLE_SHEET.id, DEFAULT_GOOGLE_SHEET.sTab, DEFAULT_GOOGLE_SHEET.wTab);
+        sheetConfig = { ...DEFAULT_GOOGLE_SHEET };
+        document.getElementById("btnSyncSheetNow").style.display = "inline-flex";
+        sourceLabel = "Google Master Sheet (Live • 30s sync)";
+        document.getElementById("sourceBadge").textContent = sourceLabel;
+        syncedSheet = true;
+      } catch (_) {}
+
+      if (syncedSheet) {
+        setInterval(() => {
+          if (sheetConfig && !isEdited) {
+            fetchGoogleMaster(sheetConfig.id, sheetConfig.sTab, sheetConfig.wTab).catch(() => {});
+          }
+        }, 30000);
+        return;
+      }
+
       const ok = await loadLocalCsvs(true);
       if (ok) {
         const pollMs = (window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1") ? 5000 : 60000;
